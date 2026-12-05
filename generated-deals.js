@@ -1,6 +1,81 @@
 // Generated automatically. Do not edit by hand.
 window.generatedDeals = [
   {
+    "id": "news-06810e57ef91",
+    "date": "December 4, 2026",
+    "publishedISO": "2026-12-04T23:46:00+00:00",
+    "acquirer": "F5 to",
+    "target": "AI agent security specialist Zenity",
+    "headline": "F5 to acquire AI agent security specialist Zenity for $700M",
+    "valueBillions": 0.7,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "SiliconANGLE",
+    "summary": "F5 to acquire AI agent security specialist Zenity for $700M SiliconANGLE",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOek1FWUlzV3JrRFRDNzB3UVBsY1JKeU1SSWhxQ1pmZ0ZjVTM4VjNGODBxa1BVUVRKMXRfN1czU2t0UXRrS1NzQzhrTmc4eXNSUHdlbk11N25kdnM1OUFoLUxib2htQkxYclUyZW9yWE1jZDJUNE5DcXBYbXRHeGFfSTZOd19pdk03TzVfU05Wd3JxMUd1WWs0czJhdw?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 4, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-9fd5113c0c9c",
     "date": "December 4, 2026",
     "publishedISO": "2026-12-04T20:57:06+00:00",
@@ -226,81 +301,6 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-aa67e2e2fb55",
-    "date": "December 4, 2026",
-    "publishedISO": "2026-12-04T19:41:00+00:00",
-    "acquirer": "Masterworks",
-    "target": "Rally, Bringing Fractional Platform’s 100,000-Plus Users Into Art Business",
-    "headline": "Masterworks Acquires Rally, Bringing Fractional Platform’s 100,000-Plus Users Into Art Business",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "ARTnews.com",
-    "summary": "Masterworks Acquires Rally, Bringing Fractional Platform’s 100,000-Plus Users Into Art Business ARTnews.com",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaVlqNVJHRC00NFRGMGxPZW14NE5RUlQxQWRtWjJOamhLMkE0VjdPUFplakFodTFZQ3lXaGRmb1I5SlIzOE92dDlaZDVMS09Db2hnRmVPRDJDYW1JaDUxYWdwM1RZUVBUVTlBc2tFMjRPZUxUcDlkbFpmVFktVmR6WGUwc1pZR3ZjdUEtajU4b0pLNGJfb0QyVVQwTlUzd1BwQklRd2czNkNoYjEy?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 4, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-d4558e6f4992",
     "date": "December 4, 2026",
     "publishedISO": "2026-12-04T18:24:16+00:00",
@@ -451,12 +451,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-f0f4baf6d5b7",
+    "id": "news-a4072713f6ae",
     "date": "December 4, 2026",
-    "publishedISO": "2026-12-04T15:53:58+00:00",
-    "acquirer": "Balchem to",
-    "target": "Everwell Health following Innophos deal",
-    "headline": "Balchem to acquire Everwell Health following Innophos deal",
+    "publishedISO": "2026-12-04T12:00:00+00:00",
+    "acquirer": "STMicroelectronics",
+    "target": "PICadvanced | Business | Dec 2026",
+    "headline": "STMicroelectronics Acquires PICadvanced | Business | Dec 2026",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -465,8 +465,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "NutraIngredients.com",
-    "summary": "Balchem to acquire Everwell Health following Innophos deal NutraIngredients.com",
+    "sourceName": "Photonics Spectra",
+    "summary": "STMicroelectronics Acquires PICadvanced | Business | Dec 2026 Photonics Spectra",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -483,7 +483,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaWN2UzA3SVRSWXdnZlBHU1Nya1ZadjFHeWMwcjNHYkZuRUNrNWpvTG84akE0NmZrQkNEYndqNmt3VmtZdmlsMVVfOHdscXRrZUtKOEs4ckV6UU9MT3lQNmdnN01rTE1xTVprV0diakVrZTNMVjJRWjV4NE1YUjYwZDNfYW5xZ2oxRDlnR2YzOW8?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ0thM25mTTVabmpEQjFsQVY4SHBObkJUVTRHQXZMODVzdThod3h4dUhXWXM2aEl3ODdwQ3N6YTVUTTRMaUl2X2FTcHo1UnQ1QWpPb1BDWXBNbjdXSGRtelowaE5PSlpPc3lSVHBCWTIxVGZoYWViX0UtZXJEVmxnZ1plRjhCZUlD?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -526,87 +526,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-824a72eb9a52",
-    "date": "December 4, 2026",
-    "publishedISO": "2026-12-04T15:18:21+00:00",
-    "acquirer": "Hershey to",
-    "target": "BUILT Brands",
-    "headline": "Hershey to Acquire BUILT Brands",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "NACS",
-    "summary": "Hershey to Acquire BUILT Brands NACS",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMHMxRVZHeFltQ29NNGtDR1NyZV94aGNQSV9UVkxVeklzTjZOSFNnTnJhQU9DaXNBSnViQnI0dkhhX1V5N09MbllqN1FQY2NiOGhPdkJHYTVJOVZPZ01SbEViZ1FlbEVFdk5UQlByaDRRclA5a3M3YTN1ZjJuNWRDVm5Jc3RFSFdxVGhIc2wycTJsZ2Y4dlFXYw?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 4, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-8945afe969ca",
+    "id": "news-69e2255a89a8",
     "date": "December 3, 2026",
-    "publishedISO": "2026-12-03T17:05:24+00:00",
-    "acquirer": "Activision",
-    "target": "Methodical Games to Develop Next ‘Halo’",
-    "headline": "Activision Acquires Methodical Games to Develop Next ‘Halo’",
+    "publishedISO": "2026-12-03T22:47:34+00:00",
+    "acquirer": "Hershey’s $2.8B acquisition of Built highlights CPG race to",
+    "target": "growth",
+    "headline": "Hershey’s $2.8B acquisition of Built highlights CPG race to buy growth",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -615,8 +540,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "The Hollywood Reporter",
-    "summary": "Activision Acquires Methodical Games to Develop Next ‘Halo’ The Hollywood Reporter",
+    "sourceName": "FoodNavigator.com",
+    "summary": "Hershey’s $2.8B acquisition of Built highlights CPG race to buy growth FoodNavigator.com",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -633,7 +558,157 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaW5DZXJPQ3RYSXZ5MnlTbDloQXZIZk5jV2swMUdjbEpaYnp5V3VVYVZJcndRVS1iZTFlbGtfVFdwMmJqN2xNZGVVbWRFR3Bsc1p3RUs5WVB3aDE3RHF3M3F2Z25XR2lzdWFKaVVYSktDaldmeE90cEJmeERyekdrcjdIUGFmNERCYm5tNEx1UXFBRWh5aGFmd1I5c0I1Y1lacEcyS2hua2NqWG4yVFpqTl80Rkd0dGJjZzdKLWZSMThjNkE?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTjFzVVlnX0hfblJ5bkNHcjZFemJxYi13c1RDRWdMTTFBelhVQk5wRGVLYWRHWTExR2RlWWhPV1VrejRzQ2Y2V3A1S1Q4WFFZY2xzTXNOcTNVVTVDNmJGUGduVnB2cFlUNlZCWTdxNXBnRXlWTTczenJvaGN6anpUS0NZWTVKZkM3RDU3MkdHVms0RXYtQ1VYbU9neFgtOFpnczh1bDM5QTV0X1VLZm1ob3VJR2lEUkFueUlIcA?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 3, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-b668a36eedba",
+    "date": "December 3, 2026",
+    "publishedISO": "2026-12-03T20:47:57+00:00",
+    "acquirer": "Hershey to",
+    "target": "protein bar maker Built",
+    "headline": "Hershey to buy protein bar maker Built for $2.8B",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Food Dive",
+    "summary": "Hershey to buy protein bar maker Built for $2.8B Food Dive",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUVVrNUl4X0hjbHFJSVdiOGN6VXktRG55Sm0wTkhsdjc0MWk3UXhfOVh3Ync3N1czTTMtNGwwb3lfUDh3UHNmWTYtYVNuX3djei02WTBBTHdxNTNKeU1TeFdpNGpXNm9EaFgxbHpMTHFmQlk3N2JPT29BSVVLQnZRZTNQUjZsNTJnNUJJdmhKeEM3NWVt?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 3, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-85d7f4c5f326",
+    "date": "December 3, 2026",
+    "publishedISO": "2026-12-03T15:45:45+00:00",
+    "acquirer": "WuXi Biologics inks deal to",
+    "target": "manufacturing campus in China",
+    "headline": "WuXi Biologics inks deal to buy manufacturing campus in China",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "BioSpace",
+    "summary": "WuXi Biologics inks deal to buy manufacturing campus in China BioSpace",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTThzTEd4SHJMQlVZRWc1QzFQMGVmRHZpT1VtelVBWlZOc3BYM3JrN1g5WGRFOVZQWkVwTGIwYjRHVWhSWHZ5Q3JRX2lJbnl3NlVWN3YyaTBQUUM3dkw5YlJHVWk0cXJUYlV0b1JfUnhkSk5GazFNbmo0Qko2NURhZ3pUcnQ4OEVsOFY2dTd0ZFg4dmM2d05wejJ6a2R0UHNTekE?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -751,81 +826,6 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-c8e1813f7acd",
-    "date": "December 3, 2026",
-    "publishedISO": "2026-12-03T14:29:00+00:00",
-    "acquirer": "Coos County declares flood emergency as business owner",
-    "target": "barriers",
-    "headline": "Coos County declares flood emergency as business owner plans to buy barriers",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Jefferson Public Radio",
-    "summary": "Coos County declares flood emergency as business owner plans to buy barriers Jefferson Public Radio",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaGVJaEpUZGt1bzc4WmMtTjg3eVA1UzdEd0RDRDlDOWM5QTJEUkNwTjJQcXljRm11ZmVKSVZPcVdYVWJJeFNmNVJ0ODZiTDlIT1FqZXljNlFFWmx4ZVp3LVY2OEhleTBmbHFzMjZSclh4aWFJckJGVXYta3FuazZhcldjeVBZTEdSVjRYa2s0M1NPYkhmWEZaMlpjcnctQkVpX2JnRHFJZWNrZ3ozS1I4ZFYtTWFuakk?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 3, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-d727ab79a33c",
     "date": "December 3, 2026",
     "publishedISO": "2026-12-03T13:24:00+00:00",
@@ -859,81 +859,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSHh3cjFfcW16ZW9nbGxHSmJ0VlBlaFFGSDduRWduQnp0UW9QMFZvNFhvVVRFRFdrV1laZTNmSWlsNDRFa215V1c5VTZCRmVYWUhoaGgzUnh1YW9lZVNIVWdQWk5KMEtBSm9LYzlrVHNTUkdxX2UtNVdtakFDWndEdlhIQWRDMW4wWTJ2NW9GejNjZUkwUlpraWNLVTNDcUZxb0tkbHlYQi1TN2NnNWtfZ3VWdU5xQQ?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 3, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-3e7eb63a7541",
-    "date": "December 3, 2026",
-    "publishedISO": "2026-12-03T12:58:27+00:00",
-    "acquirer": "Hershey to",
-    "target": "protein-bar maker Built",
-    "headline": "Hershey to buy protein-bar maker Built for $2.8 billion",
-    "valueBillions": 2.8,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "CNBC",
-    "summary": "Hershey to buy protein-bar maker Built for $2.8 billion CNBC",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWGl0WGZET01Jb3dHVzI5R29TMm1FcHVBamFWaW9Vb21NREZhWUk2dWtuTm1Kc3dwZHZVaDlHZUtobkJOZHNhSmF5bmp2MFUyWEM0YzA1YlVRTE9pcWk0UTdydDhBd1ZwMmtRdXFwbWstRlljcV9sbWd3MkFXa3RYSTg3UHpRZ1VuR0dDckJyNlIxejZQOWxRLWM3QdIBoAFBVV95cUxNUTdiSWhKd1NLZ3pwdWYxMjdscm8xSGtUd293VHRpLXhOdngyUm50SnlmcTZ6dkItM1hHd0JXYVJyX0FIVEZQak51WU5SWTh0Z0IyejNHTHZFWGZNT1lQNHgwU0ZmZGpqcEs3RG4zMF9TVVFNYnNockhieEU1RWptSko5T0xPaWw3Y3Vsck9UVGx5ZVpfUjJrYlNZaXF5bmhi?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1053,7 +978,7 @@ window.generatedDeals = [
   {
     "id": "news-f9e85c24803f",
     "date": "December 3, 2026",
-    "publishedISO": "2026-12-03T07:04:42+00:00",
+    "publishedISO": "2026-12-03T07:02:00+00:00",
     "acquirer": "Safran to",
     "target": "70% stake in Theon, valuing the night-vision firm at €3.92 billion",
     "headline": "Safran to buy 70% stake in Theon, valuing the night-vision firm at €3.92 billion",
@@ -1234,6 +1159,81 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaUUxdXB4VTl6emk0SGRCZXBiajA1MlRGemZGOFl5S1d5ck5tNDlEN0JsbnF5WnpMMHNkemg0enNaYzdRZjhHSTNObzRqNU0tRERNaUlhQ0ZxdHJjNmM3NHJrcTZlbHJzbmRZVU9aQVVTVHpBVGE5QmpxdnJKUFNLWFNnNVFuNm54c0FOQlB0SXVFM29vR2FPbHF6b1RmNUYxdm52MHNveWdWS2VZdXFhOWxVcjIydGtjOHJjdkJVS2lxRms3UUxuRmVB?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 2, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-4bd7e00f8793",
+    "date": "December 2, 2026",
+    "publishedISO": "2026-12-02T16:41:45+00:00",
+    "acquirer": "Waste Connections",
+    "target": "South Dakota MRF operator",
+    "headline": "Waste Connections acquires South Dakota MRF operator",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Waste Dive",
+    "summary": "Waste Connections acquires South Dakota MRF operator Waste Dive",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV2xKUW1nSnZSTXdObG1DV3RDUExwUWZsa1JZR0IzRjZ3cjM0WVhDaEhUZkJqRUcwX2hQRmVoNjVpRGsxNGJMdmdVaW55T0pidHB3c1NRV182NW5DOW96dWQyNF9FM3hCcjA4YzlqRGlmRDNjTXJIT2IydGI4b2FsNUhUQ2dqLXhjWVJhZUpHdFpYZklOYjhfQlNKZ2lyNWJmc2ZsMnVn?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1576,81 +1576,6 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-27ce0213cba7",
-    "date": "December 1, 2026",
-    "publishedISO": "2026-12-01T18:18:00+00:00",
-    "acquirer": "Shionogi to",
-    "target": "UK biotech firm, rights to novel antifungal",
-    "headline": "Shionogi to acquire UK biotech firm, rights to novel antifungal",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "CIDRAP",
-    "summary": "Shionogi to acquire UK biotech firm, rights to novel antifungal CIDRAP",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRGF0SDVYR0JOWm1OUjBRaHdGOWFxVHk5bGdySHZUb0dlaVFMdnc4ZjNDa2lOc3FFdEplNDhiUTB4Z2NsZlVHWjJvazNGRkRwMXUydTJJbU1UTThXNkFFZlNqZFdxZEVCYnRZNTJYSG9YU2RlRVptWnk1MFMyNldjZzlBRVhsdVYxT09MYVVZa005SWFTNDdzak9zZC1peEtmYVE?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 1, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-6e4535246207",
     "date": "December 1, 2026",
     "publishedISO": "2026-12-01T17:24:49+00:00",
@@ -1839,6 +1764,156 @@ window.generatedDeals = [
         "stage": "News detected",
         "status": "complete",
         "date": "Dec 1, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-dd411e4ff44a",
+    "date": "November 30, 2026",
+    "publishedISO": "2026-11-30T22:50:12+00:00",
+    "acquirer": "Cannabis MSO Ayr Wellness to",
+    "target": "edibles maker Wana Brands",
+    "headline": "Cannabis MSO Ayr Wellness to acquire edibles maker Wana Brands",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "MJBizDaily",
+    "summary": "Cannabis MSO Ayr Wellness to acquire edibles maker Wana Brands MJBizDaily",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOHZ3eVV5UUxxZm04RGp4c2ZNcTVLY2gtNF9qVnotMGdpRDdseG9HZ1hoYkFQMnVsdVIwZk5fc2d2LVhHcXpfbkdXX3Y0Tl83V3FrT19KV3h2Q2FmVXUtdl84UXh2N0NFTl9EdWw3NjgxS1ZlY2txSTA3U3BYRExDcm9fMEd5OXoyZHBzY3N4MjVxaDE5dW5KNjJLT295VUE?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Nov 30, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-4f786fd359aa",
+    "date": "November 30, 2026",
+    "publishedISO": "2026-11-30T17:27:33+00:00",
+    "acquirer": "First Citizens",
+    "target": "assets of failed Indiana bank",
+    "headline": "First Citizens acquires assets of failed Indiana bank",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Banking Dive",
+    "summary": "First Citizens acquires assets of failed Indiana bank Banking Dive",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZmJPdTZ6clVmTkpsVHRZX3duTTYzcUpCdnJqejA5RDI1QVZ2TFgyR1Uyb2FvaXhGUkxiZkRTLTVaenB5aVVZNnBVdjBmUWYzbTdielBZSUJBRjRESDdRWV92cURDaklxNndHdzRuQ1ZTenZ2WjdjS2h4MHNvRzJsaHVXdUJoaVVubEJ3ejdkZEp2Q0hlVjFQTVBEZWNXdw?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Nov 30, 2026"
       },
       {
         "stage": "Terms verified",
@@ -2139,81 +2214,6 @@ window.generatedDeals = [
         "stage": "News detected",
         "status": "complete",
         "date": "Nov 30, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-e9ed25495de5",
-    "date": "November 28, 2026",
-    "publishedISO": "2026-11-28T11:10:32+00:00",
-    "acquirer": "Medicube Owner APR Corp",
-    "target": "Dr. Melaxin",
-    "headline": "Medicube Owner APR Corp Acquires Dr. Melaxin",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "The Business of Fashion",
-    "summary": "Medicube Owner APR Corp Acquires Dr. Melaxin The Business of Fashion",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc0M0Qk1zNTBJZnBSeUVReXk2akU1VVZSSGVqUWpWQ0VEX2lvRkFYQTJNdkZDdldjQ3FZdS00VEhWRGJ4Q0NiZVhfeHFWdlozRmFrSjdPZ0RNY2taWi0zVmdPNHJETjhhM2c3QmszcFF2Q3NUbndHMERLeFlNd1JjUQ?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Nov 28, 2026"
       },
       {
         "stage": "Terms verified",
