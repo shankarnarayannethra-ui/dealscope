@@ -1,6 +1,81 @@
 // Generated automatically. Do not edit by hand.
 window.generatedDeals = [
   {
+    "id": "news-2e933a092d2f",
+    "date": "December 6, 2026",
+    "publishedISO": "2026-12-06T14:47:28+00:00",
+    "acquirer": "A.I. Toys Remain Easy to",
+    "target": "Despite Efforts to Keep Them From Children",
+    "headline": "A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "The New York Times",
+    "summary": "A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children The New York Times",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ON0pxYjRHMkZoajRrQ2wwNU44S0dTWTU0VGZjOVFhZXI3Zm5MQnFXM2dyQzBpS1RyVEU2dmF0cFRXb0VKRi1SSE9sRTZuWnFocGoxdWpmc2p1Uy0wVWZCdEJNRlZZX3lZWGhPZHB5a0Zha2RRMEY4RE1R?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 6, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-4eb25d01af6f",
     "date": "December 6, 2026",
     "publishedISO": "2026-12-06T04:05:34+00:00",
@@ -76,13 +151,13 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-06810e57ef91",
-    "date": "December 4, 2026",
-    "publishedISO": "2026-12-04T23:46:00+00:00",
-    "acquirer": "F5 to",
-    "target": "AI agent security specialist Zenity",
-    "headline": "F5 to acquire AI agent security specialist Zenity for $700M",
-    "valueBillions": 0.7,
+    "id": "news-6d688cf49cc6",
+    "date": "December 5, 2026",
+    "publishedISO": "2026-12-05T22:21:15+00:00",
+    "acquirer": "Manson School District",
+    "target": "School Resource Officer",
+    "headline": "Manson School District Acquires School Resource Officer",
+    "valueBillions": null,
     "sector": "M&A news",
     "countries": [
       "To be confirmed"
@@ -90,8 +165,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "SiliconANGLE",
-    "summary": "F5 to acquire AI agent security specialist Zenity for $700M SiliconANGLE",
+    "sourceName": "Lake Chelan Now",
+    "summary": "Manson School District Acquires School Resource Officer Lake Chelan Now",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -108,12 +183,12 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOek1FWUlzV3JrRFRDNzB3UVBsY1JKeU1SSWhxQ1pmZ0ZjVTM4VjNGODBxa1BVUVRKMXRfN1czU2t0UXRrS1NzQzhrTmc4eXNSUHdlbk11N25kdnM1OUFoLUxib2htQkxYclUyZW9yWE1jZDJUNE5DcXBYbXRHeGFfSTZOd19pdk03TzVfU05Wd3JxMUd1WWs0czJhdw?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOFI0Wkh0XzFsLWE0XzRHT204RENtT0RkelIwVnBnbTcxTXBmbUphcFRYWGViS2ZueGVRV1BMbU9FWS1ucGdTd0hvOWlkaloxTy1mT1RMaXBaMnktRC1yWFRGbkFCX0lmNlU3RlNfSnhhcEpIcFotdXF2UGpsZ3UwMVp6WDhkTF9jT1E?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Dec 4, 2026"
+        "date": "Dec 5, 2026"
       },
       {
         "stage": "Terms verified",
@@ -526,12 +601,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-6d688cf49cc6",
+    "id": "news-ab44af6cddf9",
     "date": "December 4, 2026",
-    "publishedISO": "2026-12-04T18:03:43+00:00",
-    "acquirer": "Manson School District",
-    "target": "School Resource Officer",
-    "headline": "Manson School District Acquires School Resource Officer",
+    "publishedISO": "2026-12-04T14:32:34+00:00",
+    "acquirer": "Northwell-GoHealth to",
+    "target": "CityMD urgent care centers, including Riverhead location",
+    "headline": "Northwell-GoHealth to acquire CityMD urgent care centers, including Riverhead location",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -540,8 +615,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Lake Chelan Now",
-    "summary": "Manson School District Acquires School Resource Officer Lake Chelan Now",
+    "sourceName": "RiverheadLOCAL",
+    "summary": "Northwell-GoHealth to acquire CityMD urgent care centers, including Riverhead location RiverheadLOCAL",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -558,7 +633,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOFI0Wkh0XzFsLWE0XzRHT204RENtT0RkelIwVnBnbTcxTXBmbUphcFRYWGViS2ZueGVRV1BMbU9FWS1ucGdTd0hvOWlkaloxTy1mT1RMaXBaMnktRC1yWFRGbkFCX0lmNlU3RlNfSnhhcEpIcFotdXF2UGpsZ3UwMVp6WDhkTF9jT1E?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSTZUZ09FTTY2TnRqUDVxT3dMVzdhQkVpYmduYVhuak1WcE1uNlg1WGJ2Z0lLc3VLOEpPQ0E0T1JNUXNiSmtFeXNrZWphTXJZTFFsNmpDa2ZUNUg0OW4xQ3FTQmNEWml2SjE5MWNNNG9oYWxyRjJxZVB0SUtiOWM0UDFnMDVfX2taMkMzZnlHWDAxNUxhZlZMRDRaaHVha21zUGYzYXZTakh2MjdKUHc4Vk9tQlBEckhPeUhEUHNObnd1QQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -601,13 +676,13 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-0a73f32faaee",
+    "id": "news-63b5528ec733",
     "date": "December 4, 2026",
-    "publishedISO": "2026-12-04T18:00:44+00:00",
-    "acquirer": "Fabric",
-    "target": "virtual primary care provider PlushCare",
-    "headline": "Fabric acquires virtual primary care provider PlushCare",
-    "valueBillions": null,
+    "publishedISO": "2026-12-04T14:25:27+00:00",
+    "acquirer": "F5 to",
+    "target": "AI agent security firm Zenity",
+    "headline": "F5 to buy AI agent security firm Zenity for about $700 million",
+    "valueBillions": 0.7,
     "sector": "M&A news",
     "countries": [
       "To be confirmed"
@@ -615,8 +690,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "MobiHealthNews",
-    "summary": "Fabric acquires virtual primary care provider PlushCare MobiHealthNews",
+    "sourceName": "CyberScoop",
+    "summary": "F5 to buy AI agent security firm Zenity for about $700 million CyberScoop",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -633,7 +708,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZFZINHdCeEd0Zm5mWnNRS0QyQ3NZdl9pcFN2dHF0VjhNOVRqcUhrejFVUnpvZkJzeHhudGRWajlWQlZkeS1HMW94Z1N2TFhBUzVyNzNrN3RoUF95VWhvdEg3VUhPMmxXeWZyTHhNU1FYdDZTSnZZYmlVMGV0Q2ZBN2JfTU15Q2F2OGxEcTVkZkg3N1VpMVE?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iLWlEelViOGdPbW1YdjFZemNEUmVxRDI4UW4xb0hFeXF3R25VMlBablVwbEhHVHR0cUYxSnA0R2xSNHhhLUYzV0xQaXdLWEVuWnpWbjQ5ZUZzamhpbHdpZlVncFR1WFJxc1hSWFhZdw?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -676,12 +751,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-9d920316e067",
+    "id": "news-a4072713f6ae",
     "date": "December 4, 2026",
-    "publishedISO": "2026-12-04T16:27:50+00:00",
-    "acquirer": "Flo Health",
-    "target": "Elektra Health to expand into telemedicine",
-    "headline": "Flo Health acquires Elektra Health to expand into telemedicine",
+    "publishedISO": "2026-12-04T12:00:00+00:00",
+    "acquirer": "STMicroelectronics",
+    "target": "PICadvanced | Business | Dec 2026",
+    "headline": "STMicroelectronics Acquires PICadvanced | Business | Dec 2026",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -690,8 +765,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "MobiHealthNews",
-    "summary": "Flo Health acquires Elektra Health to expand into telemedicine MobiHealthNews",
+    "sourceName": "Photonics Spectra",
+    "summary": "STMicroelectronics Acquires PICadvanced | Business | Dec 2026 Photonics Spectra",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -708,7 +783,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSHhIN05Cd2lSZ3J4aktKeUlVWVNSaW45bXJMa2xsMkdpSmVha1h2cEFlOXpESU5tRXZfT2FSS21tSUpLTndQVU5LZ2JDaUhDNUZYU1JoZHNGNjFCUUM3UDdRdFBwQXlYQ2k1U01JczNxTXMyNlhqUUpFb1FLMlZmTGt2dVo2RnBLOVdFdEdxQkdSUWhZ?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ0thM25mTTVabmpEQjFsQVY4SHBObkJUVTRHQXZMODVzdThod3h4dUhXWXM2aEl3ODdwQ3N6YTVUTTRMaUl2X2FTcHo1UnQ1QWpPb1BDWXBNbjdXSGRtelowaE5PSlpPc3lSVHBCWTIxVGZoYWViX0UtZXJEVmxnZ1plRjhCZUlD?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1051,6 +1126,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-266e6be8ebd1",
+    "date": "December 3, 2026",
+    "publishedISO": "2026-12-03T12:18:34+00:00",
+    "acquirer": "The Hershey Company Announces Intent to",
+    "target": "BUILT Brands",
+    "headline": "The Hershey Company Announces Intent to Acquire BUILT Brands",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "The Hershey Company",
+    "summary": "The Hershey Company Announces Intent to Acquire BUILT Brands The Hershey Company",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbldHV1ZtZWxoNjVSemtCa2pXUGRPTWNPQlpOYXlueHRYWGxTS1NkNkVvOFJPZnp0ak5qbVpZU1dIMjBYOFBYQWEwYkdkeGxYaFJPT3NPbm1oaDNKTHNNTkVqaTFEWkxoSlpYV1RxeU4ydGRpU2RiUG1OUC1rZDZjcVpUYjA2bVZhYnYzaDBDVkJnd1ZNNC1CclNrV0dJSi1QTjkzb1RxNlpLbElwR3hZeGs3YVFpaFA5Z1o0andYd1oxVS1ULWpfbkI3MUpYZ0xJelRyY01vbzRtcUhE?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 3, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-ece827c57740",
     "date": "December 3, 2026",
     "publishedISO": "2026-12-03T07:19:00+00:00",
@@ -1234,81 +1384,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQTI5R1A3Sml6VU1ZWlUxVWpzM0I2TVdEQ1Zab0pBbHpDd0Q2UjNNbFBnakZKWVAxa0pKODJqU2lpbkFTYm02SkI3ajBrMjRBN3NsdXUyWEFHZVJRMmFOaWJFNlZYRl9TS2NMNTJsdHBQcU9QTk5feWZYcW50WTI2TEUxTHppMUhJMkZGM0ZUU2htalRWaE1TR0NR?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 2, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-0ddc27da68f7",
-    "date": "December 2, 2026",
-    "publishedISO": "2026-12-02T20:37:09+00:00",
-    "acquirer": "It’s not too late to",
-    "target": "CrowdStrike and Palo Alto. Here are 3 levels to consider",
-    "headline": "It’s not too late to buy CrowdStrike and Palo Alto. Here are 3 levels to consider",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "CNBC",
-    "summary": "It’s not too late to buy CrowdStrike and Palo Alto. Here are 3 levels to consider CNBC",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaUUxdXB4VTl6emk0SGRCZXBiajA1MlRGemZGOFl5S1d5ck5tNDlEN0JsbnF5WnpMMHNkemg0enNaYzdRZjhHSTNObzRqNU0tRERNaUlhQ0ZxdHJjNmM3NHJrcTZlbHJzbmRZVU9aQVVTVHpBVGE5QmpxdnJKUFNLWFNnNVFuNm54c0FOQlB0SXVFM29vR2FPbHF6b1RmNUYxdm52MHNveWdWS2VZdXFhOWxVcjIydGtjOHJjdkJVS2lxRms3UUxuRmVB?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1651,81 +1726,6 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-df34db24b4db",
-    "date": "December 1, 2026",
-    "publishedISO": "2026-12-01T17:14:44+00:00",
-    "acquirer": "Washington state credit union to",
-    "target": "Arizona bank",
-    "headline": "Washington state credit union to buy Arizona bank",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Banking Dive",
-    "summary": "Washington state credit union to buy Arizona bank Banking Dive",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM0JuaEVHQ0pnMFZuSEJqVjRqbnluT2xtMnVjWm9PY0E3VjY2c1E0ci1yU2l4UGJDSmc2U0ViVGg1X3Z5VERiZ3V1R21MWWxCNkJrVjQ3bVo0cWdHWGNTbEpEUG52Wi16VTM0b1I3RWxzUmx5djM1SVh3Z291enEwZkFZZnhmT2N3d0E4aXZ0bzBxS3lV?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 1, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-367c2a279e0e",
     "date": "December 1, 2026",
     "publishedISO": "2026-12-01T08:50:00+00:00",
@@ -1876,6 +1876,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-dd411e4ff44a",
+    "date": "November 30, 2026",
+    "publishedISO": "2026-11-30T22:50:12+00:00",
+    "acquirer": "Cannabis MSO Ayr Wellness to",
+    "target": "edibles maker Wana Brands",
+    "headline": "Cannabis MSO Ayr Wellness to acquire edibles maker Wana Brands",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "MJBizDaily",
+    "summary": "Cannabis MSO Ayr Wellness to acquire edibles maker Wana Brands MJBizDaily",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOHZ3eVV5UUxxZm04RGp4c2ZNcTVLY2gtNF9qVnotMGdpRDdseG9HZ1hoYkFQMnVsdVIwZk5fc2d2LVhHcXpfbkdXX3Y0Tl83V3FrT19KV3h2Q2FmVXUtdl84UXh2N0NFTl9EdWw3NjgxS1ZlY2txSTA3U3BYRExDcm9fMEd5OXoyZHBzY3N4MjVxaDE5dW5KNjJLT295VUE?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Nov 30, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-4f786fd359aa",
     "date": "November 30, 2026",
     "publishedISO": "2026-11-30T17:27:33+00:00",
@@ -1984,81 +2059,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVlJVMmozREdKUGluUzdhVVpfR3hwbzRxbThoV21pZnl0b1c3SURkZHdHNG5HcjNGeDJjcDNxblJNZUVqM2x2UG9SRGJJcl9xX0hqdzZUVWpZMk1KdzU4ZDZpT1AxNVNidEtSNVVUbFk5aHB5ZDhTY2lZMWdOMXZfY3puemNtV3JnQkE?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Nov 30, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-3be4760d208b",
-    "date": "November 30, 2026",
-    "publishedISO": "2026-11-30T14:06:38+00:00",
-    "acquirer": "CVC DIF to",
-    "target": "leading Swedish district heating business Vattenfall Värme",
-    "headline": "CVC DIF to acquire leading Swedish district heating business Vattenfall Värme",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "CVC Capital Partners",
-    "summary": "CVC DIF to acquire leading Swedish district heating business Vattenfall Värme CVC Capital Partners",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVjB1UDRvLVN0QXFZUTRVYjlDUGFpX096c2VJOFc0RHpIVk14RzRwa2NTZzZTdkFyRV9BUUZocFlEaEktYVNrTVAzVVNtMjFTNExqRnNBMGZ1WFN6ekFiY2kwbDFYNlFYajhGVmo0WWZETU5aUm1ncGtVSGlYUUFPbWlJcW9ORzRTLTlCRUQyY1l0dC1GWTlRYWQ2dk1taV9GNmRhcnZiTU1ZbE9DVm1oT0YwQ3U0Zw?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
