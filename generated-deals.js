@@ -1,6 +1,81 @@
 // Generated automatically. Do not edit by hand.
 window.generatedDeals = [
   {
+    "id": "news-4eb25d01af6f",
+    "date": "December 6, 2026",
+    "publishedISO": "2026-12-06T04:05:34+00:00",
+    "acquirer": "WILLIAMS: It’s time to",
+    "target": "stock in Iowa State basketball",
+    "headline": "WILLIAMS: It’s time to buy stock in Iowa State basketball",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Cyclone Fanatic",
+    "summary": "WILLIAMS: It’s time to buy stock in Iowa State basketball Cyclone Fanatic",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMTdXRnRUdDFWUmZ6a0JUZ3FucTQ5UHdXVU5yYlF0Zm8wNEgzWTdhc25neEdNcGhleDVXaS1nRS1aSzdwejY4OEI0WXN6a2FIYlhzMVAtZngxVWVHX1BUQU9hM2RKY25fUk1TSmo5aExBUk5IdDE3T25NU0p6TFhPZlhyVl90WXlEbGJpUjVDLWZNQVl4NVE?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 6, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-06810e57ef91",
     "date": "December 4, 2026",
     "publishedISO": "2026-12-04T23:46:00+00:00",
@@ -301,6 +376,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-aa67e2e2fb55",
+    "date": "December 4, 2026",
+    "publishedISO": "2026-12-04T19:41:00+00:00",
+    "acquirer": "Masterworks",
+    "target": "Rally, Bringing Fractional Platform’s 100,000-Plus Users Into Art Business",
+    "headline": "Masterworks Acquires Rally, Bringing Fractional Platform’s 100,000-Plus Users Into Art Business",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "ARTnews.com",
+    "summary": "Masterworks Acquires Rally, Bringing Fractional Platform’s 100,000-Plus Users Into Art Business ARTnews.com",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaVlqNVJHRC00NFRGMGxPZW14NE5RUlQxQWRtWjJOamhLMkE0VjdPUFplakFodTFZQ3lXaGRmb1I5SlIzOE92dDlaZDVMS09Db2hnRmVPRDJDYW1JaDUxYWdwM1RZUVBUVTlBc2tFMjRPZUxUcDlkbFpmVFktVmR6WGUwc1pZR3ZjdUEtajU4b0pLNGJfb0QyVVQwTlUzd1BwQklRd2czNkNoYjEy?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 4, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-d4558e6f4992",
     "date": "December 4, 2026",
     "publishedISO": "2026-12-04T18:24:16+00:00",
@@ -451,12 +601,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-a4072713f6ae",
+    "id": "news-0a73f32faaee",
     "date": "December 4, 2026",
-    "publishedISO": "2026-12-04T12:00:00+00:00",
-    "acquirer": "STMicroelectronics",
-    "target": "PICadvanced | Business | Dec 2026",
-    "headline": "STMicroelectronics Acquires PICadvanced | Business | Dec 2026",
+    "publishedISO": "2026-12-04T18:00:44+00:00",
+    "acquirer": "Fabric",
+    "target": "virtual primary care provider PlushCare",
+    "headline": "Fabric acquires virtual primary care provider PlushCare",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -465,8 +615,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Photonics Spectra",
-    "summary": "STMicroelectronics Acquires PICadvanced | Business | Dec 2026 Photonics Spectra",
+    "sourceName": "MobiHealthNews",
+    "summary": "Fabric acquires virtual primary care provider PlushCare MobiHealthNews",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -483,7 +633,82 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ0thM25mTTVabmpEQjFsQVY4SHBObkJUVTRHQXZMODVzdThod3h4dUhXWXM2aEl3ODdwQ3N6YTVUTTRMaUl2X2FTcHo1UnQ1QWpPb1BDWXBNbjdXSGRtelowaE5PSlpPc3lSVHBCWTIxVGZoYWViX0UtZXJEVmxnZ1plRjhCZUlD?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZFZINHdCeEd0Zm5mWnNRS0QyQ3NZdl9pcFN2dHF0VjhNOVRqcUhrejFVUnpvZkJzeHhudGRWajlWQlZkeS1HMW94Z1N2TFhBUzVyNzNrN3RoUF95VWhvdEg3VUhPMmxXeWZyTHhNU1FYdDZTSnZZYmlVMGV0Q2ZBN2JfTU15Q2F2OGxEcTVkZkg3N1VpMVE?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 4, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-9d920316e067",
+    "date": "December 4, 2026",
+    "publishedISO": "2026-12-04T16:27:50+00:00",
+    "acquirer": "Flo Health",
+    "target": "Elektra Health to expand into telemedicine",
+    "headline": "Flo Health acquires Elektra Health to expand into telemedicine",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "MobiHealthNews",
+    "summary": "Flo Health acquires Elektra Health to expand into telemedicine MobiHealthNews",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSHhIN05Cd2lSZ3J4aktKeUlVWVNSaW45bXJMa2xsMkdpSmVha1h2cEFlOXpESU5tRXZfT2FSS21tSUpLTndQVU5LZ2JDaUhDNUZYU1JoZHNGNjFCUUM3UDdRdFBwQXlYQ2k1U01JczNxTXMyNlhqUUpFb1FLMlZmTGt2dVo2RnBLOVdFdEdxQkdSUWhZ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -559,81 +784,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTjFzVVlnX0hfblJ5bkNHcjZFemJxYi13c1RDRWdMTTFBelhVQk5wRGVLYWRHWTExR2RlWWhPV1VrejRzQ2Y2V3A1S1Q4WFFZY2xzTXNOcTNVVTVDNmJGUGduVnB2cFlUNlZCWTdxNXBnRXlWTTczenJvaGN6anpUS0NZWTVKZkM3RDU3MkdHVms0RXYtQ1VYbU9neFgtOFpnczh1bDM5QTV0X1VLZm1ob3VJR2lEUkFueUlIcA?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 3, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-b668a36eedba",
-    "date": "December 3, 2026",
-    "publishedISO": "2026-12-03T20:47:57+00:00",
-    "acquirer": "Hershey to",
-    "target": "protein bar maker Built",
-    "headline": "Hershey to buy protein bar maker Built for $2.8B",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Food Dive",
-    "summary": "Hershey to buy protein bar maker Built for $2.8B Food Dive",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUVVrNUl4X0hjbHFJSVdiOGN6VXktRG55Sm0wTkhsdjc0MWk3UXhfOVh3Ync3N1czTTMtNGwwb3lfUDh3UHNmWTYtYVNuX3djei02WTBBTHdxNTNKeU1TeFdpNGpXNm9EaFgxbHpMTHFmQlk3N2JPT29BSVVLQnZRZTNQUjZsNTJnNUJJdmhKeEM3NWVt?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -903,7 +1053,7 @@ window.generatedDeals = [
   {
     "id": "news-ece827c57740",
     "date": "December 3, 2026",
-    "publishedISO": "2026-12-03T07:23:28+00:00",
+    "publishedISO": "2026-12-03T07:19:00+00:00",
     "acquirer": "STMicro to",
     "target": "Portugal's PICadvanced to bolster silicon photonics",
     "headline": "STMicro to buy Portugal's PICadvanced to bolster silicon photonics for AI",
@@ -1159,156 +1309,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaUUxdXB4VTl6emk0SGRCZXBiajA1MlRGemZGOFl5S1d5ck5tNDlEN0JsbnF5WnpMMHNkemg0enNaYzdRZjhHSTNObzRqNU0tRERNaUlhQ0ZxdHJjNmM3NHJrcTZlbHJzbmRZVU9aQVVTVHpBVGE5QmpxdnJKUFNLWFNnNVFuNm54c0FOQlB0SXVFM29vR2FPbHF6b1RmNUYxdm52MHNveWdWS2VZdXFhOWxVcjIydGtjOHJjdkJVS2lxRms3UUxuRmVB?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 2, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-4bd7e00f8793",
-    "date": "December 2, 2026",
-    "publishedISO": "2026-12-02T16:41:45+00:00",
-    "acquirer": "Waste Connections",
-    "target": "South Dakota MRF operator",
-    "headline": "Waste Connections acquires South Dakota MRF operator",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Waste Dive",
-    "summary": "Waste Connections acquires South Dakota MRF operator Waste Dive",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV2xKUW1nSnZSTXdObG1DV3RDUExwUWZsa1JZR0IzRjZ3cjM0WVhDaEhUZkJqRUcwX2hQRmVoNjVpRGsxNGJMdmdVaW55T0pidHB3c1NRV182NW5DOW96dWQyNF9FM3hCcjA4YzlqRGlmRDNjTXJIT2IydGI4b2FsNUhUQ2dqLXhjWVJhZUpHdFpYZklOYjhfQlNKZ2lyNWJmc2ZsMnVn?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 2, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-2e73203bbb49",
-    "date": "December 2, 2026",
-    "publishedISO": "2026-12-02T14:03:53+00:00",
-    "acquirer": "Fender",
-    "target": "intellectual property and trademarks of G&L: “To Leo, we say: ‘Welcome home’”",
-    "headline": "Fender acquires intellectual property and trademarks of G&L: “To Leo, we say: ‘Welcome home’”",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Guitar.com",
-    "summary": "Fender acquires intellectual property and trademarks of G&L: “To Leo, we say: ‘Welcome home’” Guitar.com",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zLUVkRFRFVnZzaTNzLUdCVXF4OTlIdUNZRVcwVkh2R1BOSlVJcmdPM3FqdTlTX3c1ZzFHY0Q0aTFObTFadm5ZOF9NaTdSQmNMQ01YVHRpMXFFbWVERzVwYUFOQVVjanpJV0doS01RZGlWam8?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1801,12 +1801,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-dd411e4ff44a",
-    "date": "November 30, 2026",
-    "publishedISO": "2026-11-30T22:50:12+00:00",
-    "acquirer": "Cannabis MSO Ayr Wellness to",
-    "target": "edibles maker Wana Brands",
-    "headline": "Cannabis MSO Ayr Wellness to acquire edibles maker Wana Brands",
+    "id": "news-5a56af032233",
+    "date": "December 1, 2026",
+    "publishedISO": "2026-12-01T08:00:00+00:00",
+    "acquirer": "How to",
+    "target": "a Little More Happiness This Holiday Season",
+    "headline": "How to Buy a Little More Happiness This Holiday Season",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1815,8 +1815,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "MJBizDaily",
-    "summary": "Cannabis MSO Ayr Wellness to acquire edibles maker Wana Brands MJBizDaily",
+    "sourceName": "UC San Diego Today",
+    "summary": "How to Buy a Little More Happiness This Holiday Season UC San Diego Today",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1833,12 +1833,12 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOHZ3eVV5UUxxZm04RGp4c2ZNcTVLY2gtNF9qVnotMGdpRDdseG9HZ1hoYkFQMnVsdVIwZk5fc2d2LVhHcXpfbkdXX3Y0Tl83V3FrT19KV3h2Q2FmVXUtdl84UXh2N0NFTl9EdWw3NjgxS1ZlY2txSTA3U3BYRExDcm9fMEd5OXoyZHBzY3N4MjVxaDE5dW5KNjJLT295VUE?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdk5XTUtqM08wZUEzX0VSOE1oZlI1c0kxWmd2RkM1OUdWX1JUR3FDeTlkOUhMQ3pRNUFrRXFjMnVvVFBjY3FpaUVVa1pqUFZ0MVptRzR6TDM4UE11anJaQ19EVjRyV1lPME85QXVFMXZrQmxYb3BKXzlQMW9ydzNzNGl5dUVDWDJKdzJZ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Nov 30, 2026"
+        "date": "Dec 1, 2026"
       },
       {
         "stage": "Terms verified",
