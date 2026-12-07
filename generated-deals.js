@@ -1,6 +1,231 @@
 // Generated automatically. Do not edit by hand.
 window.generatedDeals = [
   {
+    "id": "news-d727ab79a33c",
+    "date": "December 7, 2026",
+    "publishedISO": "2026-12-07T07:25:29+00:00",
+    "acquirer": "Core & Main to",
+    "target": "Harrington Process Solutions",
+    "headline": "Core & Main to Acquire Harrington Process Solutions for $2.05 Billion",
+    "valueBillions": 2.05,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "WSJ",
+    "summary": "Core & Main to Acquire Harrington Process Solutions for $2.05 Billion WSJ",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSHh3cjFfcW16ZW9nbGxHSmJ0VlBlaFFGSDduRWduQnp0UW9QMFZvNFhvVVRFRFdrV1laZTNmSWlsNDRFa215V1c5VTZCRmVYWUhoaGgzUnh1YW9lZVNIVWdQWk5KMEtBSm9LYzlrVHNTUkdxX2UtNVdtakFDWndEdlhIQWRDMW4wWTJ2NW9GejNjZUkwUlpraWNLVTNDcUZxb0tkbHlYQi1TN2NnNWtfZ3VWdU5xQQ?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 7, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-3b0ffc0e0770",
+    "date": "December 6, 2026",
+    "publishedISO": "2026-12-06T18:10:20+00:00",
+    "acquirer": "DHS",
+    "target": "Controversial Immigrant Detention Center Delaney Hall",
+    "headline": "DHS Agrees to Buy Controversial Immigrant Detention Center Delaney Hall",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Mother Jones",
+    "summary": "DHS Agrees to Buy Controversial Immigrant Detention Center Delaney Hall Mother Jones",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTnoxY1I5Vkc3eGNUSWcwYnlTbnF0MGJwRW9MaHBCLWxfZ0dydjJUZnRObUFERFI1bDMtWU5pbjZWR2s4NkNTcDBiUC1Za0lRa1NSV3VQLWtaYy1Yd3NFZEVmdHZNc19KNFNHSWdYTms1RmNZT296aU90OHVaMkVvNURDcnNHa3hWdi0xUVFkNE8xZDFVREhmZGtYZEk3X0pjc3hrU2JkdVRYSmNiY3RmbTdkeHBOMUxzS1VnUXFtOVVFTlktVVE?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 6, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-83ed5411345c",
+    "date": "December 6, 2026",
+    "publishedISO": "2026-12-06T16:32:29+00:00",
+    "acquirer": "DHS enters into contract to",
+    "target": "Delaney Hall immigration detention center in Newark",
+    "headline": "DHS enters into contract to buy Delaney Hall immigration detention center in Newark",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "The Jersey Vindicator",
+    "summary": "DHS enters into contract to buy Delaney Hall immigration detention center in Newark The Jersey Vindicator",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY3B6RTJrNGJUQmI1U2wweUtJNHdodmZ0c09Pa2M4R1d3aHd6eFA3VWNiaHpwSElqbi1RUm1rOHl6ZElFVTdYRVF5Z3d0VGlmdFpJaWRELTFrNmpOOURtWi1kenV5dWV1ZmY5VnlfbS1sNG5SVUhmOFNKMkVUak9zVm5uaFJxN3p0WDBNX2dFSXRMc18yOXZ1dTBZUDNGVTZhM0ZqVmgyX0JUX2h1M0JJeDRDbFBIb1NxR21UN05fV0QxQQ?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 6, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-2e933a092d2f",
     "date": "December 6, 2026",
     "publishedISO": "2026-12-06T14:47:28+00:00",
@@ -151,12 +376,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-6d688cf49cc6",
+    "id": "news-a7e99487cdb6",
     "date": "December 5, 2026",
-    "publishedISO": "2026-12-05T22:21:15+00:00",
-    "acquirer": "Manson School District",
-    "target": "School Resource Officer",
-    "headline": "Manson School District Acquires School Resource Officer",
+    "publishedISO": "2026-12-05T21:41:22+00:00",
+    "acquirer": "Federal government",
+    "target": "Delaney Hall from GEO Group",
+    "headline": "Federal government agrees to buy Delaney Hall from GEO Group",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -165,8 +390,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Lake Chelan Now",
-    "summary": "Manson School District Acquires School Resource Officer Lake Chelan Now",
+    "sourceName": "Project Salt Box",
+    "summary": "Federal government agrees to buy Delaney Hall from GEO Group Project Salt Box",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -183,7 +408,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOFI0Wkh0XzFsLWE0XzRHT204RENtT0RkelIwVnBnbTcxTXBmbUphcFRYWGViS2ZueGVRV1BMbU9FWS1ucGdTd0hvOWlkaloxTy1mT1RMaXBaMnktRC1yWFRGbkFCX0lmNlU3RlNfSnhhcEpIcFotdXF2UGpsZ3UwMVp6WDhkTF9jT1E?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZWkJRRGRUQm9KQnU2VzI1eEsxcU9XY2VfVzhsVUtpTjNJVFZSTmRGU2lLeDRiZEhsOHRPZFlZQzZKZlJsTUYzWXdZY0FDN0p4cHRoSmMydWVhRklWLU9oeE5xdi1ITnpiOFF0aXhQRGphdE0?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -259,231 +484,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYkh3UjIzdDNwbWNwTlZCUl9lWk1vT3VibEdYa0IzdkFMQjZiNDJ6d2R2amhJempaeGNvYnhaTk5uUlFTMkdwVTB5c2piRXJIY3plUjBfb0JiMWFGUTVrbWtRZTJ4azJqbFNxNFE2OXI2MzdJV2xEd2tCeU9qVUV2R09hLVBTckk?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 4, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-ab634cf0ea26",
-    "date": "December 4, 2026",
-    "publishedISO": "2026-12-04T20:33:58+00:00",
-    "acquirer": "Mercer Advisors",
-    "target": "Foresight Business Solutions in Pennsylvania",
-    "headline": "Mercer Advisors Acquires Foresight Business Solutions in Pennsylvania",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Inside Public Accounting",
-    "summary": "Mercer Advisors Acquires Foresight Business Solutions in Pennsylvania Inside Public Accounting",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT20wTTBQVHFUNTJmV2pHajRtQzdIZlNyamh5Qzd3LVRiTG5WaFFYOGtTNjlUdjFEWlFkZFpJbTJUamFtdjhsVjlTS0RZcjR1MjVtcUtTeWplTG9uRWVGNU5NeFM2SkZhazVuanVLWC1qcFRodVdYcFc5VkNPTTJrcGlCRkV3cm9DNk5vQ3JIUXlnVHUxZmVyTDd2QlV5TlhTY2VFbXpOTUFNQlk0ZVpLdThWaVRIYWc?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 4, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-f5ced84c4e82",
-    "date": "December 4, 2026",
-    "publishedISO": "2026-12-04T19:48:46+00:00",
-    "acquirer": "Forvis Mazars",
-    "target": "Health Financial Systems Assets",
-    "headline": "Forvis Mazars Agrees to Acquire Health Financial Systems Assets",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Inside Public Accounting",
-    "summary": "Forvis Mazars Agrees to Acquire Health Financial Systems Assets Inside Public Accounting",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOblRTVVJIYmhXdnh0Q0JwVG5TTmNfYmg0aFh2bHJacmFWMHBaNmNhTXFBUngzS2NIYW9xZE11S2ZDR3c0N3oyN0N4anFXRVRvM3JndjBFRnJjZ0VVXzZSSURXbHczSnBvb1RPTGFqYjBGVy11SHBQY1BaQTBVMUMza1diQ092a2dHSVhmMThwNkJRQXpLNTRZRlBuQlN2azVDeGFiNzJ2QlpqRzM1d3RN?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 4, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-aa67e2e2fb55",
-    "date": "December 4, 2026",
-    "publishedISO": "2026-12-04T19:41:00+00:00",
-    "acquirer": "Masterworks",
-    "target": "Rally, Bringing Fractional Platform’s 100,000-Plus Users Into Art Business",
-    "headline": "Masterworks Acquires Rally, Bringing Fractional Platform’s 100,000-Plus Users Into Art Business",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "ARTnews.com",
-    "summary": "Masterworks Acquires Rally, Bringing Fractional Platform’s 100,000-Plus Users Into Art Business ARTnews.com",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaVlqNVJHRC00NFRGMGxPZW14NE5RUlQxQWRtWjJOamhLMkE0VjdPUFplakFodTFZQ3lXaGRmb1I5SlIzOE92dDlaZDVMS09Db2hnRmVPRDJDYW1JaDUxYWdwM1RZUVBUVTlBc2tFMjRPZUxUcDlkbFpmVFktVmR6WGUwc1pZR3ZjdUEtajU4b0pLNGJfb0QyVVQwTlUzd1BwQklRd2czNkNoYjEy?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -751,12 +751,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-a4072713f6ae",
-    "date": "December 4, 2026",
-    "publishedISO": "2026-12-04T12:00:00+00:00",
-    "acquirer": "STMicroelectronics",
-    "target": "PICadvanced | Business | Dec 2026",
-    "headline": "STMicroelectronics Acquires PICadvanced | Business | Dec 2026",
+    "id": "news-69e2255a89a8",
+    "date": "December 3, 2026",
+    "publishedISO": "2026-12-03T22:47:34+00:00",
+    "acquirer": "Hershey’s $2.8B acquisition of Built highlights CPG race to",
+    "target": "growth",
+    "headline": "Hershey’s $2.8B acquisition of Built highlights CPG race to buy growth",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -765,8 +765,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Photonics Spectra",
-    "summary": "STMicroelectronics Acquires PICadvanced | Business | Dec 2026 Photonics Spectra",
+    "sourceName": "FoodNavigator.com",
+    "summary": "Hershey’s $2.8B acquisition of Built highlights CPG race to buy growth FoodNavigator.com",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -783,12 +783,12 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ0thM25mTTVabmpEQjFsQVY4SHBObkJUVTRHQXZMODVzdThod3h4dUhXWXM2aEl3ODdwQ3N6YTVUTTRMaUl2X2FTcHo1UnQ1QWpPb1BDWXBNbjdXSGRtelowaE5PSlpPc3lSVHBCWTIxVGZoYWViX0UtZXJEVmxnZ1plRjhCZUlD?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTjFzVVlnX0hfblJ5bkNHcjZFemJxYi13c1RDRWdMTTFBelhVQk5wRGVLYWRHWTExR2RlWWhPV1VrejRzQ2Y2V3A1S1Q4WFFZY2xzTXNOcTNVVTVDNmJGUGduVnB2cFlUNlZCWTdxNXBnRXlWTTczenJvaGN6anpUS0NZWTVKZkM3RDU3MkdHVms0RXYtQ1VYbU9neFgtOFpnczh1bDM5QTV0X1VLZm1ob3VJR2lEUkFueUlIcA?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Dec 4, 2026"
+        "date": "Dec 3, 2026"
       },
       {
         "stage": "Terms verified",
@@ -826,12 +826,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-69e2255a89a8",
+    "id": "news-8945afe969ca",
     "date": "December 3, 2026",
-    "publishedISO": "2026-12-03T22:47:34+00:00",
-    "acquirer": "Hershey’s $2.8B acquisition of Built highlights CPG race to",
-    "target": "growth",
-    "headline": "Hershey’s $2.8B acquisition of Built highlights CPG race to buy growth",
+    "publishedISO": "2026-12-03T17:05:24+00:00",
+    "acquirer": "Activision",
+    "target": "Methodical Games to Develop Next ‘Halo’",
+    "headline": "Activision Acquires Methodical Games to Develop Next ‘Halo’",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -840,8 +840,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "FoodNavigator.com",
-    "summary": "Hershey’s $2.8B acquisition of Built highlights CPG race to buy growth FoodNavigator.com",
+    "sourceName": "The Hollywood Reporter",
+    "summary": "Activision Acquires Methodical Games to Develop Next ‘Halo’ The Hollywood Reporter",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -858,7 +858,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTjFzVVlnX0hfblJ5bkNHcjZFemJxYi13c1RDRWdMTTFBelhVQk5wRGVLYWRHWTExR2RlWWhPV1VrejRzQ2Y2V3A1S1Q4WFFZY2xzTXNOcTNVVTVDNmJGUGduVnB2cFlUNlZCWTdxNXBnRXlWTTczenJvaGN6anpUS0NZWTVKZkM3RDU3MkdHVms0RXYtQ1VYbU9neFgtOFpnczh1bDM5QTV0X1VLZm1ob3VJR2lEUkFueUlIcA?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaW5DZXJPQ3RYSXZ5MnlTbDloQXZIZk5jV2swMUdjbEpaYnp5V3VVYVZJcndRVS1iZTFlbGtfVFdwMmJqN2xNZGVVbWRFR3Bsc1p3RUs5WVB3aDE3RHF3M3F2Z25XR2lzdWFKaVVYSktDaldmeE90cEJmeERyekdrcjdIUGFmNERCYm5tNEx1UXFBRWh5aGFmd1I5c0I1Y1lacEcyS2hua2NqWG4yVFpqTl80Rkd0dGJjZzdKLWZSMThjNkE?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1009,81 +1009,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRjdjTFlxVWRGWEN4UVA0a3QteWVEQkFseURhSmx2a3lPMm5pN1RNOVJHdm9aV3kwUEEzcEJlRXYxb2ZsVERsZEJEZ1djZVJUckQ1ZGpoNUN5eENPWllVbXBrZ3hEbXR3cUlHQjJSX2ptOVZaa2NIQzdNR2FEU2REcHg1Sjg5Y010b3FHQzdiZFQtQUhkZUhjMEd1a0d6U3NpemtxeWp4Y3Y1QzZVd1gzR25B?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 3, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-d727ab79a33c",
-    "date": "December 3, 2026",
-    "publishedISO": "2026-12-03T13:24:00+00:00",
-    "acquirer": "Core & Main to",
-    "target": "Harrington Process Solutions",
-    "headline": "Core & Main to Acquire Harrington Process Solutions for $2.05 Billion",
-    "valueBillions": 2.05,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "WSJ",
-    "summary": "Core & Main to Acquire Harrington Process Solutions for $2.05 Billion WSJ",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSHh3cjFfcW16ZW9nbGxHSmJ0VlBlaFFGSDduRWduQnp0UW9QMFZvNFhvVVRFRFdrV1laZTNmSWlsNDRFa215V1c5VTZCRmVYWUhoaGgzUnh1YW9lZVNIVWdQWk5KMEtBSm9LYzlrVHNTUkdxX2UtNVdtakFDWndEdlhIQWRDMW4wWTJ2NW9GejNjZUkwUlpraWNLVTNDcUZxb0tkbHlYQi1TN2NnNWtfZ3VWdU5xQQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1384,6 +1309,156 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQTI5R1A3Sml6VU1ZWlUxVWpzM0I2TVdEQ1Zab0pBbHpDd0Q2UjNNbFBnakZKWVAxa0pKODJqU2lpbkFTYm02SkI3ajBrMjRBN3NsdXUyWEFHZVJRMmFOaWJFNlZYRl9TS2NMNTJsdHBQcU9QTk5feWZYcW50WTI2TEUxTHppMUhJMkZGM0ZUU2htalRWaE1TR0NR?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 2, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-4bd7e00f8793",
+    "date": "December 2, 2026",
+    "publishedISO": "2026-12-02T16:41:45+00:00",
+    "acquirer": "Waste Connections",
+    "target": "South Dakota MRF operator",
+    "headline": "Waste Connections acquires South Dakota MRF operator",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Waste Dive",
+    "summary": "Waste Connections acquires South Dakota MRF operator Waste Dive",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV2xKUW1nSnZSTXdObG1DV3RDUExwUWZsa1JZR0IzRjZ3cjM0WVhDaEhUZkJqRUcwX2hQRmVoNjVpRGsxNGJMdmdVaW55T0pidHB3c1NRV182NW5DOW96dWQyNF9FM3hCcjA4YzlqRGlmRDNjTXJIT2IydGI4b2FsNUhUQ2dqLXhjWVJhZUpHdFpYZklOYjhfQlNKZ2lyNWJmc2ZsMnVn?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 2, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-2e73203bbb49",
+    "date": "December 2, 2026",
+    "publishedISO": "2026-12-02T14:03:53+00:00",
+    "acquirer": "Fender",
+    "target": "intellectual property and trademarks of G&L: “To Leo, we say: ‘Welcome home’”",
+    "headline": "Fender acquires intellectual property and trademarks of G&L: “To Leo, we say: ‘Welcome home’”",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Guitar.com",
+    "summary": "Fender acquires intellectual property and trademarks of G&L: “To Leo, we say: ‘Welcome home’” Guitar.com",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zLUVkRFRFVnZzaTNzLUdCVXF4OTlIdUNZRVcwVkh2R1BOSlVJcmdPM3FqdTlTX3c1ZzFHY0Q0aTFObTFadm5ZOF9NaTdSQmNMQ01YVHRpMXFFbWVERzVwYUFOQVVjanpJV0doS01RZGlWam8?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -2134,81 +2209,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaDduX1NBdVZGc3RsTHpvYnY5TU1uLXBwMEcyRkRLR1BHd3NuMVJHOERia1lwVEE0bFpGb1BuQm92bU9Id3JxMktfN05ta19xLTZBM2x5eE1PdGFXZF9fb0treUo4NzNJekRubmphdFNIZ0tWWlM2a0pRcXRkclZKR2N4VHFSZ1V1Zk1mM1NOVXRxX1JuSVdnZU1zYU91R3JFNVhMMnk3bmNpUXRJZnc?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Nov 30, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-6f1c21819549",
-    "date": "November 30, 2026",
-    "publishedISO": "2026-11-30T08:05:41+00:00",
-    "acquirer": "India's Zydus Life to",
-    "target": "Swiss drugmaker Sintetica",
-    "headline": "India's Zydus Life to buy Swiss drugmaker Sintetica in a deal worth $227 million",
-    "valueBillions": 0.227,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Reuters",
-    "summary": "India's Zydus Life to buy Swiss drugmaker Sintetica in a deal worth $227 million Reuters",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZjhESklKMFM1dlVLV1hDMkpiVjM1NFBIcDdFS2hmVzdtTkVTOGg1Q3BlRjVncklmdHpDYzNZWU9CWldJbDhJUDB1R1UyZkRPcnZtUlpSS0JfcjhHTGwwUFBaZ2ROOS1tY0RubWlITW5RYUd3Y1BueGtLTVk3VkNyQTFFanZfWGVLM2ZidnVtTWZNTUhUUHJuOU1MODhtVWlERzRjM2pKdnU4QjQxNTh0cnJxSWEzNDhlWEM0aVY5eTU?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
