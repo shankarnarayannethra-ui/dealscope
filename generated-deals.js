@@ -1,12 +1,12 @@
 // Generated automatically. Do not edit by hand.
 window.generatedDeals = [
   {
-    "id": "news-51f67085dd7a",
-    "date": "December 15, 2026",
-    "publishedISO": "2026-12-15T22:38:19+00:00",
-    "acquirer": "Maine recycler",
-    "target": "Food Recycling Solutions",
-    "headline": "Maine recycler acquires Food Recycling Solutions",
+    "id": "news-8eca4ba5f9dd",
+    "date": "December 16, 2026",
+    "publishedISO": "2026-12-16T18:00:00+00:00",
+    "acquirer": "Cognition",
+    "target": "Zellic, its second cyber acquisition in as many months",
+    "headline": "Cognition acquires Zellic, its second cyber acquisition in as many months",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -15,8 +15,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Talk Business & Politics",
-    "summary": "Maine recycler acquires Food Recycling Solutions Talk Business & Politics",
+    "sourceName": "TechCrunch",
+    "summary": "Cognition acquires Zellic, its second cyber acquisition in as many months TechCrunch",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -33,12 +33,12 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY081LUpFZkpOQXpRRS03cUI1U2tINWVmWUxHWmZYMlQ4QlM5a09IMDQ1bkk2RC1NN3docFJ6eUdKdjNwbWRPejEyNFZScW4zalJGbXNDRlF4LXJuc29kR3ljd0xCSVRreTVvUUZRRlJuczRUUnVwakQwSll5Nl9lcmliRE92UzBTZkE?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS2tlTHNZcnZFY0NWdDJpMGQ1OENSQ20ya1JPVWZYWEZfRTBiNG9sTFNqMmtFd0UwQ25veFBxQlU5eVpPZDBaNEIxMmpMZ1VIQ3kxWGIzWlNqQlQxMHRfdndMMllqRFAyQUIzYUtYMnAzYW1zYlRqbllIMk9VZms4cDB3NkhsWFRWbUpZQm5lWHVKaXlodk9LSXUwMDZVZ3VQMU1OYnlDdlgzRzg?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Dec 15, 2026"
+        "date": "Dec 16, 2026"
       },
       {
         "stage": "Terms verified",
@@ -76,12 +76,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-1d7e723e1064",
-    "date": "December 15, 2026",
-    "publishedISO": "2026-12-15T22:14:44+00:00",
-    "acquirer": "Wright Service Corp.",
-    "target": "Project Solutions Inc.",
-    "headline": "Wright Service Corp. acquires Project Solutions Inc.",
+    "id": "news-e5db3d1f3cf4",
+    "date": "December 16, 2026",
+    "publishedISO": "2026-12-16T16:42:00+00:00",
+    "acquirer": "Eddie Hearn taking approaches to",
+    "target": "Matchroom 'seriously'",
+    "headline": "Eddie Hearn taking approaches to buy Matchroom 'seriously'",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -90,8 +90,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Business Record",
-    "summary": "Wright Service Corp. acquires Project Solutions Inc. Business Record",
+    "sourceName": "ESPN",
+    "summary": "Eddie Hearn taking approaches to buy Matchroom 'seriously' ESPN",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -108,12 +108,12 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNTltR3dfaHpLWjQzbC1FSFF0SElDQmVGLW5HT0xNV19SWTVBSmEtUUJkN3N1c18yZE5xZVV3ZzFPMnVOVmpOczM1N01mMUxhM0MxcGZKdFpGdjVtZkxmb2M0ZmxxS25HS0h2TWJRTmFUdFVzMlRJanRaZVBRX0JQWUthMFRhNEJnaHc?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM05aZUNTSWNPQ1lwLTYyTmhHZDJNaGFRUHBOQlQ3aGU4V3I5UkhQcFZ4bVVLWE9DdHVqTVVBUWw1N3FSZ1FPNnJiT0hWQ3ppY2VJamZ3QldvSFdzQTcxRXJ4dnVxZE1KQzJkaVpWZjZ2MUJiRFk0RHhaU0RoWHltZzl5eHpDRXNycGg1aQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Dec 15, 2026"
+        "date": "Dec 16, 2026"
       },
       {
         "stage": "Terms verified",
@@ -151,13 +151,13 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-b1af25529282",
-    "date": "December 15, 2026",
-    "publishedISO": "2026-12-15T20:05:09+00:00",
-    "acquirer": "4 vendors win drone ‘bomber’ competition as Pentagon prepares to",
-    "target": "new robotic attack capabilities",
-    "headline": "4 vendors win drone ‘bomber’ competition as Pentagon prepares to buy new robotic attack capabilities",
-    "valueBillions": null,
+    "id": "news-b98d75b8959e",
+    "date": "December 16, 2026",
+    "publishedISO": "2026-12-16T15:52:02+00:00",
+    "acquirer": "AppLovin To",
+    "target": "Criteo",
+    "headline": "AppLovin To Acquire Criteo For $1.5 Billion",
+    "valueBillions": 1.5,
     "sector": "M&A news",
     "countries": [
       "To be confirmed"
@@ -165,8 +165,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "DefenseScoop",
-    "summary": "4 vendors win drone ‘bomber’ competition as Pentagon prepares to buy new robotic attack capabilities DefenseScoop",
+    "sourceName": "AdExchanger",
+    "summary": "AppLovin To Acquire Criteo For $1.5 Billion AdExchanger",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -183,12 +183,12 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbzRhU0cwX3lHUS1jblByQ1psMVI0WlZHeHJ0SG9JYklSY3Mtd21OakhkbXFWUkR5YUN5Z19sSHRRT0d2YVhoekN2bEFycDB4LTc5S3FmSVF2eDVTcFBSZE91SVlMZXdGT09HZ0VYWk55Q0x0Vi12czFtSE9UTkRpQng5ei1hS1BMYlE2NXNn?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOW91SkJKeWg2cm5GdnhqVW5ramlUdlgxSjloZkJla1BTcm5NM1B0QlpCeEZtbGdLWE1zWHhwWkdndjhpQjMzUWpZUFg5SjVkOUVvckdIeEFub3VvTTBxOWVQaXR6QUpyUFhMSDRBdjd1Vmx1cGpQWEwybVI1dWlsQ3NJRlBsdms?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Dec 15, 2026"
+        "date": "Dec 16, 2026"
       },
       {
         "stage": "Terms verified",
@@ -226,13 +226,13 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-bfd1f9ced060",
-    "date": "December 15, 2026",
-    "publishedISO": "2026-12-15T18:58:41+00:00",
-    "acquirer": "Smithsonian",
-    "target": "Thor’s Hammer From “Thor: The Dark World”",
-    "headline": "Smithsonian Acquires Thor’s Hammer From “Thor: The Dark World”",
-    "valueBillions": null,
+    "id": "news-9e4cd96f971c",
+    "date": "December 16, 2026",
+    "publishedISO": "2026-12-16T12:37:00+00:00",
+    "acquirer": "First Majestic Silver to",
+    "target": "Endeavour Silver in $2.6 Billion Stock Deal",
+    "headline": "First Majestic Silver to Acquire Endeavour Silver in $2.6 Billion Stock Deal",
+    "valueBillions": 2.6,
     "sector": "M&A news",
     "countries": [
       "To be confirmed"
@@ -240,8 +240,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Smithsonian",
-    "summary": "Smithsonian Acquires Thor’s Hammer From “Thor: The Dark World” Smithsonian",
+    "sourceName": "WSJ",
+    "summary": "First Majestic Silver to Acquire Endeavour Silver in $2.6 Billion Stock Deal WSJ",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -258,12 +258,12 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSFpITFFpWEdQLTRrc0kwcEF6d2Y4VFNOeGRVNHVVcHptb3pMbU1DTjg2QndVMkNvSFo1R0FoZkxaX3V6OTNPT014V3FXYkhIVDVVSXV1NnV5RThjSVhoUjhLVGVrbGhGTk5hbjdnUlBQUlliZWQzRkloZnRlZ1Q0RjV4N21DZlJ1RzFVc2otTQ?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN25qUGtjUEVVaTJJeHN3b2NFbG96QV9Ec3ZLMDBZaDNlbFNMNHoxek56bUdiek9HLXBIUVZXR2U4MVZxbmZTOG1rUUtTQUNvU0xXdXM3dG85a1A0c0dNajZyTElWWXFxcHlSYmtITktMUGhxUUNEQl9FNF9EZDdET29sRThxYkhsVk1NcmVzR1BKNzN2NFpiaGo1cTQwRTVxSkJxS1NfZkl1cEN4OXBCbDBmVTVETkhHNFBz?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Dec 15, 2026"
+        "date": "Dec 16, 2026"
       },
       {
         "stage": "Terms verified",
@@ -301,13 +301,13 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-0f95de6fc342",
-    "date": "December 15, 2026",
-    "publishedISO": "2026-12-15T16:10:39+00:00",
-    "acquirer": "Cencora",
-    "target": "EyeSouth",
-    "headline": "Cencora completes acquisition of EyeSouth for $900M",
-    "valueBillions": 0.9,
+    "id": "news-0ba020eae46c",
+    "date": "December 16, 2026",
+    "publishedISO": "2026-12-16T10:00:40+00:00",
+    "acquirer": "Hausch & Company",
+    "target": "Capstone ISG in Lloyd's claims push",
+    "headline": "Hausch & Company acquires Capstone ISG in Lloyd's claims push",
+    "valueBillions": null,
     "sector": "M&A news",
     "countries": [
       "To be confirmed"
@@ -315,8 +315,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Healthcare Dive",
-    "summary": "Cencora completes acquisition of EyeSouth for $900M Healthcare Dive",
+    "sourceName": "Insurance Business",
+    "summary": "Hausch & Company acquires Capstone ISG in Lloyd's claims push Insurance Business",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -333,12 +333,12 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZkxTUVhiSGI0ZTFDS2dNalNfSmJxOUNVYVV1M1QxSlNZZm5HMU5RXzBkLS1PUGhsMnRPSXpfMDNXQTFzbmlfeWFXRXE1R3dIajhoTERPVkpERzFsaWw5ZU5RdXJMNFpzajVKaTQ5NUJ5YXVZSnVFU1lwM2R1dGFyYVA3bWVGZC1nYTZMMnE5Z3BaTHY5Q1lLQ3ZB?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeGxRdHpXejBnOHEweGNHTklsUnB3V2psMy1ObHRTN0FTYUxRR1ZRMmhxcC1jb2R2a0NTVm95WHNNc3lFWlVHYWk1T1RTSE1yZ2FyWjU3cjl2S2t1VTV4RXFORlpyOWlhUVpIU01pNW9EZUVIUGFuV1RRemhYdVpkLWdsNThHVjhlVlV3UVF4ck5zVXdMNTRTSTdKemxTN0dZY09mLWNXamZPVld1Q2t6b09BUVJtcU5yVGJMdkJKcjFfZ2dMM0t5ZHF4VVBidmFKME1IUHdRYw?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Dec 15, 2026"
+        "date": "Dec 16, 2026"
       },
       {
         "stage": "Terms verified",
@@ -751,6 +751,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-159777027093",
+    "date": "December 14, 2026",
+    "publishedISO": "2026-12-14T22:37:00+00:00",
+    "acquirer": "SpaceX",
+    "target": "Texas state park faces key hearing amid wildlife fears",
+    "headline": "SpaceX plan to buy Texas state park faces key hearing amid wildlife fears",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "The Guardian",
+    "summary": "SpaceX plan to buy Texas state park faces key hearing amid wildlife fears The Guardian",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTnpOZENPRkEtTThZamFFM005S1lVT0ZPcEd3dkp2VmZZZi15RkhMd25Oek1tcTVaMm10Z1o4aWNHaW12a2JSNThDZzRqaU56dW5aTkxYTzJwX1RqckcyRXltSGJMeFlObEpGYmpNZC12aHRQSGZqOTJ0WVllSDgzd0F0MGZLTjZVTmREN0lB?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 14, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-f72bbc9e1021",
     "date": "December 14, 2026",
     "publishedISO": "2026-12-14T19:36:16+00:00",
@@ -1126,6 +1201,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-23d33847dcb5",
+    "date": "December 14, 2026",
+    "publishedISO": "2026-12-14T09:02:33+00:00",
+    "acquirer": "Brands by Integra",
+    "target": "CENTURY 21 New Beginnings Realty",
+    "headline": "Brands by Integra acquires CENTURY 21 New Beginnings Realty",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "HousingWire",
+    "summary": "Brands by Integra acquires CENTURY 21 New Beginnings Realty HousingWire",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZWdmdXdXQ0hIb0p3VEJpZmUwaHpxNmxWMy1COGhDRHNDOXdGNEFxbS0wTTdISUplVDhwVFBoWW1wYS14VkZnaWN3a0tGNlRBNXNpUXVYbGJDVzNuZU9GdVZrdG9QcDU0cWFxcWtuNVdMSjF6MDdKVk05TkNyUWFETnFR?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 14, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-3701b5d05aa9",
     "date": "December 11, 2026",
     "publishedISO": "2026-12-11T19:09:00+00:00",
@@ -1159,6 +1309,81 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS3lleGRadTBCV1hsTTFFMVRDOFk0cy10cXFWdzBaVEd2cWhaUy03cmp1aURVeHBHczExeHFlVnRWWnFJa0ticld3Y2hrSEt5c3NhTllueVd2NUQwdW1IQklpSndIT2hmNDM1dmpvN0JuUWNzdW5OMUlmMFpzZUhwb19nR1YzNS1xOGVPUXREV0RsVTdjVEZTbnE1cUdDbzJKRFhDTjVlcjd2VTRUbkxqMWNmS3lYSHo0dGc?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 11, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-ec39ce0a134b",
+    "date": "December 11, 2026",
+    "publishedISO": "2026-12-11T15:40:00+00:00",
+    "acquirer": "Lego’s Parent Company",
+    "target": "Theme Park Group Merlin Entertainments",
+    "headline": "Lego’s Parent Company Acquires Theme Park Group Merlin Entertainments",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Variety",
+    "summary": "Lego’s Parent Company Acquires Theme Park Group Merlin Entertainments Variety",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV2VWaTB0dW82QndtY05mMEtqWEdIRHY3aEtNbk0wQ2duNFhtQlpzamdhN2lLNi0zMmJnRDdibTVZT1lpT0hKVmJvaGI2MHpxd3pieUF5RGROT1VSdHI1aVJoQnVyODJENFY5S1pYWHpqanlGVkE0TzFuamRVSkVkb2luX29SLTlQUEdB?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1351,6 +1576,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-f373948d1462",
+    "date": "December 11, 2026",
+    "publishedISO": "2026-12-11T13:00:28+00:00",
+    "acquirer": "Clearlake Capital to",
+    "target": "Troon",
+    "headline": "Clearlake Capital to acquire Troon for estimated $2 billion",
+    "valueBillions": 2.0,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "TurfNet",
+    "summary": "Clearlake Capital to acquire Troon for estimated $2 billion TurfNet",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd2tJNkZ2S0tMWlJiZ2YxSGI4NHAtOGpZV1h6OW91V2tjb29Pam93Um1QRUNRaXlXRjB0bFFLMEp2cVBwMFpkam01SldNTXRhdU14alpvc0ZXQl9oNldmY0FlUVA2R29rdThMVHdiTWRFSUs1enNyampMdm1xLThNM1VVMDI0Sl9abUZFbA?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 11, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-0fa617325725",
     "date": "December 11, 2026",
     "publishedISO": "2026-12-11T01:13:15+00:00",
@@ -1501,12 +1801,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-842e28597f8c",
+    "id": "news-ff3714ca4a0d",
     "date": "December 10, 2026",
-    "publishedISO": "2026-12-10T16:22:28+00:00",
-    "acquirer": "Bristol to",
-    "target": "Halia",
-    "headline": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug",
+    "publishedISO": "2026-12-10T17:42:40+00:00",
+    "acquirer": "The Azoff Company Launches Music Rights Network",
+    "target": "Iconoclast’s Portfolio",
+    "headline": "The Azoff Company Launches Music Rights Network, Acquires Iconoclast’s Portfolio",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1515,8 +1815,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "BioPharma Dive",
-    "summary": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug BioPharma Dive",
+    "sourceName": "Billboard",
+    "summary": "The Azoff Company Launches Music Rights Network, Acquires Iconoclast’s Portfolio Billboard",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1533,7 +1833,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRlVkbnphUUVVVEw0M1FoNmRrWS1qd2t0Ymc4QW8zWkdtb3ZLODhXT1VLMmxWTnB1Mzh4RHIxRkJXeElpSFdxWlV1SnhYWTM3YVlsN284eWhkTHVCM0UyZl9DWGVDX1ZpTHc0M2ZkQUYzSDdFZ3R2OXNvLTJOSGV2dHZOOURWaVo4Wk8zQUNzelc3Z1hLTzJpbG1nYWs4cEhfVWdaMWZzQThHUQ?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWkZBT2V3Nk5UVHBOaURLU3EyVXRXemROdWJfUnF0cURxRzBFekNjQkprak5oNmd0VDJHQlZJZ3RIcGxDLXlsdDFWN3lWb0thQVRtSVdUR1hkazJUNlQyQks0WXZKcHBCcld0VnRfNWxCM0lqWXEwd3lGMUhydEFSWF9JVlVKTEk1TU9FUmxTaw?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1576,12 +1876,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-33eadb62fd90",
+    "id": "news-842e28597f8c",
     "date": "December 10, 2026",
-    "publishedISO": "2026-12-10T14:43:05+00:00",
-    "acquirer": "Roundup: Bristol Myers Squibb",
-    "target": "Halia Therapeutics, Bausch Health Submits Bid to Acquire Vanda Pharmaceuticals",
-    "headline": "Roundup: Bristol Myers Squibb Acquires Halia Therapeutics, Bausch Health Submits Bid to Acquire Vanda Pharmaceuticals",
+    "publishedISO": "2026-12-10T16:22:28+00:00",
+    "acquirer": "Bristol to",
+    "target": "Halia",
+    "headline": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1590,8 +1890,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "PharmExec.com",
-    "summary": "Roundup: Bristol Myers Squibb Acquires Halia Therapeutics, Bausch Health Submits Bid to Acquire Vanda Pharmaceuticals PharmExec.com",
+    "sourceName": "BioPharma Dive",
+    "summary": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug BioPharma Dive",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1608,7 +1908,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM2xSVWhXOURsX1JYeUE5Smk4OEVxMHdPbkZNdE9KQ1V1a2kzME00UDlqMy1jY2NnQ0ZHTTJQX1luOTNjMTJQY3UzM0NoODdhZXE2UFp5YmcteVlJMnpyNGJtdFduSXFLOUlMZHRhZUxzc2xYR3FTbXFpOUNKNEhsMVUyanp0TDNwLTZoZGY2MVNjVFRrYldyQUc4Q2lmazlSWXE2ZDQ3TkRMY0dEMjd2bUE0NDRDWFlfYlIwMWxqT0FvdW1kVGd3?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRlVkbnphUUVVVEw0M1FoNmRrWS1qd2t0Ymc4QW8zWkdtb3ZLODhXT1VLMmxWTnB1Mzh4RHIxRkJXeElpSFdxWlV1SnhYWTM3YVlsN284eWhkTHVCM0UyZl9DWGVDX1ZpTHc0M2ZkQUYzSDdFZ3R2OXNvLTJOSGV2dHZOOURWaVo4Wk8zQUNzelc3Z1hLTzJpbG1nYWs4cEhfVWdaMWZzQThHUQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1909,306 +2209,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWmh4M2tMLWxtZ1B3ekhVMUh0WEsxb3UxOHNYT01MRnpMSkUwS01Rbnoyd3A1dk5yeng4OWlzNTduNk90b3ZfdEJCdFJ5V0hJajF6dDZER3RaWWktdkNVMkZlUXhaeHo5dkVSQ2QwN1h0NGFkalVIOWtrRGllM2NrdzFYbWhRYUlWejhBQjJUUzJnQQ?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 9, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-98343abeb269",
-    "date": "December 9, 2026",
-    "publishedISO": "2026-12-09T17:04:10+00:00",
-    "acquirer": "GSA",
-    "target": "VA’s remaining vehicle fleet in cost-saving measure",
-    "headline": "GSA acquires VA’s remaining vehicle fleet in cost-saving measure",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Federal News Network",
-    "summary": "GSA acquires VA’s remaining vehicle fleet in cost-saving measure Federal News Network",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMlYzTV9TdXM1dlUzQVdjOGVCeTFCRU81T1NOU3Z3Y1dSbS1vdVZSVTVsb3ZyUWRSYUtsMDdxMHVzSF9FTk5rQTdKYU1kNDA2S0FkMy1nc0dvY0ZxMXg1YU1UVXFLaDJ2WXZRU1VTc3FzTHBta3MxeDA1TlIzOTEtYnJROF9yT19EdlBUUWJFUlRJekJJYlQ0Qm1oeTYzXzF5LVlJUUpxdFFLdGktbkpCSmdlX2pkN3gzVDlyeA?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 9, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-f97fac873c84",
-    "date": "December 9, 2026",
-    "publishedISO": "2026-12-09T16:09:15+00:00",
-    "acquirer": "Corient to",
-    "target": "$21B Multi-Family Office",
-    "headline": "Corient to Acquire $21B Multi-Family Office",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Wealth Management",
-    "summary": "Corient to Acquire $21B Multi-Family Office Wealth Management",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMHY2cTRxM0E2TTI0VzA3a1l1dVFWdWtVUGliUnRCRWZTV2ZIVjVoR29Wb0tFV1JsdlVVNmZ3YWdNeEhROGZHVmtTWV96SW5YdUxmQUZNZy0tM2FhVW5YUklQVUFHRm0ySTdHVElnMGdNdHA5WndiYkJiQnNJejh3QVdxWVFhWVdsTFNKQm84RVRzWXc?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 9, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-6cfacea9297f",
-    "date": "December 9, 2026",
-    "publishedISO": "2026-12-09T14:55:44+00:00",
-    "acquirer": "[UPDATED] Ensign to",
-    "target": "Cantex’s 38 Texas Nursing Facilities in $1.06 Billion Deal",
-    "headline": "[UPDATED] Ensign to Acquire Cantex’s 38 Texas Nursing Facilities in $1.06 Billion Deal",
-    "valueBillions": 1.06,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Skilled Nursing News",
-    "summary": "[UPDATED] Ensign to Acquire Cantex’s 38 Texas Nursing Facilities in $1.06 Billion Deal Skilled Nursing News",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcm5ZbW9fTFlBbGM1WmdwX1NLQzdXZHBvMUxFLXBKZktlYUxZRlJ0TndRNGk4YzdROE5fRHFFSk1FR3Y3WDYzUGJ5VEQ5VnFwelE5MC13dGtaWk1TNl81T0l2NEFNZ1FCaENCeUVuZVhQcFFIM24yamFURTN1c0JzRXlXUzU4RzRqQUpSWFpJYmNFaEZZNGRqd0xvTXpZUHdLd2pNZEhpVDcyVUI5R1B3NmtRNldSWVZobmliWUN6VEk?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 9, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-99a216f79d15",
-    "date": "December 9, 2026",
-    "publishedISO": "2026-12-09T12:02:58+00:00",
-    "acquirer": "Air Force",
-    "target": "Chinese-made DJI drones to inform nuclear security training ops",
-    "headline": "Air Force moves to buy Chinese-made DJI drones to inform nuclear security training ops",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "DefenseScoop",
-    "summary": "Air Force moves to buy Chinese-made DJI drones to inform nuclear security training ops DefenseScoop",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMEd2ZnFqdGJKR25LMmZ4Q3o5MUJzZ1ZpNDBhdlFZVTNaVXpHa2xIbExlTFZRLVBlcV9fTDlXeDVpeEROb3c1QV9pdm9kamp1NmNUaGRrVzhScUhlYnF4bTVJd2szRTcxcGFoTkMwLVpuZGh3d2dtWXEyMko4TkNUM2NHdm95QUNYb3A0ZmhPaDFWVTI4b2tJUFRn?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
