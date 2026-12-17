@@ -1,6 +1,81 @@
 // Generated automatically. Do not edit by hand.
 window.generatedDeals = [
   {
+    "id": "news-9fe79931fe9f",
+    "date": "December 16, 2026",
+    "publishedISO": "2026-12-16T19:51:51+00:00",
+    "acquirer": "St. John",
+    "target": "Charlotte-area site to develop business park",
+    "headline": "St. John acquires Charlotte-area site to develop business park",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Maryland Daily Record",
+    "summary": "St. John acquires Charlotte-area site to develop business park Maryland Daily Record",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeFR6blBTNTlSOVBub3Nxd1YtaG9UcG1oeFRORm9Nb2VzRU5wSjBQX0ZySHNPWENULV8yUXVfbGRSdHEzZnpLTEV3X3VpLUNMNHo4NkFCR3RKT0tUaElGRnJjQ19ZNU9scGxueTRmUkhHRmdSRTRONkNXaGlRZUhINTZma3VLRmhQQVpqbHg1ZW9oTEoyamJsdGhsbVFGXzFsNlE?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 16, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-8eca4ba5f9dd",
     "date": "December 16, 2026",
     "publishedISO": "2026-12-16T18:00:00+00:00",
@@ -34,6 +109,231 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS2tlTHNZcnZFY0NWdDJpMGQ1OENSQ20ya1JPVWZYWEZfRTBiNG9sTFNqMmtFd0UwQ25veFBxQlU5eVpPZDBaNEIxMmpMZ1VIQ3kxWGIzWlNqQlQxMHRfdndMMllqRFAyQUIzYUtYMnAzYW1zYlRqbllIMk9VZms4cDB3NkhsWFRWbUpZQm5lWHVKaXlodk9LSXUwMDZVZ3VQMU1OYnlDdlgzRzg?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 16, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-871cb596d7c2",
+    "date": "December 16, 2026",
+    "publishedISO": "2026-12-16T17:59:45+00:00",
+    "acquirer": "Seattle Reign FC",
+    "target": "$225,000 From Bay FC in Exchange",
+    "headline": "Seattle Reign FC Acquires $225,000 From Bay FC in Exchange for Forward Emeri Adames",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Seattle Reign FC",
+    "summary": "Seattle Reign FC Acquires $225,000 From Bay FC in Exchange for Forward Emeri Adames Seattle Reign FC",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYVFOZEFwZzdrNUNZZHlWNVRZRHpLTU4wX1ZWLWZzZHZLX3k2T3ZSNkV1US1Vc3p1RWdmN3ZlOFY1QjlLaEUyNEJ6VWpLdzVSVy1pVkxIb2xadXZmYnVtSFNkRmVsYng1dTBaVmpOemtOWjZVaHk2aGc5Z3FPNVVhQWZOWWpmRVRpQjk2X3hCZEo0M0VGWEdPa2RSTDJWd2ZiTjZSRDItVHYxZ1ZpVmlR?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 16, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-44b268170751",
+    "date": "December 16, 2026",
+    "publishedISO": "2026-12-16T17:20:47+00:00",
+    "acquirer": "L’Oreal, EssilorLuxottica",
+    "target": "Minority Stakes in Armani",
+    "headline": "L’Oreal, EssilorLuxottica Agree to Buy Minority Stakes in Armani",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Bloomberg.com",
+    "summary": "L’Oreal, EssilorLuxottica Agree to Buy Minority Stakes in Armani Bloomberg.com",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNODdobUwtM0VkQTJkQkxic0pCVW1Fd2VmcFlseFVVdFBiTXZ6eHFfMENHUy0xMHpZd08tODRhSlZDdjBkXy1DMnQ3Uk9xYnoxTF9paHdCVkdjb3Q5SWNaYzg3VXA2d2RCWlk5c2VIYUgxZEZ2am9wbUk0RHBwSjRLM3h0bjJvSnJzNUlnbFh3UTVzaWJQMGVuRDRMbmFfbEZfMVhES3BvU0VHN3ctQllRRUd4Slg?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 16, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-1cd8b6a68d90",
+    "date": "December 16, 2026",
+    "publishedISO": "2026-12-16T16:44:00+00:00",
+    "acquirer": "MoMA",
+    "target": "prints made at Island Press",
+    "headline": "MoMA acquires prints made at Island Press",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "WashU",
+    "summary": "MoMA acquires prints made at Island Press WashU",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUm5sclJaQ2ZaaXIwS0Z4NXZDS2NLS1BOVVVheDE4ZHJNR3RXR2hYb1hNaXRES1RGUkxDUEREOThEY0l2Nnk0XzNRVjI0a0EyV1RmYnF2UjNlc1BBdG51RUx3MjhSVmo3U2VZbkdqQ01fVW9jcXlUbHJ0cWtuRzdyaQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -226,163 +526,13 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-9e4cd96f971c",
-    "date": "December 16, 2026",
-    "publishedISO": "2026-12-16T12:37:00+00:00",
-    "acquirer": "First Majestic Silver to",
-    "target": "Endeavour Silver in $2.6 Billion Stock Deal",
-    "headline": "First Majestic Silver to Acquire Endeavour Silver in $2.6 Billion Stock Deal",
-    "valueBillions": 2.6,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "WSJ",
-    "summary": "First Majestic Silver to Acquire Endeavour Silver in $2.6 Billion Stock Deal WSJ",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN25qUGtjUEVVaTJJeHN3b2NFbG96QV9Ec3ZLMDBZaDNlbFNMNHoxek56bUdiek9HLXBIUVZXR2U4MVZxbmZTOG1rUUtTQUNvU0xXdXM3dG85a1A0c0dNajZyTElWWXFxcHlSYmtITktMUGhxUUNEQl9FNF9EZDdET29sRThxYkhsVk1NcmVzR1BKNzN2NFpiaGo1cTQwRTVxSkJxS1NfZkl1cEN4OXBCbDBmVTVETkhHNFBz?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 16, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-0ba020eae46c",
-    "date": "December 16, 2026",
-    "publishedISO": "2026-12-16T10:00:40+00:00",
-    "acquirer": "Hausch & Company",
-    "target": "Capstone ISG in Lloyd's claims push",
-    "headline": "Hausch & Company acquires Capstone ISG in Lloyd's claims push",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Insurance Business",
-    "summary": "Hausch & Company acquires Capstone ISG in Lloyd's claims push Insurance Business",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeGxRdHpXejBnOHEweGNHTklsUnB3V2psMy1ObHRTN0FTYUxRR1ZRMmhxcC1jb2R2a0NTVm95WHNNc3lFWlVHYWk1T1RTSE1yZ2FyWjU3cjl2S2t1VTV4RXFORlpyOWlhUVpIU01pNW9EZUVIUGFuV1RRemhYdVpkLWdsNThHVjhlVlV3UVF4ck5zVXdMNTRTSTdKemxTN0dZY09mLWNXamZPVld1Q2t6b09BUVJtcU5yVGJMdkJKcjFfZ2dMM0t5ZHF4VVBidmFKME1IUHdRYw?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 16, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-0b431a68e16d",
+    "id": "news-750a8b2c7ca7",
     "date": "December 15, 2026",
-    "publishedISO": "2026-12-15T14:49:53+00:00",
-    "acquirer": "MDA SPACE",
-    "target": "COLLECTE LOCALISATION SAT",
-    "headline": "MDA SPACE COMPLETES ACQUISITION OF COLLECTE LOCALISATION SAT",
-    "valueBillions": null,
+    "publishedISO": "2026-12-15T16:56:48+00:00",
+    "acquirer": "Cabela’s parent to",
+    "target": "Sportsman’s Warehouse",
+    "headline": "Cabela’s parent to buy Sportsman’s Warehouse for $120M",
+    "valueBillions": 0.12,
     "sector": "M&A news",
     "countries": [
       "To be confirmed"
@@ -390,8 +540,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "MDA Space",
-    "summary": "MDA SPACE COMPLETES ACQUISITION OF COLLECTE LOCALISATION SAT MDA Space",
+    "sourceName": "Retail Dive",
+    "summary": "Cabela’s parent to buy Sportsman’s Warehouse for $120M Retail Dive",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -408,7 +558,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLWhGN0todWZyMTFLUDZoZlJ4WFNYRDltUUx6T0liYlV5S2JYQ1h6UVNSWC1rZFFOZlhCUVc4UkVGLVQxcUQ5TGlDamJiODRRc2ZtNWg1SnM1WUhvTTBCd1p5ODRoak4xMGNYcEQ2VlNTTW5ocXRRZzdlZlZmR1pEUWlzY3BuRFJNeUVyWkpTbk9HSFhCSy1hWGlTaGU3dw?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR2J2b1JOSjYzcWZyOEpicWQ4SkswZ21fUEJlS3FFV29EdkNOQy0tQlM5RmY1N0lrbzhaMThDZDJ2Ni1HRDNYdEhmMUFRWlJPaVhXcUVFdkZYaWo2YTA3NXNqQllNQWFXODgyVGtDdHlkdFB3SFpEb0Q5bVBwY3hVbVhwWDZMWnlzMVh6dGpQMkxuX1pIRm1vU2VuZkl0dkV1cnc?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -901,13 +1051,13 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-4882f4b8564e",
+    "id": "news-614e961e535f",
     "date": "December 14, 2026",
-    "publishedISO": "2026-12-14T18:14:55+00:00",
-    "acquirer": "Oura",
-    "target": "Counsel Health",
-    "headline": "Oura closes acquisition of Counsel Health",
-    "valueBillions": null,
+    "publishedISO": "2026-12-14T18:36:23+00:00",
+    "acquirer": "Serica Energy to",
+    "target": "bp North Sea business",
+    "headline": "Serica Energy to acquire bp North Sea business for up to $3.6 billion",
+    "valueBillions": 3.6,
     "sector": "M&A news",
     "countries": [
       "To be confirmed"
@@ -915,8 +1065,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Healthcare Dive",
-    "summary": "Oura closes acquisition of Counsel Health Healthcare Dive",
+    "sourceName": "Oil & Gas Journal",
+    "summary": "Serica Energy to acquire bp North Sea business for up to $3.6 billion Oil & Gas Journal",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -933,7 +1083,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcU9KZmRtYkpxLTZUVDNXRXYyLTVxUThEY09GWTRsMDhFTkJXTDZPcGpDc3EzbWlzWFFRQ0F5UXNKeXFnTzJ5elBqWVkxTFNpei1BRU1FU25OWkJHTlRlalNyUEJiWG5fMmtHV1ctb2l2QzNsTzdhcW1YX19aLWpDZ1pSQWthRGFrclpHTlJB?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd2VkZ0QzVlZNclFGcUJjQmhFWGlfTkFSWjBaeDdTNERYenFKR3loRHpNUFpLb2dnQjFCSDQ2RFJ0OVNFcUZ1czhZZHByRXFVM2pSQTdkR2ZBTzJqOHVqQnlsMHlNMlJuTTdnN3NPbEhFbmFGTG96eXpzeThBU1dwY19rVjU1R1V6eDdWQVFDQkpxalpMUTV1Q25HUE9McF9wYWlJdmEydmtqZEhzMGxaV2hnUWFFT05QTkZGekFGRTMzTExYUzVn?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1126,12 +1276,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-7f4f9787c757",
+    "id": "news-0f40024b82cc",
     "date": "December 14, 2026",
-    "publishedISO": "2026-12-14T12:30:58+00:00",
-    "acquirer": "Medtronic",
-    "target": "Contego Medical",
-    "headline": "Medtronic completes acquisition of Contego Medical",
+    "publishedISO": "2026-12-14T16:51:15+00:00",
+    "acquirer": "Oura",
+    "target": "Counsel Health",
+    "headline": "Oura closes acquisition of Counsel Health",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1140,8 +1290,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "NeuroNews International",
-    "summary": "Medtronic completes acquisition of Contego Medical NeuroNews International",
+    "sourceName": "MedTech Dive",
+    "summary": "Oura closes acquisition of Counsel Health MedTech Dive",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1158,7 +1308,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLUhzOWhXR3ByXzVka3k0ZTBvak5OZHpqblVESUlrbnN2VjM2YUEzRXlvN0poX0Iza3FaZU9hN1lfRWRvbG5wWGUzUFYyRkZRSDY1VzlIaFhMR0NDWHl1SFc2Zjg2QjMycWVSNjlpOEJsZXc4U0JuelVYTFV4X2RRZGpUc2NCTWlVeHZIVUt4MA?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDh4cGxJekR0a20yUnVfRU9VS1lTMHJXTndOeWhYMHdJenkzdlV0R3pRdklTVzJaM0J1WS00VVNRSzdHSWZiLVZlanB2d3dROG1FQzR4aDE5OGtMZncyc1FMZGFNeVJxTE80SW9fbGpsMTVxU1ZQa0xLdUU1MURsN3BQMl9KTV84a3c?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1201,12 +1351,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-23d33847dcb5",
+    "id": "news-7f4f9787c757",
     "date": "December 14, 2026",
-    "publishedISO": "2026-12-14T09:02:33+00:00",
-    "acquirer": "Brands by Integra",
-    "target": "CENTURY 21 New Beginnings Realty",
-    "headline": "Brands by Integra acquires CENTURY 21 New Beginnings Realty",
+    "publishedISO": "2026-12-14T12:30:58+00:00",
+    "acquirer": "Medtronic",
+    "target": "Contego Medical",
+    "headline": "Medtronic completes acquisition of Contego Medical",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1215,8 +1365,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "HousingWire",
-    "summary": "Brands by Integra acquires CENTURY 21 New Beginnings Realty HousingWire",
+    "sourceName": "NeuroNews International",
+    "summary": "Medtronic completes acquisition of Contego Medical NeuroNews International",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1233,7 +1383,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZWdmdXdXQ0hIb0p3VEJpZmUwaHpxNmxWMy1COGhDRHNDOXdGNEFxbS0wTTdISUplVDhwVFBoWW1wYS14VkZnaWN3a0tGNlRBNXNpUXVYbGJDVzNuZU9GdVZrdG9QcDU0cWFxcWtuNVdMSjF6MDdKVk05TkNyUWFETnFR?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLUhzOWhXR3ByXzVka3k0ZTBvak5OZHpqblVESUlrbnN2VjM2YUEzRXlvN0poX0Iza3FaZU9hN1lfRWRvbG5wWGUzUFYyRkZRSDY1VzlIaFhMR0NDWHl1SFc2Zjg2QjMycWVSNjlpOEJsZXc4U0JuelVYTFV4X2RRZGpUc2NCTWlVeHZIVUt4MA?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1351,12 +1501,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-ec39ce0a134b",
+    "id": "news-796c57969fc6",
     "date": "December 11, 2026",
-    "publishedISO": "2026-12-11T15:40:00+00:00",
-    "acquirer": "Lego’s Parent Company",
-    "target": "Theme Park Group Merlin Entertainments",
-    "headline": "Lego’s Parent Company Acquires Theme Park Group Merlin Entertainments",
+    "publishedISO": "2026-12-11T18:00:00+00:00",
+    "acquirer": "Fabric notches 6th acquisition",
+    "target": "virtual primary care provider PlushCare",
+    "headline": "Fabric notches 6th acquisition, acquires virtual primary care provider PlushCare",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1365,8 +1515,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Variety",
-    "summary": "Lego’s Parent Company Acquires Theme Park Group Merlin Entertainments Variety",
+    "sourceName": "Fierce Healthcare",
+    "summary": "Fabric notches 6th acquisition, acquires virtual primary care provider PlushCare Fierce Healthcare",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1383,7 +1533,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV2VWaTB0dW82QndtY05mMEtqWEdIRHY3aEtNbk0wQ2duNFhtQlpzamdhN2lLNi0zMmJnRDdibTVZT1lpT0hKVmJvaGI2MHpxd3pieUF5RGROT1VSdHI1aVJoQnVyODJENFY5S1pYWHpqanlGVkE0TzFuamRVSkVkb2luX29SLTlQUEdB?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbXgyaWUyRGJKdEs5bl9EeDhxSU1SbWlHclEwNE5MWEhLQXhCck9ZT190eDFfT1N1dWNaLVNfcTBJS2ZuakpzYm9zZmtIUWxjQVBBTkpNMDlzR2xlWDBXUkh0TlRUOXhZbjZoRXQwQThzU2otWUN0OEp5SHltNElVWEp5dFRsSUxRWEJvSmZ1dC1Ga0tLWlZfakY1VE92N25sSHZKWmtNa01ZNmd2TDhmTHpwYmFLZXBGdGtpQ0dLVHV4Zw?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1534,81 +1684,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcDhUaDNEajdzdm50QnVMMXhPRlhOeWREQlMxR2FTRnl5VmZOWm0ybXlwcENNZkt5Q3ppekRLRDJTMGczOHFBcjVWWUNGMFdGLXZyMmJ4N2RIYWxscHJZdTY1b05PeXc2dVBvbzl2S1pGSkJ5Q0NUWFprSUM2bUtqaWtkUXgxV1hpTkRESHdUUlcyVzVNSDRpdkplcU53eTQ?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 11, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-f373948d1462",
-    "date": "December 11, 2026",
-    "publishedISO": "2026-12-11T13:00:28+00:00",
-    "acquirer": "Clearlake Capital to",
-    "target": "Troon",
-    "headline": "Clearlake Capital to acquire Troon for estimated $2 billion",
-    "valueBillions": 2.0,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "TurfNet",
-    "summary": "Clearlake Capital to acquire Troon for estimated $2 billion TurfNet",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd2tJNkZ2S0tMWlJiZ2YxSGI4NHAtOGpZV1h6OW91V2tjb29Pam93Um1QRUNRaXlXRjB0bFFLMEp2cVBwMFpkam01SldNTXRhdU14alpvc0ZXQl9oNldmY0FlUVA2R29rdThMVHdiTWRFSUs1enNyampMdm1xLThNM1VVMDI0Sl9abUZFbA?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1951,6 +2026,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-65e5e6648888",
+    "date": "December 10, 2026",
+    "publishedISO": "2026-12-10T10:49:00+00:00",
+    "acquirer": "Salesforce in talks to",
+    "target": "Israeli cybersecurity startup Noma",
+    "headline": "Salesforce in talks to acquire Israeli cybersecurity startup Noma for up to $1.7 billion",
+    "valueBillions": 1.7,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "CTech",
+    "summary": "Salesforce in talks to acquire Israeli cybersecurity startup Noma for up to $1.7 billion CTech",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RMTBhNjZiSm1aZTFhUHBrUkJnQzN4Mzh1YmpCaE1Pd04yenBmclBrdFdhNlBkQ1FMU3VzU0R3LUZDRW5LbTgwY1U2NTNJdlVTXzdpenhuREgtRkZackNQT1FjNTFtNFU?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 10, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-9568d3eb5057",
     "date": "December 10, 2026",
     "publishedISO": "2026-12-10T07:06:00+00:00",
@@ -2064,156 +2214,6 @@ window.generatedDeals = [
         "stage": "News detected",
         "status": "complete",
         "date": "Dec 10, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-00349bcb39b5",
-    "date": "December 9, 2026",
-    "publishedISO": "2026-12-09T22:32:24+00:00",
-    "acquirer": "CFTC announces intent to",
-    "target": "Anthropic services without open competition",
-    "headline": "CFTC announces intent to buy Anthropic services without open competition",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "FedScoop",
-    "summary": "CFTC announces intent to buy Anthropic services without open competition FedScoop",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JTm1mLThUYllNaGNFTkNCcWRlV3Y5cm1EVVVXTHdHc0Jld1R3aHV3d1l5SWY4V1FFZ0VkSldZTEI0WkVWSnJ1VFFkdGRGMHRsdXBVUGFWZWxKUDlVbDZLcE81SU43WUd6STl4clNtUksxeWc?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 9, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-c16ac98720a0",
-    "date": "December 9, 2026",
-    "publishedISO": "2026-12-09T21:28:12+00:00",
-    "acquirer": "Bad Boy Mowers",
-    "target": "Hustler Turf Equipment",
-    "headline": "Bad Boy Mowers acquires Hustler Turf Equipment",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "White River Now",
-    "summary": "Bad Boy Mowers acquires Hustler Turf Equipment White River Now",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWmh4M2tMLWxtZ1B3ekhVMUh0WEsxb3UxOHNYT01MRnpMSkUwS01Rbnoyd3A1dk5yeng4OWlzNTduNk90b3ZfdEJCdFJ5V0hJajF6dDZER3RaWWktdkNVMkZlUXhaeHo5dkVSQ2QwN1h0NGFkalVIOWtrRGllM2NrdzFYbWhRYUlWejhBQjJUUzJnQQ?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 9, 2026"
       },
       {
         "stage": "Terms verified",
