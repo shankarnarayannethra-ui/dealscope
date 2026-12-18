@@ -1,12 +1,12 @@
 // Generated automatically. Do not edit by hand.
 window.generatedDeals = [
   {
-    "id": "news-561496afd271",
-    "date": "December 17, 2026",
-    "publishedISO": "2026-12-17T23:11:31+00:00",
-    "acquirer": "The Andersons",
-    "target": "Harvestone Low Carbon Partners",
-    "headline": "The Andersons completes acquisition of Harvestone Low Carbon Partners",
+    "id": "news-90a3d334b909",
+    "date": "December 18, 2026",
+    "publishedISO": "2026-12-18T05:06:40+00:00",
+    "acquirer": "Hooligan Discs",
+    "target": "Lone Star Disc in Manufacturing Shakeup",
+    "headline": "Hooligan Discs Acquires Lone Star Disc in Manufacturing Shakeup",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -15,8 +15,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Ethanol Producer Magazine",
-    "summary": "The Andersons completes acquisition of Harvestone Low Carbon Partners Ethanol Producer Magazine",
+    "sourceName": "Ultiworld Disc Golf",
+    "summary": "Hooligan Discs Acquires Lone Star Disc in Manufacturing Shakeup Ultiworld Disc Golf",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -33,12 +33,12 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRFo1SlR2TzR2ZUQ5MlBwSF8xMndfUDBpVUhnZWZnQ3pzNHp5VmMwZ0hBTGFNYTlza0t0MXVDTGVGcGJJSGNMZWZ0VTJMWks5WWRqSVgzM1B0dnNrQjRXUGxvMUxoQ29TckowLWZveWg3RGxpR2dHblVOb1ZMNDZxVDQxTWg3Qjl3bl92QldRZ1dDaVh5OGxoZFJQSnBDWnd0dGl6eVB6cXBuUQ?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMU1pLVpja3dhMWdxblp2WHExS0dRaVFfV2d1UGZVQndZZVZfV1dYV1E5QXpQcGNZalpUR1h3MFFaMHNhbGwwQUJYQkRaZWoySzBLM3VaQU9qQlpncUFSWi1nRW1mLW1XSjliZEI0ZFB4QWQ2WWdqRFR2MS1TS0NUZk5ILWE2aHp1cW00MmJIYWhxN3NyRmxlbGNxR1c3MUxXQlR5OG0zM2wzZw?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Dec 17, 2026"
+        "date": "Dec 18, 2026"
       },
       {
         "stage": "Terms verified",
@@ -76,12 +76,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-90a3d334b909",
+    "id": "news-561496afd271",
     "date": "December 17, 2026",
-    "publishedISO": "2026-12-17T23:03:45+00:00",
-    "acquirer": "Hooligan Discs",
-    "target": "Lone Star Disc in Manufacturing Shakeup",
-    "headline": "Hooligan Discs Acquires Lone Star Disc in Manufacturing Shakeup",
+    "publishedISO": "2026-12-17T23:11:31+00:00",
+    "acquirer": "The Andersons",
+    "target": "Harvestone Low Carbon Partners",
+    "headline": "The Andersons completes acquisition of Harvestone Low Carbon Partners",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -90,8 +90,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Ultiworld Disc Golf",
-    "summary": "Hooligan Discs Acquires Lone Star Disc in Manufacturing Shakeup Ultiworld Disc Golf",
+    "sourceName": "Ethanol Producer Magazine",
+    "summary": "The Andersons completes acquisition of Harvestone Low Carbon Partners Ethanol Producer Magazine",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -108,7 +108,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMU1pLVpja3dhMWdxblp2WHExS0dRaVFfV2d1UGZVQndZZVZfV1dYV1E5QXpQcGNZalpUR1h3MFFaMHNhbGwwQUJYQkRaZWoySzBLM3VaQU9qQlpncUFSWi1nRW1mLW1XSjliZEI0ZFB4QWQ2WWdqRFR2MS1TS0NUZk5ILWE2aHp1cW00MmJIYWhxN3NyRmxlbGNxR1c3MUxXQlR5OG0zM2wzZw?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRFo1SlR2TzR2ZUQ5MlBwSF8xMndfUDBpVUhnZWZnQ3pzNHp5VmMwZ0hBTGFNYTlza0t0MXVDTGVGcGJJSGNMZWZ0VTJMWks5WWRqSVgzM1B0dnNrQjRXUGxvMUxoQ29TckowLWZveWg3RGxpR2dHblVOb1ZMNDZxVDQxTWg3Qjl3bl92QldRZ1dDaVh5OGxoZFJQSnBDWnd0dGl6eVB6cXBuUQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -451,81 +451,6 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-08b8f814c69c",
-    "date": "December 17, 2026",
-    "publishedISO": "2026-12-17T15:04:02+00:00",
-    "acquirer": "How to",
-    "target": "a Digital Game as a Gift This Holiday",
-    "headline": "How to Buy a Digital Game as a Gift This Holiday",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "XBOX Wire",
-    "summary": "How to Buy a Digital Game as a Gift This Holiday XBOX Wire",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS1pQWUhGOGM1eXRlVXBhbzZlWWE3Sy1VMlN4amVjczBrQ3FMakJlbVoyZWdGcDJSSTU2WG5NaklKQzhQYlJKVG5iSEplRVFHNG9lV2Q4eHdwS1VpbkMyQnl4SmJXdHk4UHhKdEE2RjlvMGFicmwwbzloaUM3a3NLWmZEVm1pYTRMTVdn0gGQAUFVX3lxTE5XX2xyYmpDaXlLZHhPcFplSTR1TUZtRjlIQ2NManhtTENNWE9UQzFFVmlzR1hkWnB1MG5SRzZHM05DdmViVl9VdDlNRU9ab2dJSWJvTFUxakRuX1UyTEt3MUpNR213Tm5vLU8waElEX0prVzNoNVZ6V1hLSktuMEl4bU1maHFnRXFkMkMxVlpESw?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 17, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-1504122b0733",
     "date": "December 17, 2026",
     "publishedISO": "2026-12-17T14:37:32+00:00",
@@ -639,6 +564,81 @@ window.generatedDeals = [
         "stage": "News detected",
         "status": "complete",
         "date": "Dec 17, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-8b188a5c954b",
+    "date": "December 16, 2026",
+    "publishedISO": "2026-12-16T23:48:13+00:00",
+    "acquirer": "GSK to",
+    "target": "respiratory drug developer Clement Therapeutics",
+    "headline": "GSK to acquire respiratory drug developer Clement Therapeutics for up to $1.4 billion",
+    "valueBillions": 1.4,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Reuters",
+    "summary": "GSK to acquire respiratory drug developer Clement Therapeutics for up to $1.4 billion Reuters",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQnVINWVoM1N2OFQxeV9aNzZuZXQ2NkFaVUpSVVI3RXVlNllDVnRzT0ZBbkdWV1lMUGRiMHJJWklBRWo1blNLZUE3Y0RMeUhxRE96akhnNW1JUWJFaFNvclVfODdfX2hCTkhmYVV0eG02ZWEzcGVDSjNaYXhXZlkyeFdGU3lkUVJWcGR3SkY1OGNKSC03X1ZzSU03UFZaeXJPaUVYSHdrU2duSlFfZU5TREprNTVmUGNENzN5TThQRF8xRGFQanYxZA?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 16, 2026"
       },
       {
         "stage": "Terms verified",
@@ -939,6 +939,81 @@ window.generatedDeals = [
         "stage": "News detected",
         "status": "complete",
         "date": "Dec 16, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-b1af25529282",
+    "date": "December 15, 2026",
+    "publishedISO": "2026-12-15T20:05:09+00:00",
+    "acquirer": "4 vendors win drone ‘bomber’ competition as Pentagon prepares to",
+    "target": "new robotic attack capabilities",
+    "headline": "4 vendors win drone ‘bomber’ competition as Pentagon prepares to buy new robotic attack capabilities",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "DefenseScoop",
+    "summary": "4 vendors win drone ‘bomber’ competition as Pentagon prepares to buy new robotic attack capabilities DefenseScoop",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbzRhU0cwX3lHUS1jblByQ1psMVI0WlZHeHJ0SG9JYklSY3Mtd21OakhkbXFWUkR5YUN5Z19sSHRRT0d2YVhoekN2bEFycDB4LTc5S3FmSVF2eDVTcFBSZE91SVlMZXdGT09HZ0VYWk55Q0x0Vi12czFtSE9UTkRpQng5ei1hS1BMYlE2NXNn?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 15, 2026"
       },
       {
         "stage": "Terms verified",
@@ -1459,81 +1534,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORUNrV2VfUzdpZjJsNEF1OE9wQzc2T2M3Zi1TaUpvMGZCZXR2QWkyNHd5WGl0c2ltd1lhcWZXUzg2bVlxVTlXbE9oRWpMdDFOdFhzaXpGeUNsemtUUEJiVUlFWGJVQnRpY0NxdV8tdEE5SURUVEVjNlJYOWNFaDhYUkxQaUZqclZCekFwUA?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 14, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-159777027093",
-    "date": "December 14, 2026",
-    "publishedISO": "2026-12-14T22:37:00+00:00",
-    "acquirer": "SpaceX",
-    "target": "Texas state park faces key hearing amid wildlife fears",
-    "headline": "SpaceX plan to buy Texas state park faces key hearing amid wildlife fears",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "The Guardian",
-    "summary": "SpaceX plan to buy Texas state park faces key hearing amid wildlife fears The Guardian",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTnpOZENPRkEtTThZamFFM005S1lVT0ZPcEd3dkp2VmZZZi15RkhMd25Oek1tcTVaMm10Z1o4aWNHaW12a2JSNThDZzRqaU56dW5aTkxYTzJwX1RqckcyRXltSGJMeFlObEpGYmpNZC12aHRQSGZqOTJ0WVllSDgzd0F0MGZLTjZVTmREN0lB?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
