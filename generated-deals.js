@@ -1,6 +1,81 @@
 // Generated automatically. Do not edit by hand.
 window.generatedDeals = [
   {
+    "id": "news-113d8b6e914d",
+    "date": "December 19, 2026",
+    "publishedISO": "2026-12-19T02:07:00+00:00",
+    "acquirer": "Chipmaker Renesas to",
+    "target": "industrial software provider Aras",
+    "headline": "Chipmaker Renesas to acquire industrial software provider Aras for $2.25B",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "SiliconANGLE",
+    "summary": "Chipmaker Renesas to acquire industrial software provider Aras for $2.25B SiliconANGLE",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWUlSck1sZVNhS0x5a2ZoWmJqZmdOSjlmRWJHYVRsNXRwNk9yZVkteVN4YUE5V0hPWUdac1V6UlE3OWhEdnFFV1k4MlpEeUtzYXo2U3dzY0h5VzZtVDc3X2NxSmdzWERfRjJ1OUtoR0tRRjgteFNlNy0ybW9mVDZwN3ZvU2dkdzZTMmpPTEJPQXdzWWhpMnl3MDNLem42eHFhRk04VjhfbXJSRHRrQXc?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 19, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-82f851e24fb9",
     "date": "December 18, 2026",
     "publishedISO": "2026-12-18T22:37:58+00:00",
@@ -34,6 +109,81 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbTF0SkxLN0hYLVFNR0ZqUllncFc3V29ZY2JSdzdqVUllSVVlWVJHeEVQQWF5QkVxTXpKaE91S3ppVXM3ZzFfZy1IenBNaEczRFYwLTFDYS1iSGdFeTZBUkFWeEZFVmx4aE93RmZlUGZ4MUJDODhIMHJXRzd1TklwNW40QQ?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 18, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-2fe1f3afbbc3",
+    "date": "December 18, 2026",
+    "publishedISO": "2026-12-18T21:27:23+00:00",
+    "acquirer": "US Trinseo",
+    "target": "remaining stake in styrenics JV",
+    "headline": "US Trinseo seeks to acquire remaining stake in styrenics JV",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "ICIS",
+    "summary": "US Trinseo seeks to acquire remaining stake in styrenics JV ICIS",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVS10eEpnbGRqVDUyT3NGMk1GNFdoTkpPNHV2dFZWQ3U4SlhQR1liTV9tWjUtcWdjTzVET0E5Vm04TmhxQk9PNV9uLU42MnVCYzQxNGNNY2M1dUdSMmhVT2gwMTZmMlEwNEJza1NieTlDMHp2bjJMRlppVGJDajhDc1BmdFF3MHIxQmhmMzg2M01kQnI4ZHVvaE5qa255Z0hkQ1JXOUx2RnB1RXdnSEFkUmFfNEJXazE0V2lvWHpyR0k?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -676,12 +826,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-08b8f814c69c",
+    "id": "news-1504122b0733",
     "date": "December 17, 2026",
-    "publishedISO": "2026-12-17T15:04:02+00:00",
-    "acquirer": "How to",
-    "target": "a Digital Game as a Gift This Holiday",
-    "headline": "How to Buy a Digital Game as a Gift This Holiday",
+    "publishedISO": "2026-12-17T14:37:32+00:00",
+    "acquirer": "TCG Labs Soleil Enters Agreement for GSK to",
+    "target": "Clement Therapeutics",
+    "headline": "TCG Labs Soleil Enters Agreement for GSK to Acquire Clement Therapeutics",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -690,8 +840,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "XBOX Wire",
-    "summary": "How to Buy a Digital Game as a Gift This Holiday XBOX Wire",
+    "sourceName": "PharmExec.com",
+    "summary": "TCG Labs Soleil Enters Agreement for GSK to Acquire Clement Therapeutics PharmExec.com",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -708,7 +858,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS1pQWUhGOGM1eXRlVXBhbzZlWWE3Sy1VMlN4amVjczBrQ3FMakJlbVoyZWdGcDJSSTU2WG5NaklKQzhQYlJKVG5iSEplRVFHNG9lV2Q4eHdwS1VpbkMyQnl4SmJXdHk4UHhKdEE2RjlvMGFicmwwbzloaUM3a3NLWmZEVm1pYTRMTVdn0gGQAUFVX3lxTE5XX2xyYmpDaXlLZHhPcFplSTR1TUZtRjlIQ2NManhtTENNWE9UQzFFVmlzR1hkWnB1MG5SRzZHM05DdmViVl9VdDlNRU9ab2dJSWJvTFUxakRuX1UyTEt3MUpNR213Tm5vLU8waElEX0prVzNoNVZ6V1hLSktuMEl4bU1maHFnRXFkMkMxVlpESw?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ2dUd0pObHZOV1ptaGlDem0wQzlSc1ptTVFURDNndlVyVDkzenVieWNvajJNdGpybVVpWTl3SkNXMXBuTXEtRWlNYVRoSG5GWUJXWFNXNkcxT2k4cEFfSFMzZXBwMkZzM2xxd0tSZEhvdjlxT2tLcVozSjJaZy1GSkxnSFlRQ0ppbTB4X2w3YjNNSnc?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1909,156 +2059,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYUFhSWdwMTFxcUlDRUt2di02VjB3dE9UaVdENUk3amp3cXVZbmVsS0gwcEVobnozVEswRVZUc2ZoZWtXbWJtbE9mMTJuN203R0RqSlJweHVaTk9RdkdUTzhyT0xqazlOaU10ZEcydTVJTnFwRUc2bkMtLUpPcTJfd1hQZW9Xam45Q2lNejkxd3N2c0daWU9nNXVOcHV3c2pnNnJqSWNpaUM?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 14, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-614e961e535f",
-    "date": "December 14, 2026",
-    "publishedISO": "2026-12-14T18:36:23+00:00",
-    "acquirer": "Serica Energy to",
-    "target": "bp North Sea business",
-    "headline": "Serica Energy to acquire bp North Sea business for up to $3.6 billion",
-    "valueBillions": 3.6,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Oil & Gas Journal",
-    "summary": "Serica Energy to acquire bp North Sea business for up to $3.6 billion Oil & Gas Journal",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd2VkZ0QzVlZNclFGcUJjQmhFWGlfTkFSWjBaeDdTNERYenFKR3loRHpNUFpLb2dnQjFCSDQ2RFJ0OVNFcUZ1czhZZHByRXFVM2pSQTdkR2ZBTzJqOHVqQnlsMHlNMlJuTTdnN3NPbEhFbmFGTG96eXpzeThBU1dwY19rVjU1R1V6eDdWQVFDQkpxalpMUTV1Q25HUE9McF9wYWlJdmEydmtqZEhzMGxaV2hnUWFFT05QTkZGekFGRTMzTExYUzVn?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 14, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-0c1e639363ba",
-    "date": "December 14, 2026",
-    "publishedISO": "2026-12-14T18:12:24+00:00",
-    "acquirer": "HRTG to",
-    "target": "energy-focused private equity group EIG",
-    "headline": "HRTG to buy energy-focused private equity group EIG",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Reuters",
-    "summary": "HRTG to buy energy-focused private equity group EIG Reuters",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRFVlSXpSbTBjbE41eWo5b1Q3T2NvNmRyN3ltRkxrUGptM1pNQzF3UUxWNndBSHpBZExuMFBRdmRNWERlNVlIYU1LZjFKcVF3clBBWWpsQmpUdjJaRS1QVzMzazJhRmZxTGkxcUVVdWNJamFLWHlEX0h6RXVLY25SUl9oUGlPUXROOVZGcVpDTUU3Y3EtYXNDQlJnMnByMXJxUG94R052VQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
