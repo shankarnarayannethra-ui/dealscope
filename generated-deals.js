@@ -1,6 +1,81 @@
 // Generated automatically. Do not edit by hand.
 window.generatedDeals = [
   {
+    "id": "news-478761acf39c",
+    "date": "December 19, 2026",
+    "publishedISO": "2026-12-19T10:22:58+00:00",
+    "acquirer": "Car Doctor: 'With the holidays coming, I would like to",
+    "target": "my husband something car-related'",
+    "headline": "Car Doctor: 'With the holidays coming, I would like to buy my husband something car-related'",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Hartford Courant",
+    "summary": "Car Doctor: 'With the holidays coming, I would like to buy my husband something car-related' Hartford Courant",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWGd1ZVpkb2NDWE1rSExCdVpTN2hwSi1WWnRzNW5sZ21kT0NPb2Ewc3lRYm1INGlpaFFfRTJ6Tkxtc1dTV0p5emJUdkdmc3EtNk1hOUdKQ2QzMGZ3UEF1cU01RUFIUjZpQU5lTk9OLW5KZTZjZlEzel9rLVBSRW5NeXlHTDR1SmE0cUxIQi1mWmljM1pJNzZYNWVtQzZYbTkyQ3hmWkhQak1VdGU1eW1EM0pDQ1NxZWRTanhNYk43dk9rQQ?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 19, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-113d8b6e914d",
     "date": "December 19, 2026",
     "publishedISO": "2026-12-19T02:07:00+00:00",
@@ -601,81 +676,6 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-95776b999da4",
-    "date": "December 18, 2026",
-    "publishedISO": "2026-12-18T13:21:07+00:00",
-    "acquirer": "Christmas self-gifting: what Americans",
-    "target": "for themselves",
-    "headline": "Christmas self-gifting: what Americans plan to buy for themselves",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "YouGov",
-    "summary": "Christmas self-gifting: what Americans plan to buy for themselves YouGov",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa04yYlJVWUhvMElEYjJKOGx5NTFZbEh5VkktRXF0bHlGYmppeDV2NkpJVDM0Sm5MWTRGUm9EQTh3SXVTNDNqRDVhcVh2TjAxcVRfYThGUy10Ti1lOG9ETUtsM2E5NGNmYW10WWVtenAzaEFsTU9adHVhSjhZYXZ5Q3lSNW5XM3lMdzljcjB5NjBTQU84Z2ZjMXJnX3ZabEJvUXhHMXdEOA?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 18, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-0b4575e97801",
     "date": "December 17, 2026",
     "publishedISO": "2026-12-17T21:11:13+00:00",
@@ -1126,12 +1126,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-871cb596d7c2",
+    "id": "news-76280c4be3fc",
     "date": "December 16, 2026",
-    "publishedISO": "2026-12-16T17:59:45+00:00",
-    "acquirer": "Seattle Reign FC",
-    "target": "$225,000 From Bay FC in Exchange",
-    "headline": "Seattle Reign FC Acquires $225,000 From Bay FC in Exchange for Forward Emeri Adames",
+    "publishedISO": "2026-12-16T16:55:29+00:00",
+    "acquirer": "Edmund Optics",
+    "target": "Rochester Precision Optics",
+    "headline": "Edmund Optics Acquires Rochester Precision Optics",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1140,8 +1140,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Seattle Reign FC",
-    "summary": "Seattle Reign FC Acquires $225,000 From Bay FC in Exchange for Forward Emeri Adames Seattle Reign FC",
+    "sourceName": "Photonics Spectra",
+    "summary": "Edmund Optics Acquires Rochester Precision Optics Photonics Spectra",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1158,7 +1158,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYVFOZEFwZzdrNUNZZHlWNVRZRHpLTU4wX1ZWLWZzZHZLX3k2T3ZSNkV1US1Vc3p1RWdmN3ZlOFY1QjlLaEUyNEJ6VWpLdzVSVy1pVkxIb2xadXZmYnVtSFNkRmVsYng1dTBaVmpOemtOWjZVaHk2aGc5Z3FPNVVhQWZOWWpmRVRpQjk2X3hCZEo0M0VGWEdPa2RSTDJWd2ZiTjZSRDItVHYxZ1ZpVmlR?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTmYzVDE5TTh2YjVUMzBDVjlacEEtbWR4X3Zqa3pQOEctSUtLenhmWEROQlBhU21UMUo4WFlJaUstOGFGckc3MmxVdlc1Y0hDNkNmVlFvcWxwUzE2UldIVDJRX0pFdXZqT2dzaWtfSlJyZ0NraFRtVHpVajdEdV9FcEg4NGE1NTRlN1NGYUZDNG03Nkp0QXFvYVVn?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
