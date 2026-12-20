@@ -1,9 +1,84 @@
 // Generated automatically. Do not edit by hand.
 window.generatedDeals = [
   {
+    "id": "news-78589d0198e4",
+    "date": "December 20, 2026",
+    "publishedISO": "2026-12-20T16:42:38+00:00",
+    "acquirer": "CIRI",
+    "target": "Connecticut aircraft parts maker in second aerospace deal of 2026",
+    "headline": "CIRI acquires Connecticut aircraft parts maker in second aerospace deal of 2026",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Tribal Business News",
+    "summary": "CIRI acquires Connecticut aircraft parts maker in second aerospace deal of 2026 Tribal Business News",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa2l1U1FzNE5FSGxRaWhlVWRuMmVhVzdoV2FWWnNuNldpTFNwVWtWVlJyZ2t3VHdZNVY1aGZKTFA4WF9pNmZCZzlpTUIyTkdwYy13cXR6T2ZuZFJTOHZqcXVYY1pvVFJlaktHNVJWWGxtS0IzTWhVLVlLZjFDX1lwUTFYODVVQVhKeC1ZQWg2QjZmYmZ2UUlrRDVPcUthMllpNkdoOHczNzBfcU9uZ18xMDEtTy1aNHhleVphZHlHMk8taTE1Ny1zdnZpZG80akNn?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 20, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-4121d7b640be",
     "date": "December 20, 2026",
-    "publishedISO": "2026-12-20T10:30:00+00:00",
+    "publishedISO": "2026-12-20T10:33:36+00:00",
     "acquirer": "The Push for Americans to",
     "target": "Homes on Israel’s Most Contested Land",
     "headline": "The Push for Americans to Buy Homes on Israel’s Most Contested Land",
@@ -826,81 +901,6 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-95776b999da4",
-    "date": "December 18, 2026",
-    "publishedISO": "2026-12-18T13:21:07+00:00",
-    "acquirer": "Christmas self-gifting: what Americans",
-    "target": "for themselves",
-    "headline": "Christmas self-gifting: what Americans plan to buy for themselves",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "YouGov",
-    "summary": "Christmas self-gifting: what Americans plan to buy for themselves YouGov",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa04yYlJVWUhvMElEYjJKOGx5NTFZbEh5VkktRXF0bHlGYmppeDV2NkpJVDM0Sm5MWTRGUm9EQTh3SXVTNDNqRDVhcVh2TjAxcVRfYThGUy10Ti1lOG9ETUtsM2E5NGNmYW10WWVtenAzaEFsTU9adHVhSjhZYXZ5Q3lSNW5XM3lMdzljcjB5NjBTQU84Z2ZjMXJnX3ZabEJvUXhHMXdEOA?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 18, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-0b4575e97801",
     "date": "December 17, 2026",
     "publishedISO": "2026-12-17T21:11:13+00:00",
@@ -1276,6 +1276,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-871cb596d7c2",
+    "date": "December 16, 2026",
+    "publishedISO": "2026-12-16T17:59:45+00:00",
+    "acquirer": "Seattle Reign FC",
+    "target": "$225,000 From Bay FC in Exchange",
+    "headline": "Seattle Reign FC Acquires $225,000 From Bay FC in Exchange for Forward Emeri Adames",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Seattle Reign FC",
+    "summary": "Seattle Reign FC Acquires $225,000 From Bay FC in Exchange for Forward Emeri Adames Seattle Reign FC",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYVFOZEFwZzdrNUNZZHlWNVRZRHpLTU4wX1ZWLWZzZHZLX3k2T3ZSNkV1US1Vc3p1RWdmN3ZlOFY1QjlLaEUyNEJ6VWpLdzVSVy1pVkxIb2xadXZmYnVtSFNkRmVsYng1dTBaVmpOemtOWjZVaHk2aGc5Z3FPNVVhQWZOWWpmRVRpQjk2X3hCZEo0M0VGWEdPa2RSTDJWd2ZiTjZSRDItVHYxZ1ZpVmlR?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 16, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-76280c4be3fc",
     "date": "December 16, 2026",
     "publishedISO": "2026-12-16T16:55:29+00:00",
@@ -1501,12 +1576,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-4c2a8a58315e",
+    "id": "news-c626ad1e368e",
     "date": "December 15, 2026",
-    "publishedISO": "2026-12-15T17:52:50+00:00",
-    "acquirer": "Fintech Atlanticus to",
-    "target": "small Orlando bank",
-    "headline": "Fintech Atlanticus to buy small Orlando bank",
+    "publishedISO": "2026-12-15T19:12:38+00:00",
+    "acquirer": "Standard Solar",
+    "target": "Virginia Community Solar Project from Apex",
+    "headline": "Standard Solar Acquires Virginia Community Solar Project from Apex",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1515,8 +1590,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Banking Dive",
-    "summary": "Fintech Atlanticus to buy small Orlando bank Banking Dive",
+    "sourceName": "POWER Magazine",
+    "summary": "Standard Solar Acquires Virginia Community Solar Project from Apex POWER Magazine",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1533,7 +1608,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQlpic0VOYmVubnNnZHRCLXB0T29ncFRsV0lXQWV3bmFCdWdUYjNId0dOWFE3SDhDZHZxM0J0NnlIZnRYNVRhZWxPcDRyMHNuQ1RBZW1xYTJlRUU1a1lnS0RiSVNQTGtjVUhrU3BQU0VtdzVNUlBMaWZzVm1zSlB0M2FpMzRVNUM5MFE?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWmpMcDZXLWRYMjNTdFpVRlU5QzBNMVh6RFI3NGJTcXlpaDRFQWNGclZVX1diMkprMC11Nk0zZ0FCZkNOM1VMQTZjcEFMeU9uZlRHeEJBcVU4Z1o4WTdLRl9EeFd4ZHZZcWNZbFNwRzh1YV94bWNjdkRqWWNCQnpGRjJZeWtiNEtjMDJJUjFhTi1qQ2Vqa3FV?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1684,81 +1759,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYWxIZ0M5YTY4ZkVadkNYNTZMV04wekRYRmh2QUYzTnBKbWRiR2tDVWVFZWlyRlkxdnBhMkptbV81WnFPQ0FHdHFvSU1TTWYtbG9kNkt5SzB3cVRZU2xYeGNfNVM0M3VnYndnR2Nwd1ZERlNOdzI5WXB1a0RScXgyYTMxVTZtSTRXYTVzV2RWX0ZldnBBenE2SE5jSWE?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 15, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-b3ca927444f4",
-    "date": "December 15, 2026",
-    "publishedISO": "2026-12-15T14:28:08+00:00",
-    "acquirer": "TJC",
-    "target": "Majority Stake in OTR Solutions from Summit Partners",
-    "headline": "TJC Acquires Majority Stake in OTR Solutions from Summit Partners",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Summit Partners",
-    "summary": "TJC Acquires Majority Stake in OTR Solutions from Summit Partners Summit Partners",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNVVtVFhTcmZjQ2lzdVNTTmNhaFZsUzFIUVM3MkJPck9UVDVvSS00R1QyQzFlUjRTTUdfcTA0b081YUFhd05qTlljNDJiNjhkb3RFUU1ZWHVSUjYzWmUxRDYwUEF1MzRnUDV6Mk8tcV9FWEdLSWlJdm5RT08wUUdiRjRUWjBmVy1POWVZTTFzcHRvR3UxVDdxaHRMSUpObS1vMHhN?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
