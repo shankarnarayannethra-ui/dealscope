@@ -1,6 +1,156 @@
 // Generated automatically. Do not edit by hand.
 window.generatedDeals = [
   {
+    "id": "news-4121d7b640be",
+    "date": "December 20, 2026",
+    "publishedISO": "2026-12-20T10:30:00+00:00",
+    "acquirer": "The Push for Americans to",
+    "target": "Homes on Israel’s Most Contested Land",
+    "headline": "The Push for Americans to Buy Homes on Israel’s Most Contested Land",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "WSJ",
+    "summary": "The Push for Americans to Buy Homes on Israel’s Most Contested Land WSJ",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM21hWnF2X1QyQVlaT1EzQXA0QmllaUdtYVpETGxNbHVCTDkxR0FDUXhaa0lxVUFIa2RtZm9pbTFUd09EYlZUVFpJNTZzaU83YUI0YWpCYzdqbGRYY2FLNkhuZi1ZbjM4Sk9KV2FNS3gxOVNLYnRhQnFaczh1b0JXTXFCRENqaS1tQ1Mya285RHRHbVljck1EMnd1ZVZ2NkhBRTFhbkZR?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 20, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-1b07f7c259b7",
+    "date": "December 20, 2026",
+    "publishedISO": "2026-12-20T08:00:12+00:00",
+    "acquirer": "‘I Really Wasn’t in a Position to",
+    "target": "an Italian Leather Handbag’",
+    "headline": "‘I Really Wasn’t in a Position to Buy an Italian Leather Handbag’",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "The New York Times",
+    "summary": "‘I Really Wasn’t in a Position to Buy an Italian Leather Handbag’ The New York Times",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jYWZFT25sdXYxSG5obVI0ZzB0UmtGNnlHekRCS0g4M0Q3SFF4QWNITllYWUt0VEk3V0E2OTE3cmJNVUdIZXJhYnJNRWQtWExZNjFxdF94MnRZdndVbnlMRGw5MEV4SG02X3oyRGtXNEJmYTNoYkE?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 20, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-478761acf39c",
     "date": "December 19, 2026",
     "publishedISO": "2026-12-19T10:22:58+00:00",
@@ -76,12 +226,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-82f851e24fb9",
-    "date": "December 18, 2026",
-    "publishedISO": "2026-12-18T22:37:58+00:00",
-    "acquirer": "N.C. bank",
-    "target": "Blue Ridge gains approvals",
-    "headline": "N.C. bank’s acquisition of Blue Ridge gains approvals",
+    "id": "news-113d8b6e914d",
+    "date": "December 19, 2026",
+    "publishedISO": "2026-12-19T02:07:00+00:00",
+    "acquirer": "Chipmaker Renesas to",
+    "target": "industrial software provider Aras",
+    "headline": "Chipmaker Renesas to acquire industrial software provider Aras for $2.25B",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -90,8 +240,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Virginia Business",
-    "summary": "N.C. bank’s acquisition of Blue Ridge gains approvals Virginia Business",
+    "sourceName": "SiliconANGLE",
+    "summary": "Chipmaker Renesas to acquire industrial software provider Aras for $2.25B SiliconANGLE",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -108,12 +258,12 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbTF0SkxLN0hYLVFNR0ZqUllncFc3V29ZY2JSdzdqVUllSVVlWVJHeEVQQWF5QkVxTXpKaE91S3ppVXM3ZzFfZy1IenBNaEczRFYwLTFDYS1iSGdFeTZBUkFWeEZFVmx4aE93RmZlUGZ4MUJDODhIMHJXRzd1TklwNW40QQ?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWUlSck1sZVNhS0x5a2ZoWmJqZmdOSjlmRWJHYVRsNXRwNk9yZVkteVN4YUE5V0hPWUdac1V6UlE3OWhEdnFFV1k4MlpEeUtzYXo2U3dzY0h5VzZtVDc3X2NxSmdzWERfRjJ1OUtoR0tRRjgteFNlNy0ybW9mVDZwN3ZvU2dkdzZTMmpPTEJPQXdzWWhpMnl3MDNLem42eHFhRk04VjhfbXJSRHRrQXc?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Dec 18, 2026"
+        "date": "Dec 19, 2026"
       },
       {
         "stage": "Terms verified",
@@ -151,12 +301,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-2fe1f3afbbc3",
+    "id": "news-82f851e24fb9",
     "date": "December 18, 2026",
-    "publishedISO": "2026-12-18T21:27:23+00:00",
-    "acquirer": "US Trinseo",
-    "target": "remaining stake in styrenics JV",
-    "headline": "US Trinseo seeks to acquire remaining stake in styrenics JV",
+    "publishedISO": "2026-12-18T22:37:58+00:00",
+    "acquirer": "N.C. bank",
+    "target": "Blue Ridge gains approvals",
+    "headline": "N.C. bank’s acquisition of Blue Ridge gains approvals",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -165,8 +315,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "ICIS",
-    "summary": "US Trinseo seeks to acquire remaining stake in styrenics JV ICIS",
+    "sourceName": "Virginia Business",
+    "summary": "N.C. bank’s acquisition of Blue Ridge gains approvals Virginia Business",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -183,7 +333,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVS10eEpnbGRqVDUyT3NGMk1GNFdoTkpPNHV2dFZWQ3U4SlhQR1liTV9tWjUtcWdjTzVET0E5Vm04TmhxQk9PNV9uLU42MnVCYzQxNGNNY2M1dUdSMmhVT2gwMTZmMlEwNEJza1NieTlDMHp2bjJMRlppVGJDajhDc1BmdFF3MHIxQmhmMzg2M01kQnI4ZHVvaE5qa255Z0hkQ1JXOUx2RnB1RXdnSEFkUmFfNEJXazE0V2lvWHpyR0k?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbTF0SkxLN0hYLVFNR0ZqUllncFc3V29ZY2JSdzdqVUllSVVlWVJHeEVQQWF5QkVxTXpKaE91S3ppVXM3ZzFfZy1IenBNaEczRFYwLTFDYS1iSGdFeTZBUkFWeEZFVmx4aE93RmZlUGZ4MUJDODhIMHJXRzd1TklwNW40QQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1426,81 +1576,6 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-0f95de6fc342",
-    "date": "December 15, 2026",
-    "publishedISO": "2026-12-15T16:10:39+00:00",
-    "acquirer": "Cencora",
-    "target": "EyeSouth",
-    "headline": "Cencora completes acquisition of EyeSouth for $900M",
-    "valueBillions": 0.9,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Healthcare Dive",
-    "summary": "Cencora completes acquisition of EyeSouth for $900M Healthcare Dive",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZkxTUVhiSGI0ZTFDS2dNalNfSmJxOUNVYVV1M1QxSlNZZm5HMU5RXzBkLS1PUGhsMnRPSXpfMDNXQTFzbmlfeWFXRXE1R3dIajhoTERPVkpERzFsaWw5ZU5RdXJMNFpzajVKaTQ5NUJ5YXVZSnVFU1lwM2R1dGFyYVA3bWVGZC1nYTZMMnE5Z3BaTHY5Q1lLQ3ZB?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 15, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-0b431a68e16d",
     "date": "December 15, 2026",
     "publishedISO": "2026-12-15T14:49:53+00:00",
@@ -1801,81 +1876,6 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-e8447495ca1e",
-    "date": "December 15, 2026",
-    "publishedISO": "2026-12-15T13:11:41+00:00",
-    "acquirer": "AstraZeneca to",
-    "target": "Rhythm Pharmaceuticals",
-    "headline": "AstraZeneca to buy Rhythm Pharmaceuticals for $10.1B upfront",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "STAT",
-    "summary": "AstraZeneca to buy Rhythm Pharmaceuticals for $10.1B upfront STAT",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxPemI1Sjh5NUJoanl2Y3A5OXpTdllwQ0s1LU93QWR0dGQyWHVta1RSTlJ2bk1fU2RTRVhsVVhyRFJJNzZTSHFEcjJ0dWdraExjTkV1R3dBczhXalc1blRaWE1XbkNWYW1yeTV1MHc4MEROMWJ5TkVaX2tjODg4dm11T1o4dkxWWEJNVUVzX0RqZ1FwMl9HWkpmZENHMmpTZw?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 15, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-69b7c4317a03",
     "date": "December 15, 2026",
     "publishedISO": "2026-12-15T10:09:00+00:00",
@@ -1951,12 +1951,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-45e32766fa5d",
-    "date": "December 14, 2026",
-    "publishedISO": "2026-12-14T22:54:44+00:00",
-    "acquirer": "Minnesota credit union to",
-    "target": "in-state bank",
-    "headline": "Minnesota credit union to buy in-state bank",
+    "id": "news-19b1ffd0ef9c",
+    "date": "December 15, 2026",
+    "publishedISO": "2026-12-15T07:00:00+00:00",
+    "acquirer": "AstraZeneca to",
+    "target": "Rhythm Pharmaceuticals, expanding its rare disease platform to rare obesity",
+    "headline": "AstraZeneca to acquire Rhythm Pharmaceuticals, expanding its rare disease platform to rare obesity",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1965,8 +1965,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Banking Dive",
-    "summary": "Minnesota credit union to buy in-state bank Banking Dive",
+    "sourceName": "AstraZeneca",
+    "summary": "AstraZeneca to acquire Rhythm Pharmaceuticals, expanding its rare disease platform to rare obesity AstraZeneca",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1983,12 +1983,12 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORUNrV2VfUzdpZjJsNEF1OE9wQzc2T2M3Zi1TaUpvMGZCZXR2QWkyNHd5WGl0c2ltd1lhcWZXUzg2bVlxVTlXbE9oRWpMdDFOdFhzaXpGeUNsemtUUEJiVUlFWGJVQnRpY0NxdV8tdEE5SURUVEVjNlJYOWNFaDhYUkxQaUZqclZCekFwUA?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSzZYMk9SUjBNVmRrZE1DSl9vRVY1cHZsWlBuZEZHMW9sOFhnTHRuc0JFd2w4MDdmQWN2aHJkTTJwVUQycFVzekZLZ3V3YTIzSGNyU3hlSUlpVGZKYzEtckFzSU1IWjA4c0dNeUJwWVUzeGFuVVgtTTN6MGZNRzcydDI1MDkyYXBSamV3cEpCc1pxeGVGQ3FXU19mRUZ5ZE9JeW1xTWUtSUlKbndJTkViUA?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Dec 14, 2026"
+        "date": "Dec 15, 2026"
       },
       {
         "stage": "Terms verified",
@@ -2026,12 +2026,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-f72bbc9e1021",
+    "id": "news-159777027093",
     "date": "December 14, 2026",
-    "publishedISO": "2026-12-14T19:36:16+00:00",
-    "acquirer": "Premier Mortgage Resources",
-    "target": "Geneva Financial Assets",
-    "headline": "Premier Mortgage Resources Acquires Geneva Financial Assets",
+    "publishedISO": "2026-12-14T22:37:00+00:00",
+    "acquirer": "SpaceX",
+    "target": "Texas state park faces key hearing amid wildlife fears",
+    "headline": "SpaceX plan to buy Texas state park faces key hearing amid wildlife fears",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -2040,8 +2040,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "National Mortgage Professional",
-    "summary": "Premier Mortgage Resources Acquires Geneva Financial Assets National Mortgage Professional",
+    "sourceName": "The Guardian",
+    "summary": "SpaceX plan to buy Texas state park faces key hearing amid wildlife fears The Guardian",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -2058,7 +2058,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYUFhSWdwMTFxcUlDRUt2di02VjB3dE9UaVdENUk3amp3cXVZbmVsS0gwcEVobnozVEswRVZUc2ZoZWtXbWJtbE9mMTJuN203R0RqSlJweHVaTk9RdkdUTzhyT0xqazlOaU10ZEcydTVJTnFwRUc2bkMtLUpPcTJfd1hQZW9Xam45Q2lNejkxd3N2c0daWU9nNXVOcHV3c2pnNnJqSWNpaUM?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTnpOZENPRkEtTThZamFFM005S1lVT0ZPcEd3dkp2VmZZZi15RkhMd25Oek1tcTVaMm10Z1o4aWNHaW12a2JSNThDZzRqaU56dW5aTkxYTzJwX1RqckcyRXltSGJMeFlObEpGYmpNZC12aHRQSGZqOTJ0WVllSDgzd0F0MGZLTjZVTmREN0lB?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
