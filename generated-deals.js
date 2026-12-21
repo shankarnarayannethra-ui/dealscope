@@ -1,12 +1,12 @@
 // Generated automatically. Do not edit by hand.
 window.generatedDeals = [
   {
-    "id": "news-78589d0198e4",
-    "date": "December 20, 2026",
-    "publishedISO": "2026-12-20T16:42:38+00:00",
-    "acquirer": "CIRI",
-    "target": "Connecticut aircraft parts maker in second aerospace deal of 2026",
-    "headline": "CIRI acquires Connecticut aircraft parts maker in second aerospace deal of 2026",
+    "id": "news-4382c339e6bf",
+    "date": "December 21, 2026",
+    "publishedISO": "2026-12-21T01:04:07+00:00",
+    "acquirer": "Port nears deal for option to",
+    "target": "Raines property",
+    "headline": "Port nears deal for option to buy Raines property for year-round Stehekin barge access",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -15,8 +15,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Tribal Business News",
-    "summary": "CIRI acquires Connecticut aircraft parts maker in second aerospace deal of 2026 Tribal Business News",
+    "sourceName": "Lake Chelan Mirror",
+    "summary": "Port nears deal for option to buy Raines property for year-round Stehekin barge access Lake Chelan Mirror",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -33,12 +33,12 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa2l1U1FzNE5FSGxRaWhlVWRuMmVhVzdoV2FWWnNuNldpTFNwVWtWVlJyZ2t3VHdZNVY1aGZKTFA4WF9pNmZCZzlpTUIyTkdwYy13cXR6T2ZuZFJTOHZqcXVYY1pvVFJlaktHNVJWWGxtS0IzTWhVLVlLZjFDX1lwUTFYODVVQVhKeC1ZQWg2QjZmYmZ2UUlrRDVPcUthMllpNkdoOHczNzBfcU9uZ18xMDEtTy1aNHhleVphZHlHMk8taTE1Ny1zdnZpZG80akNn?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMXNpYlBEZEJqdkhQdVpmRWdlRzJIaUF2WFFnSG1GWlF0U25IMXhuR3lYeWR3UEFydHpZOTlWaTA0czF5d1VsbHhpTVNrazRxak9aMTYyY1hhNjFGMlo1eFRTNF9jMU9rNGQ3dlFjSXN6dFFyY2FEVExVSE5udEgxQ3prQlBVX3oxa0QwZG50MEpIdFBaTnZsbmNUckZULXRfa0UzR0RWMENaWjVGT29VZTRaOEU1SmluV2o5aUYyRXJtMmpUV0NlaTNSeU9WQQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Dec 20, 2026"
+        "date": "Dec 21, 2026"
       },
       {
         "stage": "Terms verified",
@@ -76,12 +76,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-4121d7b640be",
+    "id": "news-78589d0198e4",
     "date": "December 20, 2026",
-    "publishedISO": "2026-12-20T10:33:36+00:00",
-    "acquirer": "The Push for Americans to",
-    "target": "Homes on Israel’s Most Contested Land",
-    "headline": "The Push for Americans to Buy Homes on Israel’s Most Contested Land",
+    "publishedISO": "2026-12-20T16:42:38+00:00",
+    "acquirer": "CIRI",
+    "target": "Connecticut aircraft parts maker in second aerospace deal of 2026",
+    "headline": "CIRI acquires Connecticut aircraft parts maker in second aerospace deal of 2026",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -90,8 +90,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "WSJ",
-    "summary": "The Push for Americans to Buy Homes on Israel’s Most Contested Land WSJ",
+    "sourceName": "Tribal Business News",
+    "summary": "CIRI acquires Connecticut aircraft parts maker in second aerospace deal of 2026 Tribal Business News",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -108,7 +108,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM21hWnF2X1QyQVlaT1EzQXA0QmllaUdtYVpETGxNbHVCTDkxR0FDUXhaa0lxVUFIa2RtZm9pbTFUd09EYlZUVFpJNTZzaU83YUI0YWpCYzdqbGRYY2FLNkhuZi1ZbjM4Sk9KV2FNS3gxOVNLYnRhQnFaczh1b0JXTXFCRENqaS1tQ1Mya285RHRHbVljck1EMnd1ZVZ2NkhBRTFhbkZR?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa2l1U1FzNE5FSGxRaWhlVWRuMmVhVzdoV2FWWnNuNldpTFNwVWtWVlJyZ2t3VHdZNVY1aGZKTFA4WF9pNmZCZzlpTUIyTkdwYy13cXR6T2ZuZFJTOHZqcXVYY1pvVFJlaktHNVJWWGxtS0IzTWhVLVlLZjFDX1lwUTFYODVVQVhKeC1ZQWg2QjZmYmZ2UUlrRDVPcUthMllpNkdoOHczNzBfcU9uZ18xMDEtTy1aNHhleVphZHlHMk8taTE1Ny1zdnZpZG80akNn?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -451,13 +451,13 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-d6e594046a90",
+    "id": "news-369ef21f6acb",
     "date": "December 18, 2026",
-    "publishedISO": "2026-12-18T18:30:00+00:00",
-    "acquirer": "Saint-Gobain to",
-    "target": "Sweetwater Paper Mill from Greif",
-    "headline": "Saint-Gobain to acquire Sweetwater Paper Mill from Greif",
-    "valueBillions": null,
+    "publishedISO": "2026-12-18T17:47:26+00:00",
+    "acquirer": "Progressive to",
+    "target": "pet insurer Fetch",
+    "headline": "Progressive to buy pet insurer Fetch for $1.2 billion from Warburg Pincus",
+    "valueBillions": 1.2,
     "sector": "M&A news",
     "countries": [
       "To be confirmed"
@@ -465,8 +465,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Recycling Today",
-    "summary": "Saint-Gobain to acquire Sweetwater Paper Mill from Greif Recycling Today",
+    "sourceName": "Reuters",
+    "summary": "Progressive to buy pet insurer Fetch for $1.2 billion from Warburg Pincus Reuters",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -483,7 +483,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMm1PeU4waXJQdF8tSmxEaTBtZVhjODRoZk5uQjFlaHF0ZDRCbzYzc0VrVHlVbHlNTWszWUhxVXdESnFzZkJpeUd4TVhQQUpYeEZfN2lJVG1mV19KTC00c2R3UDR0SUdIV1F4aXNKY2VOaFRTc1lOWjdlckpjWVFQN25SNEQzQWp1eXVQNlVrTjNqdw?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUENDdURaWHhvVTNaRlZoUDNpQmdYaUFDU0h3Z1ItZmY4NnpZSnpHcVdzQ01lTVFQNEZiUUhhallYc3ZNeEhxUzZVM0RlLUtYREwxRnQxWHFhZFppT2ZhR1hGeHJ6cHl6NHg5bXR1LW9UYkZkQWtYOTI3aDFlN2pCSUVhZmxnQVJDejY4dHJEZElZYjMyYlZBVjZZU2dITUlh?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -526,13 +526,13 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-369ef21f6acb",
+    "id": "news-6eb858f8fd18",
     "date": "December 18, 2026",
-    "publishedISO": "2026-12-18T17:47:26+00:00",
-    "acquirer": "Progressive to",
-    "target": "pet insurer Fetch",
-    "headline": "Progressive to buy pet insurer Fetch for $1.2 billion from Warburg Pincus",
-    "valueBillions": 1.2,
+    "publishedISO": "2026-12-18T17:10:08+00:00",
+    "acquirer": "Tilray to",
+    "target": "Carlsberg’s Canadian Beer Biz",
+    "headline": "Tilray to Acquire Carlsberg’s Canadian Beer Biz for $69M",
+    "valueBillions": 0.069,
     "sector": "M&A news",
     "countries": [
       "To be confirmed"
@@ -540,8 +540,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Reuters",
-    "summary": "Progressive to buy pet insurer Fetch for $1.2 billion from Warburg Pincus Reuters",
+    "sourceName": "Brewbound",
+    "summary": "Tilray to Acquire Carlsberg’s Canadian Beer Biz for $69M Brewbound",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -558,7 +558,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUENDdURaWHhvVTNaRlZoUDNpQmdYaUFDU0h3Z1ItZmY4NnpZSnpHcVdzQ01lTVFQNEZiUUhhallYc3ZNeEhxUzZVM0RlLUtYREwxRnQxWHFhZFppT2ZhR1hGeHJ6cHl6NHg5bXR1LW9UYkZkQWtYOTI3aDFlN2pCSUVhZmxnQVJDejY4dHJEZElZYjMyYlZBVjZZU2dITUlh?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWTN5U0l6b0xwaUs2UUthSU1oSDBuWnFkbnhvV3ZGM0JhSFJpcjl1MFJNR2RXOVZfWXh0dUV1Z3VXQU1RMDF4cE9vRzJxblpLR2EyeC1DLXNTTmRYSXdST01HUS1Pa3dNWHk4NUpkREZZUHJGeU00N1FTdnNSTm9rN2EtUUpDb241MDlIWksxUQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -934,81 +934,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeWNHczFaNFVOR0duX1JpSTVjbkozWVBvaGJ4SGswYVh2cUJ4MTd6dWlrQzMybEJxQlE4bnE4WmRtR3JBdTdpT1MtMDFuSVBMbFdNSlk1RXo3eXFsLV8zOWQ3clpBdWZ4NjJTeGFYb1hJejQtVEtkcGZyckdMTEJUdUFENE5WUGpwTXlxLWJlYUN2Y3k2eUVQNDduUF9EeW9NTlNsM3Q3ZTNlZUVQaC1fS0IyS1RELTdWSnRmeA?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 17, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-b17782914226",
-    "date": "December 17, 2026",
-    "publishedISO": "2026-12-17T17:18:29+00:00",
-    "acquirer": "Aramark’s Avendra International",
-    "target": "Spanish-Based Coperama",
-    "headline": "Aramark’s Avendra International Acquires Spanish-Based Coperama",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Aramark",
-    "summary": "Aramark’s Avendra International Acquires Spanish-Based Coperama Aramark",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSzEwVHBEQ0c0SVZLVUZNYUdPWktxUHVYNGI4c1lLMDdLUHJjVkwtOUlMYmpCMW9TWGJBaFBLcXZFZjVLc19UUkdIOF9YZGVCQzRvQ2FwYW00eDlXWVh2T0hIN0hnQms2djlIT2YzTDNfamFKYUNTVnFyNXoybHJQRHdldkNwNlMzTU90eGJwbjJKeVBqSlVBbWdYeWlHWERLWDZUWmxHWTJxMlJxbmoxMWxSY25jUQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1576,12 +1501,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-c626ad1e368e",
-    "date": "December 15, 2026",
-    "publishedISO": "2026-12-15T19:12:38+00:00",
-    "acquirer": "Standard Solar",
-    "target": "Virginia Community Solar Project from Apex",
-    "headline": "Standard Solar Acquires Virginia Community Solar Project from Apex",
+    "id": "news-6f3a9530b7fe",
+    "date": "December 16, 2026",
+    "publishedISO": "2026-12-16T10:02:00+00:00",
+    "acquirer": "NH mobile home residents were denied chance to",
+    "target": "parks at lower prices",
+    "headline": "NH mobile home residents were denied chance to buy parks at lower prices",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1590,8 +1515,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "POWER Magazine",
-    "summary": "Standard Solar Acquires Virginia Community Solar Project from Apex POWER Magazine",
+    "sourceName": "Seacoastonline.com",
+    "summary": "NH mobile home residents were denied chance to buy parks at lower prices Seacoastonline.com",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1608,12 +1533,12 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWmpMcDZXLWRYMjNTdFpVRlU5QzBNMVh6RFI3NGJTcXlpaDRFQWNGclZVX1diMkprMC11Nk0zZ0FCZkNOM1VMQTZjcEFMeU9uZlRHeEJBcVU4Z1o4WTdLRl9EeFd4ZHZZcWNZbFNwRzh1YV94bWNjdkRqWWNCQnpGRjJZeWtiNEtjMDJJUjFhTi1qQ2Vqa3FV?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQ2ZFSWpJQXJKbVVGOFhEcWY1OXJRZHQ3dXJwTTI1WjNMZzliMU5rX1VzRjl2VTRJOXBVa0lXNlhka1d4WkNVSFkyUFRybUNRcFR4dDQ2amNnclota2F2aXNuUjRIdjNGTmJsbzlQR3F3NUc2RTRIWFB4eWRiZ1JEM2MyczJHWGRUUTRqRjQwSjF3d1k2ZzlYNFIyb1A4TWdqSy1tVlBBVzc2c2dUdnFlRmdyaEZiYW1PeWRqN3dIY0ZjMzhNNThUTnVtMjdwb0VJcU5ha2YweXdlMEJPMnZScmNLMUxsTkkxLWdJ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Dec 15, 2026"
+        "date": "Dec 16, 2026"
       },
       {
         "stage": "Terms verified",
@@ -1989,6 +1914,81 @@ window.generatedDeals = [
         "stage": "News detected",
         "status": "complete",
         "date": "Dec 15, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-45e32766fa5d",
+    "date": "December 14, 2026",
+    "publishedISO": "2026-12-14T22:54:44+00:00",
+    "acquirer": "Minnesota credit union to",
+    "target": "in-state bank",
+    "headline": "Minnesota credit union to buy in-state bank",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Banking Dive",
+    "summary": "Minnesota credit union to buy in-state bank Banking Dive",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORUNrV2VfUzdpZjJsNEF1OE9wQzc2T2M3Zi1TaUpvMGZCZXR2QWkyNHd5WGl0c2ltd1lhcWZXUzg2bVlxVTlXbE9oRWpMdDFOdFhzaXpGeUNsemtUUEJiVUlFWGJVQnRpY0NxdV8tdEE5SURUVEVjNlJYOWNFaDhYUkxQaUZqclZCekFwUA?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 14, 2026"
       },
       {
         "stage": "Terms verified",
