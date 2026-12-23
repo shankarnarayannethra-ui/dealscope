@@ -76,6 +76,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-7a7f5a02e8f8",
+    "date": "December 22, 2026",
+    "publishedISO": "2026-12-22T22:31:25+00:00",
+    "acquirer": "Sax",
+    "target": "RMG CPA in New Jersey",
+    "headline": "Sax Acquires RMG CPA in New Jersey",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "CPA Practice Advisor",
+    "summary": "Sax Acquires RMG CPA in New Jersey CPA Practice Advisor",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMUpNSzhPZXU5SkVCWlFWSjVlcndNZzl0b29NU3VBU09taERiOGtiZEloV0RxUlN6bm9XYVJ6NVQxNHM4SGFrZFV2YURJYXF5UWN1b0FRZmNzcWJyNy1mY05YY2VWZGhKZjA0QUpSVFZEb3JQVUJvLW4xZl9VMVBfekl1c3ZlQ0xjWEJaSFhkdVp6Zw?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 22, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-e2799b74157b",
     "date": "December 22, 2026",
     "publishedISO": "2026-12-22T19:47:03+00:00",
@@ -184,81 +259,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3ZnBLQVRuMTlSa3ZfX3A1RGNaZk1IaS1iRE1RaFh5SUFEbFlqV3kwNFI4MC0teklIVzRpZWxneHYyOVFPNERGUldrVVplb0phc2xZR2tVLUFPUkh4ZlRsWDd0WkpWbndZdzVlaG1xOFQwTkJwN2ln?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 22, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-d38f744d1100",
-    "date": "December 22, 2026",
-    "publishedISO": "2026-12-22T17:53:25+00:00",
-    "acquirer": "Capital One to",
-    "target": "auto retailer Cars.com",
-    "headline": "Capital One to buy auto retailer Cars.com for nearly $1B in all-cash deal",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "WardsAuto",
-    "summary": "Capital One to buy auto retailer Cars.com for nearly $1B in all-cash deal WardsAuto",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc3ktektyUVgweENaRnV3My0zU3NZdER3QmhRQUtmZEFuNGNZLXdwS0tZMnVHczdNMjlDTkRiaWU4LWRRYXRhWi1NWm8zbndCUkNGMzNRS1R2NGtMVjV6Sk1ZcExHU0dCSnJ4R3NrMmNvTWFpNmtnbmk3MVc5NXY5ellXTHFtamtTNS1mWVktRGpyWE0yd2c0YzdhZHpUSVVlaGZxdnRwY010el9LVzFB?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -526,12 +526,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-0c9fdc608daa",
+    "id": "news-6e2b76f712af",
     "date": "December 22, 2026",
-    "publishedISO": "2026-12-22T13:29:17+00:00",
-    "acquirer": "Infleqtion",
-    "target": "Rydberg Technologies to Expand Quantum RF Sensing",
-    "headline": "Infleqtion Agrees to Acquire Rydberg Technologies to Expand Quantum RF Sensing",
+    "publishedISO": "2026-12-22T07:31:27+00:00",
+    "acquirer": "SAP to",
+    "target": "Pigment",
+    "headline": "SAP to Acquire Pigment",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -540,8 +540,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "The Quantum Insider",
-    "summary": "Infleqtion Agrees to Acquire Rydberg Technologies to Expand Quantum RF Sensing The Quantum Insider",
+    "sourceName": "SAP News Center",
+    "summary": "SAP to Acquire Pigment SAP News Center",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -558,7 +558,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb2ktVU9QaHl0a2l0TWxNSVBScVNwNkFwYnlMMlB0TjdsX1ZTZXIzeHpWWWpuVF9xcTZPa05taDVwcjRMV2t6NUNlek5udWJ1amRjYjZqS0h0UnJMTnpVeVZwLTQ4OTNnU3lRdEh1Z283RGNDRkxoM1E4RTUteTREUkhpa1NvSTljZGhWTkpGNDJPdw?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS3FWcDYxVGEyMmtnMXhtcXR4WGpzZVl2LWVTZExVS2VOQUYxRnlrdWFrQi00UFduV0J5WXFKYWF5SmREZHBEekQ2UHpBOFRoZVAyLUNGeHlnaXJxSXRFU3NDZVdBMnBac3dEMnEtUjdaUDdFR1FjNF91U2M5VGVLRS15QWN0RlZQT1drdHhZTncwS2oxTlE?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -601,12 +601,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-6e2b76f712af",
-    "date": "December 22, 2026",
-    "publishedISO": "2026-12-22T07:31:27+00:00",
-    "acquirer": "SAP to",
-    "target": "Pigment",
-    "headline": "SAP to Acquire Pigment",
+    "id": "news-ad0aca53bb30",
+    "date": "December 21, 2026",
+    "publishedISO": "2026-12-21T22:55:00+00:00",
+    "acquirer": "Teen asked ChatGPT where to",
+    "target": "knife before deadly Fairfax County stabbing",
+    "headline": "Teen asked ChatGPT where to buy knife before deadly Fairfax County stabbing",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -615,8 +615,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "SAP News Center",
-    "summary": "SAP to Acquire Pigment SAP News Center",
+    "sourceName": "WUSA9",
+    "summary": "Teen asked ChatGPT where to buy knife before deadly Fairfax County stabbing WUSA9",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -633,12 +633,12 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS3FWcDYxVGEyMmtnMXhtcXR4WGpzZVl2LWVTZExVS2VOQUYxRnlrdWFrQi00UFduV0J5WXFKYWF5SmREZHBEekQ2UHpBOFRoZVAyLUNGeHlnaXJxSXRFU3NDZVdBMnBac3dEMnEtUjdaUDdFR1FjNF91U2M5VGVLRS15QWN0RlZQT1drdHhZTncwS2oxTlE?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQQWd5aFItRldnNmhneG1GV0NtR0poTDhqZzFBbzVBbDVjaFE0a1FzWjZoSGUwdGg1Vm1DNk1kMF9oNlhpbGFuc3FDM3hjRDBaeVVpRzZrRld4TnNtb2V0QUZScGx6N1lOMlRFZUVLNkdmWU5idXl2amNJUU9HMkJjdTJXQTFLX2I4Mk9TRUZIczh2amJCcHEzcjU4R3NTdDJLMzdGbS1taU9id29Uc055d3gzNTdsc3ppekFTVEJPQkZkazRJeC05MlZMSy1QLWV3VUFCWmNfT0o4cDV0cVc4MVJkRHphWmctZ01HblA1S0Vsb0ZPSS1wR1lTRDZKM053S0c3LWlHbw?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Dec 22, 2026"
+        "date": "Dec 21, 2026"
       },
       {
         "stage": "Terms verified",
@@ -1239,81 +1239,6 @@ window.generatedDeals = [
         "stage": "News detected",
         "status": "complete",
         "date": "Dec 21, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-113d8b6e914d",
-    "date": "December 19, 2026",
-    "publishedISO": "2026-12-19T02:07:00+00:00",
-    "acquirer": "Chipmaker Renesas to",
-    "target": "industrial software provider Aras",
-    "headline": "Chipmaker Renesas to acquire industrial software provider Aras for $2.25B",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "SiliconANGLE",
-    "summary": "Chipmaker Renesas to acquire industrial software provider Aras for $2.25B SiliconANGLE",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWUlSck1sZVNhS0x5a2ZoWmJqZmdOSjlmRWJHYVRsNXRwNk9yZVkteVN4YUE5V0hPWUdac1V6UlE3OWhEdnFFV1k4MlpEeUtzYXo2U3dzY0h5VzZtVDc3X2NxSmdzWERfRjJ1OUtoR0tRRjgteFNlNy0ybW9mVDZwN3ZvU2dkdzZTMmpPTEJPQXdzWWhpMnl3MDNLem42eHFhRk04VjhfbXJSRHRrQXc?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 19, 2026"
       },
       {
         "stage": "Terms verified",
@@ -2059,6 +1984,81 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTmYzVDE5TTh2YjVUMzBDVjlacEEtbWR4X3Zqa3pQOEctSUtLenhmWEROQlBhU21UMUo4WFlJaUstOGFGckc3MmxVdlc1Y0hDNkNmVlFvcWxwUzE2UldIVDJRX0pFdXZqT2dzaWtfSlJyZ0NraFRtVHpVajdEdV9FcEg4NGE1NTRlN1NGYUZDNG03Nkp0QXFvYVVn?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 16, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-34dc67ea812b",
+    "date": "December 16, 2026",
+    "publishedISO": "2026-12-16T16:48:07+00:00",
+    "acquirer": "Pentland Brands",
+    "target": "JOLYN",
+    "headline": "Pentland Brands Acquires JOLYN",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "SwimSwam",
+    "summary": "Pentland Brands Acquires JOLYN SwimSwam",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05UGp2WUoySVg3WXptSVdxVHltYTRfWVVFOEZuNTdITG04RUhIR2g1Tjl4bmxRYkZqOXRpYXRUNlNUR1R3UzJoZG1JamQxeWdyblZYUzRSdTFGSjBLYWp1aXFB?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
