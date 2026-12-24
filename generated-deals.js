@@ -1,9 +1,84 @@
 // Generated automatically. Do not edit by hand.
 window.generatedDeals = [
   {
+    "id": "news-55f88b1f003f",
+    "date": "December 24, 2026",
+    "publishedISO": "2026-12-24T02:03:45+00:00",
+    "acquirer": "Nashville Soccer Club",
+    "target": "Up To $2 Million Cash From Charlotte FC",
+    "headline": "Nashville Soccer Club Acquires Up To $2 Million Cash From Charlotte FC For Matthew Corcoran",
+    "valueBillions": 0.002,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Nashville SC",
+    "summary": "Nashville Soccer Club Acquires Up To $2 Million Cash From Charlotte FC For Matthew Corcoran Nashville SC",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbzFYaWZYSGpFMUdYRUh2YkdLNU9hNXRJOE1tUkVTSnRlcm55Zk00ckctTEYzVTZPX21JT0EwZlN2Smh4M3lGWlRXa0pKSHFXRHZvSzljT3FpX0F0RVRwS3JaeklnaTNKTnk1cG9EMjQ3RElhZFF2dGpUZlFrVWxrWGQwazhucXV1TmpvZFhQTWx6VnpnVDdVT1N4VjR4aFpvSjg1LVc5Q3p0Vk5zT1YyZmNkRVR0RWZabENNNHFpaEg?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 24, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-36adb3f93d17",
     "date": "December 23, 2026",
-    "publishedISO": "2026-12-23T21:03:14+00:00",
+    "publishedISO": "2026-12-23T21:05:18+00:00",
     "acquirer": "Chicago Fire FC",
     "target": "Defender Noah Allen on a Permanent Transfer from Inter Miami CF",
     "headline": "Chicago Fire FC Acquires Defender Noah Allen on a Permanent Transfer from Inter Miami CF",
@@ -109,156 +184,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTmxDYnQ3YV93SzRvNlRZSksyeGJacVRMSWlfTlFNYXNHSEczNW5NNmI2ZUFNMWJGSWU5UXpfUmhMcnBic0tHOXFGR1NHX3U0Wm9lU29RdVVNTWZmeWNxSzZaVlFYOUdtbXR6X0lJdDdhdEtzR3dnNWRKSnY0eEY3ZFhDTjNKOEloLUctenZxbjMwWXh1SkR1T0p5SGNGdXBCajNsbE0zM1JYanZqa2c?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 23, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-72e3747fc6cf",
-    "date": "December 23, 2026",
-    "publishedISO": "2026-12-23T17:52:11+00:00",
-    "acquirer": "SRS’ Heritage Landscape Supply to",
-    "target": "38-Location Turf Care Distributor",
-    "headline": "SRS’ Heritage Landscape Supply to Acquire 38-Location Turf Care Distributor",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "National Association of Wholesaler-Distributors",
-    "summary": "SRS’ Heritage Landscape Supply to Acquire 38-Location Turf Care Distributor National Association of Wholesaler-Distributors",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONG9IckoxQmFINmYybVFZREFFY3ZyTktzZnNxb1pnSU1FLVkyLVBfWFh4cTNyNnVCeXo2R29KXy1lSnpuQzFCd1ctODBuWlJhc1RmZXVabFU0ZFFnNnRBa2E0NVpaTmkyYjA2RFdXSFFKY2VSUk1jOVd6UWRzZkZsWFpBSkF3MXUzeTlaZjlMV0RZelRLVm9QZFp5YXdUOEM4NzA2dlNCVQ?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 23, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-22229012976a",
-    "date": "December 23, 2026",
-    "publishedISO": "2026-12-23T17:22:09+00:00",
-    "acquirer": "GTCR to",
-    "target": "majority stake in Applied Systems",
-    "headline": "GTCR to acquire majority stake in Applied Systems",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Business Insurance",
-    "summary": "GTCR to acquire majority stake in Applied Systems Business Insurance",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOWNJZHAwRDB5VjVuQXZpSmRXcjJSYy16NUY3Q2l6NXR6Y1gzS280eW5KOWVwZXAwZEpZdUVlaHFRNzNhaU1pWFZYNXdrbk0tak01bUpicFlXMmFsbm5SUDdLY3ZYT291MEJ3T0JIc1NvOG1KT1BudlhvbXVKemo0VHJUdkJRUERIeFFJcA?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -409,81 +334,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTElEQi1SS201OFZ5Z1lzSWQtY05YU2o2TVZFRVRNcHljRmNkc2NzaFVMT05RSk5ORmxteFNnVzJNNFE3ZFEzRTBBa0xUbkY0NFJGTnVlMEZvSVE4Ym9uT0pKeERkNFBmVVBndUdKV2hNMUI0UWpSSWo2a1lQRDNqbi1JbGJ1WUtZQ18xVkpWUUxtV0s4Ync?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 23, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-55f88b1f003f",
-    "date": "December 23, 2026",
-    "publishedISO": "2026-12-23T15:39:14+00:00",
-    "acquirer": "Nashville Soccer Club",
-    "target": "Up To $2 Million Cash From Charlotte FC",
-    "headline": "Nashville Soccer Club Acquires Up To $2 Million Cash From Charlotte FC For Matthew Corcoran",
-    "valueBillions": 0.002,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Nashville SC",
-    "summary": "Nashville Soccer Club Acquires Up To $2 Million Cash From Charlotte FC For Matthew Corcoran Nashville SC",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbzFYaWZYSGpFMUdYRUh2YkdLNU9hNXRJOE1tUkVTSnRlcm55Zk00ckctTEYzVTZPX21JT0EwZlN2Smh4M3lGWlRXa0pKSHFXRHZvSzljT3FpX0F0RVRwS3JaeklnaTNKTnk1cG9EMjQ3RElhZFF2dGpUZlFrVWxrWGQwazhucXV1TmpvZFhQTWx6VnpnVDdVT1N4VjR4aFpvSjg1LVc5Q3p0Vk5zT1YyZmNkRVR0RWZabENNNHFpaEg?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -751,12 +601,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-e7b4b9bbdd1b",
+    "id": "news-3e58322985f5",
     "date": "December 23, 2026",
-    "publishedISO": "2026-12-23T13:34:26+00:00",
-    "acquirer": "GTCR Nears Deal to",
-    "target": "Applied Systems, Sources Say",
-    "headline": "GTCR Nears Deal to Acquire Applied Systems, Sources Say",
+    "publishedISO": "2026-12-23T01:08:12+00:00",
+    "acquirer": "Private equity firm Advent to",
+    "target": "Definitive Healthcare",
+    "headline": "Private equity firm Advent to acquire Definitive Healthcare",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -765,8 +615,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Insurance Journal",
-    "summary": "GTCR Nears Deal to Acquire Applied Systems, Sources Say Insurance Journal",
+    "sourceName": "Modern Healthcare",
+    "summary": "Private equity firm Advent to acquire Definitive Healthcare Modern Healthcare",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -783,7 +633,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9IRVZLOGlGcUc2ekZCdXRPN0dKOTVzNGpVaWltR1Vod0dBaEtmakJrWEZibU9yUmlPdXBrQVdNVW5TNUVnNUZ4SENEcHVfWEhFUnh0TkxmV3plNkZRY3k2LXBYamZnMUQwdC1XSXp4Wm8tbEQ0TEtn?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcjFqS0o4QkZudXlKeGZ5U2tnVXhwX2lDZVdWYkhJdnNKU3hKTmM0dmxaU0FmN0hhellacmxfMlZJdVIxT1BwY1gxUjBERng0c3UzVG8tQk50UHVuTHVkNjdDSDN5YWdBenBSRnQyU040dmRGdDdPY251Q2twZllwYXFXUUJRX1VrLW8ybXVoR1NqVDBXbHVn?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -976,6 +826,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-c7088ce2bd7e",
+    "date": "December 22, 2026",
+    "publishedISO": "2026-12-22T16:15:00+00:00",
+    "acquirer": "SAP to",
+    "target": "autonomous business planning startup Pigment",
+    "headline": "SAP to acquire autonomous business planning startup Pigment",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "SiliconANGLE",
+    "summary": "SAP to acquire autonomous business planning startup Pigment SiliconANGLE",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSFU4ZmFfRWpOWS02X3FIaGFVSWZmT3prNzlhUEsybnJTOXVQeWNSVlYydldsMy10QVRQd2hMb0xTNjNFdHBPcUdfX1NBcF9LRUpSUGdrRzE5M1B3d2N2aklEU0RPV0hzZzRSZDBja0ktQmhpTHhtYWNxd3VHaDhPUWhiMWVEUHdmTjNEcWxnaUNWYUJMN0lxRVpqM3A?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 22, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-db7cf1af6ae9",
     "date": "December 22, 2026",
     "publishedISO": "2026-12-22T14:29:00+00:00",
@@ -1126,12 +1051,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-ad0aca53bb30",
-    "date": "December 21, 2026",
-    "publishedISO": "2026-12-21T22:55:00+00:00",
-    "acquirer": "Teen asked ChatGPT where to",
-    "target": "knife before deadly Fairfax County stabbing",
-    "headline": "Teen asked ChatGPT where to buy knife before deadly Fairfax County stabbing",
+    "id": "news-e82eea05a97f",
+    "date": "December 22, 2026",
+    "publishedISO": "2026-12-22T05:03:01+00:00",
+    "acquirer": "Ad Tech Briefing: As AppLovin prepares to",
+    "target": "Criteo, will it want to sell off some of its assets?",
+    "headline": "Ad Tech Briefing: As AppLovin prepares to buy Criteo, will it want to sell off some of its assets?",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1140,8 +1065,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "WUSA9",
-    "summary": "Teen asked ChatGPT where to buy knife before deadly Fairfax County stabbing WUSA9",
+    "sourceName": "Digiday",
+    "summary": "Ad Tech Briefing: As AppLovin prepares to buy Criteo, will it want to sell off some of its assets? Digiday",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1158,12 +1083,87 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQQWd5aFItRldnNmhneG1GV0NtR0poTDhqZzFBbzVBbDVjaFE0a1FzWjZoSGUwdGg1Vm1DNk1kMF9oNlhpbGFuc3FDM3hjRDBaeVVpRzZrRld4TnNtb2V0QUZScGx6N1lOMlRFZUVLNkdmWU5idXl2amNJUU9HMkJjdTJXQTFLX2I4Mk9TRUZIczh2amJCcHEzcjU4R3NTdDJLMzdGbS1taU9id29Uc055d3gzNTdsc3ppekFTVEJPQkZkazRJeC05MlZMSy1QLWV3VUFCWmNfT0o4cDV0cVc4MVJkRHphWmctZ01HblA1S0Vsb0ZPSS1wR1lTRDZKM053S0c3LWlHbw?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb05XdWNCU2F4VTNIbk94S29laERtYXl0a2hqa0gzSXpfazUwRnJGcGRGOEdFTDhhQWM1djNnbFFyVVBHODl6a2NBN1pCQ2s1bDBlNXBxRm5veUpmcEJLeHUyWl9fZEVDbmxuYUV0Y2YtWHN1NXg2Q3dCYTZHWV9oMDJqSFlPYjkzS0kyM1FDZWVOVU1oWGhvNEswbzAzWVE3Tm54My0zZVp4S1NqQ3F2LTE5SWV4bWMtQ1ZONXc3VEhaT20tY1gwMg?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Dec 21, 2026"
+        "date": "Dec 22, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-44ac2b6717be",
+    "date": "December 22, 2026",
+    "publishedISO": "2026-12-22T02:03:40+00:00",
+    "acquirer": "Nashville Soccer Club",
+    "target": "Alex Harris from the Colorado Rapids",
+    "headline": "Nashville Soccer Club Acquires Alex Harris from the Colorado Rapids",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Nashville SC",
+    "summary": "Nashville Soccer Club Acquires Alex Harris from the Colorado Rapids Nashville SC",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZllhUEJmSVpSbm1TZkJIdnNDTDNSLUpyS2VVazNkX09VVVJWdVJEUG5OMzhGaFpnYVNaeDFVMHJNZ2tRQkhBbWw5akFGbnd0WjVBNEpzNDhYcEVxWlEzdWVhWnludmJNZmN5MW1wZnNfa3pnZkpWUHc4MkRmUWtWM3ZqYW0xZkRqekVoZnVVM1V5S0tEdjNZMml1T2E4QjI0aUE?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 22, 2026"
       },
       {
         "stage": "Terms verified",
@@ -1234,6 +1234,81 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc1VxZ0xxd0RsTkN4NERYQTBHUVhwRHRMRUFzcmhHSkRYQ3FHa2dyRVRCWDg0dVczbmxuSGhwTHJMN2tEcXlmMEFvLXZDRWt2LXJZNmhCLXBhZnY4SFlpSGI1UDJid3hkQmp3dC1jX3dOanMyNEl4TGlWc0hYZEtfdXZMelFGczh4cDIzcUpodWJodWVoMkFZaUNmWVppS21kcUotTDdNQkJKMklhd1gxaUwydngtNXA0RHhz?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 21, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-d01fc80b4e88",
+    "date": "December 21, 2026",
+    "publishedISO": "2026-12-21T17:46:31+00:00",
+    "acquirer": "Cisco",
+    "target": "6-month-old AI security startup Crimson Ray",
+    "headline": "Cisco acquires 6-month-old AI security startup Crimson Ray for its Splunk unit",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "GeekWire",
+    "summary": "Cisco acquires 6-month-old AI security startup Crimson Ray for its Splunk unit GeekWire",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUnBxOHhqZl9fSDZiSDU5YTZqTGxrRmMwMEpIMkxDelpXTnZNU2xrVlVsSEdXdTl1TEpVM2RmSlU0UGszNU01NVlhOTJqeWQ3VHhIam96aVlJeDVNa0o1dy1vZ1JHa0xtNEtuM3FEXy1LXzB2UGdTVzdmQ3ZfVVIwV0pGXzZQMEZyamZnbVRRWnhWMW9GRzJxcl9LWmt1bnpoMkZxYmVQZUsxeFh4S3c?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1801,81 +1876,6 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-369ef21f6acb",
-    "date": "December 18, 2026",
-    "publishedISO": "2026-12-18T17:47:26+00:00",
-    "acquirer": "Progressive to",
-    "target": "pet insurer Fetch",
-    "headline": "Progressive to buy pet insurer Fetch for $1.2 billion from Warburg Pincus",
-    "valueBillions": 1.2,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Reuters",
-    "summary": "Progressive to buy pet insurer Fetch for $1.2 billion from Warburg Pincus Reuters",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUENDdURaWHhvVTNaRlZoUDNpQmdYaUFDU0h3Z1ItZmY4NnpZSnpHcVdzQ01lTVFQNEZiUUhhallYc3ZNeEhxUzZVM0RlLUtYREwxRnQxWHFhZFppT2ZhR1hGeHJ6cHl6NHg5bXR1LW9UYkZkQWtYOTI3aDFlN2pCSUVhZmxnQVJDejY4dHJEZElZYjMyYlZBVjZZU2dITUlh?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 18, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-ad4863b37ccb",
     "date": "December 18, 2026",
     "publishedISO": "2026-12-18T16:10:32+00:00",
@@ -1951,12 +1951,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-95776b999da4",
+    "id": "news-9d5d16338dc2",
     "date": "December 18, 2026",
-    "publishedISO": "2026-12-18T13:21:07+00:00",
-    "acquirer": "Christmas self-gifting: what Americans",
-    "target": "for themselves",
-    "headline": "Christmas self-gifting: what Americans plan to buy for themselves",
+    "publishedISO": "2026-12-18T14:20:24+00:00",
+    "acquirer": "Brazil to",
+    "target": "16 more Gripens in $2.1B deal",
+    "headline": "Brazil to buy 16 more Gripens in $2.1B deal",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1965,8 +1965,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "YouGov",
-    "summary": "Christmas self-gifting: what Americans plan to buy for themselves YouGov",
+    "sourceName": "Breaking Defense",
+    "summary": "Brazil to buy 16 more Gripens in $2.1B deal Breaking Defense",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1983,7 +1983,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa04yYlJVWUhvMElEYjJKOGx5NTFZbEh5VkktRXF0bHlGYmppeDV2NkpJVDM0Sm5MWTRGUm9EQTh3SXVTNDNqRDVhcVh2TjAxcVRfYThGUy10Ti1lOG9ETUtsM2E5NGNmYW10WWVtenAzaEFsTU9adHVhSjhZYXZ5Q3lSNW5XM3lMdzljcjB5NjBTQU84Z2ZjMXJnX3ZabEJvUXhHMXdEOA?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMHhhVkNCQ09LNXdjVUcyWXZKTkxxbGtjaE81VGRhbVR4UXNTMUFmTHlhR0RoOXRJRVZNU1dsci1mTmF2U0RzUGl3TWMzWE1idnFRLTUtbnZwa2owY1RwaTBlU1JIM015NUhILXlldUU0cEhJMTF6N3pPb2xRVnlGeDZlY19wZw?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
