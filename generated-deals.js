@@ -1,13 +1,13 @@
 // Generated automatically. Do not edit by hand.
 window.generatedDeals = [
   {
-    "id": "news-55f88b1f003f",
+    "id": "news-7552381d6fb6",
     "date": "December 24, 2026",
-    "publishedISO": "2026-12-24T02:04:13+00:00",
-    "acquirer": "Nashville Soccer Club",
-    "target": "Up To $2 Million Cash From Charlotte FC",
-    "headline": "Nashville Soccer Club Acquires Up To $2 Million Cash From Charlotte FC For Matthew Corcoran",
-    "valueBillions": 0.002,
+    "publishedISO": "2026-12-24T10:46:16+00:00",
+    "acquirer": "Palo Alto Networks to",
+    "target": "Terra Security to add AI-driven attack testing to Cortex",
+    "headline": "Palo Alto Networks to buy Terra Security to add AI-driven attack testing to Cortex",
+    "valueBillions": null,
     "sector": "M&A news",
     "countries": [
       "To be confirmed"
@@ -15,8 +15,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Nashville SC",
-    "summary": "Nashville Soccer Club Acquires Up To $2 Million Cash From Charlotte FC For Matthew Corcoran Nashville SC",
+    "sourceName": "CSO Online",
+    "summary": "Palo Alto Networks to buy Terra Security to add AI-driven attack testing to Cortex CSO Online",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -33,7 +33,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbzFYaWZYSGpFMUdYRUh2YkdLNU9hNXRJOE1tUkVTSnRlcm55Zk00ckctTEYzVTZPX21JT0EwZlN2Smh4M3lGWlRXa0pKSHFXRHZvSzljT3FpX0F0RVRwS3JaeklnaTNKTnk1cG9EMjQ3RElhZFF2dGpUZlFrVWxrWGQwazhucXV1TmpvZFhQTWx6VnpnVDdVT1N4VjR4aFpvSjg1LVc5Q3p0Vk5zT1YyZmNkRVR0RWZabENNNHFpaEg?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQnNqSGZCM3NvZEpHRzh5OTR3QmhybkJUeng1LWJubnFPeWRRVkdWRUtlaWtSY3ZKTG11YXFpY01kenJhQzRrMzR3N0tXT3owc1ZCbDlnOGhWQnRINDRGTTFTUVFTVDVfd1g3Yk52Yk5yR3dXRnpZeG1kWDJ3Y3ZBbkJWV29mWEo0QTZzZUlEV3cwWGJRRnZybmlZUU1JVjZvNmt4OUVhMDNxNnhUbGpsbV9yOFBuMThuYlJFSEtDdWxaQS1HdUJIeQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -301,12 +301,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-72e3747fc6cf",
+    "id": "news-1153cc650b5d",
     "date": "December 23, 2026",
-    "publishedISO": "2026-12-23T17:52:11+00:00",
-    "acquirer": "SRS’ Heritage Landscape Supply to",
-    "target": "38-Location Turf Care Distributor",
-    "headline": "SRS’ Heritage Landscape Supply to Acquire 38-Location Turf Care Distributor",
+    "publishedISO": "2026-12-23T21:00:55+00:00",
+    "acquirer": "Atlanta-based Firm",
+    "target": "Huntsville’s Watercress Shops",
+    "headline": "Atlanta-based Firm Acquires Huntsville’s Watercress Shops",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -315,8 +315,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "National Association of Wholesaler-Distributors",
-    "summary": "SRS’ Heritage Landscape Supply to Acquire 38-Location Turf Care Distributor National Association of Wholesaler-Distributors",
+    "sourceName": "Huntsville Business Journal",
+    "summary": "Atlanta-based Firm Acquires Huntsville’s Watercress Shops Huntsville Business Journal",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -333,7 +333,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONG9IckoxQmFINmYybVFZREFFY3ZyTktzZnNxb1pnSU1FLVkyLVBfWFh4cTNyNnVCeXo2R29KXy1lSnpuQzFCd1ctODBuWlJhc1RmZXVabFU0ZFFnNnRBa2E0NVpaTmkyYjA2RFdXSFFKY2VSUk1jOVd6UWRzZkZsWFpBSkF3MXUzeTlaZjlMV0RZelRLVm9QZFp5YXdUOEM4NzA2dlNCVQ?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdGdqX0lXUEUzYjJCWUpQWnJrNGhRZUhIaVkxRFRlcHNYRkNXdGJXQXFHMWlmU1cxdFBJa1o0SkxaOUpyeGpia2R0akh3LWZoaFBGMlcxU2M1S3cxOE5Nc1FKWHNfcU5ya1lrcWdNSUE1Zk9qRGZkRVBVbmdFemZFNTItMXBOdGdFSC1qdHllZ244T0FMMVRHczFzZ0UyaGtQU082WDI2eDZXWDVPcE9OOA?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -376,12 +376,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-22229012976a",
+    "id": "news-b76d525685ee",
     "date": "December 23, 2026",
-    "publishedISO": "2026-12-23T17:23:56+00:00",
-    "acquirer": "GTCR to",
-    "target": "majority stake in Applied Systems",
-    "headline": "GTCR to acquire majority stake in Applied Systems",
+    "publishedISO": "2026-12-23T20:32:30+00:00",
+    "acquirer": "SAP To",
+    "target": "Pigment To Deliver Autonomous Enterprise Planning",
+    "headline": "SAP To Acquire Pigment To Deliver Autonomous Enterprise Planning",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -390,8 +390,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Business Insurance",
-    "summary": "GTCR to acquire majority stake in Applied Systems Business Insurance",
+    "sourceName": "Forbes",
+    "summary": "SAP To Acquire Pigment To Deliver Autonomous Enterprise Planning Forbes",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -408,7 +408,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOWNJZHAwRDB5VjVuQXZpSmRXcjJSYy16NUY3Q2l6NXR6Y1gzS280eW5KOWVwZXAwZEpZdUVlaHFRNzNhaU1pWFZYNXdrbk0tak01bUpicFlXMmFsbm5SUDdLY3ZYT291MEJ3T0JIc1NvOG1KT1BudlhvbXVKemo0VHJUdkJRUERIeFFJcA?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcTZuQ3c0NzVNNzBBTW5TdGRPVzlMUGFDX2lzVE94amp3aG1UWDB5N2NiVmlSd0xpTzZUQm03Wjd0UU82UXR2amlEWDBSZXlvTWlqT1dERURZRGN1UG1TV0ZyNE53dl8wV19IMU9zQzN4dkxTbVoxcjNoVXdRb1VFdXE4Ukd1bjhiVDM3Q2VESEEySnRHUDhLMUlGdFhrdGxKa3NxY29UZkJJYWpNdV9Ea3RXbU5Nbzgx?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -451,12 +451,87 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-88f904388a53",
+    "id": "news-9b7674ff1fe3",
     "date": "December 23, 2026",
-    "publishedISO": "2026-12-23T16:57:08+00:00",
+    "publishedISO": "2026-12-23T20:20:15+00:00",
+    "acquirer": "Florida",
+    "target": "Clearwater Beach land",
+    "headline": "Florida acquires Clearwater Beach land for $20.5 million",
+    "valueBillions": 0.021,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "St Pete Catalyst",
+    "summary": "Florida acquires Clearwater Beach land for $20.5 million St Pete Catalyst",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUkV6UUVGZGpIQ2RhZk9UN3VyNXlYWWZqTWw0dV81T296SlVFVEVWaXg4X1hrY2ZLbzZHSVdYdjRYYUw1UGNrMnhXU3ItcHZUeHdyVTY1QW1GcG50T3BKLWZFcUl5b19mVmpha1B6a0dHd3gyeDFIcGdONFhZQURsSTVZS2JmMlpWMGJN?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 23, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-b8bf92742910",
+    "date": "December 23, 2026",
+    "publishedISO": "2026-12-23T18:12:10+00:00",
     "acquirer": "Palo Alto Networks to",
-    "target": "offensive AI security startup Terra Security",
-    "headline": "Palo Alto Networks to buy offensive AI security startup Terra Security",
+    "target": "Terra Security to tackle AI security threats",
+    "headline": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -465,8 +540,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "CyberScoop",
-    "summary": "Palo Alto Networks to buy offensive AI security startup Terra Security CyberScoop",
+    "sourceName": "TechCrunch",
+    "summary": "Palo Alto Networks to acquire Terra Security to tackle AI security threats TechCrunch",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -483,82 +558,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMkRtNEtCT3FnQmxQUEU2WWlHY2JmaVhteXlYMkpZUW0wY0F0cVN4cVZhQmxmVHZwRzlBZjZ5NVdKMUNYWjZpc2NsamZoNktJTENHZ0pDNVlRNnBLMVM1NlBzWmIzTHdhVmUzZ0JxdlVWdEpFMENfbDN3R3RyV2F4Rk9PRlhxOER1elBBa2JTYzBzM2s?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 23, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-ebf99ea98642",
-    "date": "December 23, 2026",
-    "publishedISO": "2026-12-23T15:50:00+00:00",
-    "acquirer": "Masco",
-    "target": "3 companies",
-    "headline": "Masco acquires 3 companies for $725M, sells longtime plumbing unit",
-    "valueBillions": 0.725,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Crain's Detroit Business",
-    "summary": "Masco acquires 3 companies for $725M, sells longtime plumbing unit Crain's Detroit Business",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTElEQi1SS201OFZ5Z1lzSWQtY05YU2o2TVZFRVRNcHljRmNkc2NzaFVMT05RSk5ORmxteFNnVzJNNFE3ZFEzRTBBa0xUbkY0NFJGTnVlMEZvSVE4Ym9uT0pKeERkNFBmVVBndUdKV2hNMUI0UWpSSWo2a1lQRDNqbi1JbGJ1WUtZQ18xVkpWUUxtV0s4Ync?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTmxDYnQ3YV93SzRvNlRZSksyeGJacVRMSWlfTlFNYXNHSEczNW5NNmI2ZUFNMWJGSWU5UXpfUmhMcnBic0tHOXFGR1NHX3U0Wm9lU29RdVVNTWZmeWNxSzZaVlFYOUdtbXR6X0lJdDdhdEtzR3dnNWRKSnY0eEY3ZFhDTjNKOEloLUctenZxbjMwWXh1SkR1T0p5SGNGdXBCajNsbE0zM1JYanZqa2c?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -901,81 +901,6 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-e8803dea20d0",
-    "date": "December 22, 2026",
-    "publishedISO": "2026-12-22T20:47:00+00:00",
-    "acquirer": "Why Trump Wants to",
-    "target": "the Red Cross Headquarters—and What Stands in His Way",
-    "headline": "Why Trump Wants to Acquire the Red Cross Headquarters—and What Stands in His Way",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Time Magazine",
-    "summary": "Why Trump Wants to Acquire the Red Cross Headquarters—and What Stands in His Way Time Magazine",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVEdhUXJJM0JpR2lXUFRrZklLeGhCLTJaRFhyRHI5eDBZaERhSzBBQ19sUThLcHF6eGtJenU0LUpmdjdMRmk2RXA0X1FXb3hQOERrbFJEb1NIVzYyam5sX1lua0tlYzRXWkZVTFRJU3ltUlVzNlBHNlZIb3Y2aG40Z2RBVFFQSElnNENMTzJLaklVN3FIazdTTlF4Y2NvTmtFRzU2amN3Qkp2R1ROMFlaN0xGNTkwX1NJ?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 22, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-e2799b74157b",
     "date": "December 22, 2026",
     "publishedISO": "2026-12-22T19:47:03+00:00",
@@ -1128,7 +1053,7 @@ window.generatedDeals = [
   {
     "id": "news-db7cf1af6ae9",
     "date": "December 22, 2026",
-    "publishedISO": "2026-12-22T14:29:00+00:00",
+    "publishedISO": "2026-12-22T14:31:02+00:00",
     "acquirer": "Access Industries to",
     "target": "Brian Roberts’s Stake in Versant Media",
     "headline": "Access Industries to Buy Brian Roberts’s Stake in Versant Media",
@@ -1234,6 +1159,81 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb2ktVU9QaHl0a2l0TWxNSVBScVNwNkFwYnlMMlB0TjdsX1ZTZXIzeHpWWWpuVF9xcTZPa05taDVwcjRMV2t6NUNlek5udWJ1amRjYjZqS0h0UnJMTnpVeVZwLTQ4OTNnU3lRdEh1Z283RGNDRkxoM1E4RTUteTREUkhpa1NvSTljZGhWTkpGNDJPdw?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 22, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-2bf5a4645e80",
+    "date": "December 22, 2026",
+    "publishedISO": "2026-12-22T07:57:56+00:00",
+    "acquirer": "Capital One to",
+    "target": "Vehicle-Shopping Site Cars.com",
+    "headline": "Capital One to Acquire Vehicle-Shopping Site Cars.com",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "WSJ",
+    "summary": "Capital One to Acquire Vehicle-Shopping Site Cars.com WSJ",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTUNpVnZpc2t5cU56Vnk5a0lMc2xSQ1ZITlJrb3VIOTJYUkNLRzFxUk1KVVhqMV84LVEtUDZvUm5qUVRaMXIyQ2hWaExMT0V6N2dscHlWQW53blFjYmRwejl0VS1xVV9fM3pjRnhaRWFfa0NDbmdKOS1LdkUyZ05qY29VQ2V2aW5rN18xbVdRQzNQYVg5V0M2NHZzMXJ5cnhfRmV3?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1501,6 +1501,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-2aded9dbb608",
+    "date": "December 21, 2026",
+    "publishedISO": "2026-12-21T21:01:20+00:00",
+    "acquirer": "Greenville’s Point Place Holdings",
+    "target": "Simpsonville industrial building",
+    "headline": "Greenville’s Point Place Holdings acquires Simpsonville industrial building",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "upstate business journal",
+    "summary": "Greenville’s Point Place Holdings acquires Simpsonville industrial building upstate business journal",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb2Q0NmJkYVBNck5sVC04bktCbGF2M09NUzZERE00N2ZUX01FbFpMTFZFdm01R0JFTUlsWVBLb2FIOFJGelZmLXczTktoTndMRUZHYzlxYjZOZXo2bkFlZzM5NmR3eWVPWThsOE14djl3VzBfQnVDLW1oblFpMDVCUFlpWFViRWp2VlFZb0hNQUVLdkU5Qy1CSWtna1o1NTRsbTFRenU5VEhkSkZNVndTOGNja2FFeW91ZTBvc25oenVIQjNWaVE?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 21, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-d90941a4b441",
     "date": "December 21, 2026",
     "publishedISO": "2026-12-21T20:19:03+00:00",
@@ -1684,81 +1759,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xbjNoQXhSNF9TT3d6bUFxQlNuZ1hEN1ZFOUM0REE5M2tIQUt6Q1R3Z2FUVENQdDV0SFd1Q1NabTJrdnVnR0dJOEY1RUl5R2ZwNEN0SGxzaWNIc2hFRW5lSjJTZS01cXRaUC1uVE1GWHkySEd4eVZpMlpHUm1uQdIBgwFBVV95cUxOdjRvZzh1dlNBaFAxVkszSlBPdGVTSlVxYk9SRC02UTc1R3BUOFp2NS1rZktQcGYzTVFoVmtZWHU3XzQ3cnRzZFVyTWFxTjFjM0I2c3haZGRXcE85VWR1d3k2VGw1T1BWcl8wSTVMcGNrTHRlQnFqV3hmU0lQSUl1ZElMUQ?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 21, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-2bf5a4645e80",
-    "date": "December 21, 2026",
-    "publishedISO": "2026-12-21T13:30:00+00:00",
-    "acquirer": "Capital One to",
-    "target": "Vehicle-Shopping Site Cars.com",
-    "headline": "Capital One to Acquire Vehicle-Shopping Site Cars.com",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "WSJ",
-    "summary": "Capital One to Acquire Vehicle-Shopping Site Cars.com WSJ",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTUNpVnZpc2t5cU56Vnk5a0lMc2xSQ1ZITlJrb3VIOTJYUkNLRzFxUk1KVVhqMV84LVEtUDZvUm5qUVRaMXIyQ2hWaExMT0V6N2dscHlWQW53blFjYmRwejl0VS1xVV9fM3pjRnhaRWFfa0NDbmdKOS1LdkUyZ05qY29VQ2V2aW5rN18xbVdRQzNQYVg5V0M2NHZzMXJ5cnhfRmV3?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -2026,6 +2026,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-369ef21f6acb",
+    "date": "December 18, 2026",
+    "publishedISO": "2026-12-18T17:47:26+00:00",
+    "acquirer": "Progressive to",
+    "target": "pet insurer Fetch",
+    "headline": "Progressive to buy pet insurer Fetch for $1.2 billion from Warburg Pincus",
+    "valueBillions": 1.2,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Reuters",
+    "summary": "Progressive to buy pet insurer Fetch for $1.2 billion from Warburg Pincus Reuters",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUENDdURaWHhvVTNaRlZoUDNpQmdYaUFDU0h3Z1ItZmY4NnpZSnpHcVdzQ01lTVFQNEZiUUhhallYc3ZNeEhxUzZVM0RlLUtYREwxRnQxWHFhZFppT2ZhR1hGeHJ6cHl6NHg5bXR1LW9UYkZkQWtYOTI3aDFlN2pCSUVhZmxnQVJDejY4dHJEZElZYjMyYlZBVjZZU2dITUlh?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 18, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-ad4863b37ccb",
     "date": "December 18, 2026",
     "publishedISO": "2026-12-18T16:10:32+00:00",
@@ -2101,12 +2176,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-0b4575e97801",
-    "date": "December 17, 2026",
-    "publishedISO": "2026-12-17T21:11:13+00:00",
-    "acquirer": "New Mexico to",
-    "target": "Ted Turner’s Armendaris Ranch in ‘landmark’ conservation achievement",
-    "headline": "New Mexico to acquire Ted Turner’s Armendaris Ranch in ‘landmark’ conservation achievement",
+    "id": "news-95776b999da4",
+    "date": "December 18, 2026",
+    "publishedISO": "2026-12-18T13:21:07+00:00",
+    "acquirer": "Christmas self-gifting: what Americans",
+    "target": "for themselves",
+    "headline": "Christmas self-gifting: what Americans plan to buy for themselves",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -2115,8 +2190,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Source New Mexico",
-    "summary": "New Mexico to acquire Ted Turner’s Armendaris Ranch in ‘landmark’ conservation achievement Source New Mexico",
+    "sourceName": "YouGov",
+    "summary": "Christmas self-gifting: what Americans plan to buy for themselves YouGov",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -2133,87 +2208,12 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeWNHczFaNFVOR0duX1JpSTVjbkozWVBvaGJ4SGswYVh2cUJ4MTd6dWlrQzMybEJxQlE4bnE4WmRtR3JBdTdpT1MtMDFuSVBMbFdNSlk1RXo3eXFsLV8zOWQ3clpBdWZ4NjJTeGFYb1hJejQtVEtkcGZyckdMTEJUdUFENE5WUGpwTXlxLWJlYUN2Y3k2eUVQNDduUF9EeW9NTlNsM3Q3ZTNlZUVQaC1fS0IyS1RELTdWSnRmeA?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa04yYlJVWUhvMElEYjJKOGx5NTFZbEh5VkktRXF0bHlGYmppeDV2NkpJVDM0Sm5MWTRGUm9EQTh3SXVTNDNqRDVhcVh2TjAxcVRfYThGUy10Ti1lOG9ETUtsM2E5NGNmYW10WWVtenAzaEFsTU9adHVhSjhZYXZ5Q3lSNW5XM3lMdzljcjB5NjBTQU84Z2ZjMXJnX3ZabEJvUXhHMXdEOA?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Dec 17, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-b17782914226",
-    "date": "December 17, 2026",
-    "publishedISO": "2026-12-17T17:18:29+00:00",
-    "acquirer": "Aramark’s Avendra International",
-    "target": "Spanish-Based Coperama",
-    "headline": "Aramark’s Avendra International Acquires Spanish-Based Coperama",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Aramark",
-    "summary": "Aramark’s Avendra International Acquires Spanish-Based Coperama Aramark",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSzEwVHBEQ0c0SVZLVUZNYUdPWktxUHVYNGI4c1lLMDdLUHJjVkwtOUlMYmpCMW9TWGJBaFBLcXZFZjVLc19UUkdIOF9YZGVCQzRvQ2FwYW00eDlXWVh2T0hIN0hnQms2djlIT2YzTDNfamFKYUNTVnFyNXoybHJQRHdldkNwNlMzTU90eGJwbjJKeVBqSlVBbWdYeWlHWERLWDZUWmxHWTJxMlJxbmoxMWxSY25jUQ?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 17, 2026"
+        "date": "Dec 18, 2026"
       },
       {
         "stage": "Terms verified",
