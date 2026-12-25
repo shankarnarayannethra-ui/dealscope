@@ -226,81 +226,6 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-201920e3a412",
-    "date": "December 24, 2026",
-    "publishedISO": "2026-12-24T01:27:00+00:00",
-    "acquirer": "Palo Alto Networks to",
-    "target": "cybersecurity testing startup Terra",
-    "headline": "Palo Alto Networks to buy cybersecurity testing startup Terra for reported $550M",
-    "valueBillions": 0.55,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "SiliconANGLE",
-    "summary": "Palo Alto Networks to buy cybersecurity testing startup Terra for reported $550M SiliconANGLE",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN3dWSjY5czEwOFBGWFpvbVV4Z2pYUGRNRVgyUEJWSDB5VDRWTWNIbHJYM1hzRUlRNFBVY2JmOFRRaXBLVTY4dElfeTkxa1ZCbmdEeTVQalNOTndMM2N0OF9fY1pHM3RJUU1TNHprMUVNTF90WGQ4SEJnTlpfa2V6MDFwUktmZWp4MU9SQmY3a096Qk1ndlRhck5KOUdPeDJETUtmNzJDZWhaRDJRT3pWUTYxQ2xwcmc?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 24, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-25ccad3e6b2c",
     "date": "December 24, 2026",
     "publishedISO": "2026-12-24T00:28:00+00:00",
@@ -1126,12 +1051,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-8fa186feb85b",
+    "id": "news-6907bbf01fb5",
     "date": "December 22, 2026",
-    "publishedISO": "2026-12-22T16:21:32+00:00",
-    "acquirer": "Fortra",
-    "target": "Shinobi Security",
-    "headline": "Fortra Announces Acquisition of Shinobi Security",
+    "publishedISO": "2026-12-22T19:29:14+00:00",
+    "acquirer": "San Diego FC",
+    "target": "Defender Remi Okunlola",
+    "headline": "San Diego FC Acquires Defender Remi Okunlola",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1140,8 +1065,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Fortra",
-    "summary": "Fortra Announces Acquisition of Shinobi Security Fortra",
+    "sourceName": "sandiegofc.com",
+    "summary": "San Diego FC Acquires Defender Remi Okunlola sandiegofc.com",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1158,7 +1083,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOGxZQy1xLXpKcFRCMlFyTmNiMFB2NFRlbkhid1lpYVVSeE9jZlBNai0ycV9ORTNJUTVDUVI3R2FRUFhQeXliY05QYk5BbHpLanI5M2F6QWkxT1E1ZE03MDBUd0E4RE02Ym5ONmdvR0tBTkVTRlVyOGdUQ0tlcENranFtcTA0Y2pRazlua0hoUQ?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3ZnBLQVRuMTlSa3ZfX3A1RGNaZk1IaS1iRE1RaFh5SUFEbFlqV3kwNFI4MC0teklIVzRpZWxneHYyOVFPNERGUldrVVplb0phc2xZR2tVLUFPUkh4ZlRsWDd0WkpWbndZdzVlaG1xOFQwTkJwN2ln?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1234,6 +1159,81 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSFU4ZmFfRWpOWS02X3FIaGFVSWZmT3prNzlhUEsybnJTOXVQeWNSVlYydldsMy10QVRQd2hMb0xTNjNFdHBPcUdfX1NBcF9LRUpSUGdrRzE5M1B3d2N2aklEU0RPV0hzZzRSZDBja0ktQmhpTHhtYWNxd3VHaDhPUWhiMWVEUHdmTjNEcWxnaUNWYUJMN0lxRVpqM3A?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 22, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-b0029fa48db7",
+    "date": "December 22, 2026",
+    "publishedISO": "2026-12-22T14:47:23+00:00",
+    "acquirer": "Hy-Vee to",
+    "target": "11 stores from family-owned grocer",
+    "headline": "Hy-Vee to acquire 11 stores from family-owned grocer",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Grocery Dive",
+    "summary": "Hy-Vee to acquire 11 stores from family-owned grocer Grocery Dive",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNN2hLdFpDdEkyTHZVWVhSeTd6T2pla2c3OVktQV91aE14R3k1RVBDV3htMDVVdkhwYXJTU3psQW42MldnQjNjTnVZYTVBem9iTU1UOWxFM0tja3RDbUNIX2oyS050dkFSVkp0YndMbzZ1Vzh1bGFlQjdlTXQwa0F1NE9sdXllbmdyNWFUbnVNVnk1Qy1KRWo3a2lIVWhhaVpScFhxM0gwTQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1609,6 +1609,81 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdGN6UUVZbGRfdk1uc29BMHE0NWoxTEFvdTYzR2xtemNPNU5RMWswbjZKVmIxRGxnN2x1eExsMGI5WFAwNVpieGFnNXdNdTV0LWhvb2hwbExoZ3c1QXE5VktMWWRoOXFGWDBiT19Za1Y5QVBzZ0xxcU1sNHBNbXh2ZlE3eGFNbFJSWm1aTVFmcGRReHJqb2FKNjlzazVOM3ctd1RqVmRzeFdlX0tBUXItYVV2cFY5U3lqVEI0?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 21, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-d01fc80b4e88",
+    "date": "December 21, 2026",
+    "publishedISO": "2026-12-21T17:46:31+00:00",
+    "acquirer": "Cisco",
+    "target": "6-month-old AI security startup Crimson Ray",
+    "headline": "Cisco acquires 6-month-old AI security startup Crimson Ray for its Splunk unit",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "GeekWire",
+    "summary": "Cisco acquires 6-month-old AI security startup Crimson Ray for its Splunk unit GeekWire",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUnBxOHhqZl9fSDZiSDU5YTZqTGxrRmMwMEpIMkxDelpXTnZNU2xrVlVsSEdXdTl1TEpVM2RmSlU0UGszNU01NVlhOTJqeWQ3VHhIam96aVlJeDVNa0o1dy1vZ1JHa0xtNEtuM3FEXy1LXzB2UGdTVzdmQ3ZfVVIwV0pGXzZQMEZyamZnbVRRWnhWMW9GRzJxcl9LWmt1bnpoMkZxYmVQZUsxeFh4S3c?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -2139,81 +2214,6 @@ window.generatedDeals = [
         "stage": "News detected",
         "status": "complete",
         "date": "Dec 21, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-ad4863b37ccb",
-    "date": "December 18, 2026",
-    "publishedISO": "2026-12-18T16:10:32+00:00",
-    "acquirer": "Progressive to",
-    "target": "Fetch Pet Insurance",
-    "headline": "Progressive to Buy Fetch Pet Insurance for $1.2 Billion",
-    "valueBillions": 1.2,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Insurance Journal",
-    "summary": "Progressive to Buy Fetch Pet Insurance for $1.2 Billion Insurance Journal",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwaElvVTg1T2Vjb05BcGpYY1NuYXE2WlhSYUNxSmZqM2p6bWZUdmlqeGZkNTZxWXhudFlfbVFJVFFuRTlDRXZPRWpJYkJGU3FXbXcwdVVMbGk5S3JHRVk1T3NUbWRTRk9XNFJISm5kdlVMNzFyejZZ?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 18, 2026"
       },
       {
         "stage": "Terms verified",
