@@ -451,12 +451,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-22229012976a",
+    "id": "news-b8bf92742910",
     "date": "December 23, 2026",
-    "publishedISO": "2026-12-23T17:23:56+00:00",
-    "acquirer": "GTCR to",
-    "target": "majority stake in Applied Systems",
-    "headline": "GTCR to acquire majority stake in Applied Systems",
+    "publishedISO": "2026-12-23T18:12:10+00:00",
+    "acquirer": "Palo Alto Networks to",
+    "target": "Terra Security to tackle AI security threats",
+    "headline": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -465,8 +465,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Business Insurance",
-    "summary": "GTCR to acquire majority stake in Applied Systems Business Insurance",
+    "sourceName": "TechCrunch",
+    "summary": "Palo Alto Networks to acquire Terra Security to tackle AI security threats TechCrunch",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -483,7 +483,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOWNJZHAwRDB5VjVuQXZpSmRXcjJSYy16NUY3Q2l6NXR6Y1gzS280eW5KOWVwZXAwZEpZdUVlaHFRNzNhaU1pWFZYNXdrbk0tak01bUpicFlXMmFsbm5SUDdLY3ZYT291MEJ3T0JIc1NvOG1KT1BudlhvbXVKemo0VHJUdkJRUERIeFFJcA?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTmxDYnQ3YV93SzRvNlRZSksyeGJacVRMSWlfTlFNYXNHSEczNW5NNmI2ZUFNMWJGSWU5UXpfUmhMcnBic0tHOXFGR1NHX3U0Wm9lU29RdVVNTWZmeWNxSzZaVlFYOUdtbXR6X0lJdDdhdEtzR3dnNWRKSnY0eEY3ZFhDTjNKOEloLUctenZxbjMwWXh1SkR1T0p5SGNGdXBCajNsbE0zM1JYanZqa2c?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1051,12 +1051,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-6907bbf01fb5",
+    "id": "news-8fa186feb85b",
     "date": "December 22, 2026",
-    "publishedISO": "2026-12-22T19:29:14+00:00",
-    "acquirer": "San Diego FC",
-    "target": "Defender Remi Okunlola",
-    "headline": "San Diego FC Acquires Defender Remi Okunlola",
+    "publishedISO": "2026-12-22T16:21:32+00:00",
+    "acquirer": "Fortra",
+    "target": "Shinobi Security",
+    "headline": "Fortra Announces Acquisition of Shinobi Security",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1065,8 +1065,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "sandiegofc.com",
-    "summary": "San Diego FC Acquires Defender Remi Okunlola sandiegofc.com",
+    "sourceName": "Fortra",
+    "summary": "Fortra Announces Acquisition of Shinobi Security Fortra",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1083,7 +1083,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3ZnBLQVRuMTlSa3ZfX3A1RGNaZk1IaS1iRE1RaFh5SUFEbFlqV3kwNFI4MC0teklIVzRpZWxneHYyOVFPNERGUldrVVplb0phc2xZR2tVLUFPUkh4ZlRsWDd0WkpWbndZdzVlaG1xOFQwTkJwN2ln?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOGxZQy1xLXpKcFRCMlFyTmNiMFB2NFRlbkhid1lpYVVSeE9jZlBNai0ycV9ORTNJUTVDUVI3R2FRUFhQeXliY05QYk5BbHpLanI5M2F6QWkxT1E1ZE03MDBUd0E4RE02Ym5ONmdvR0tBTkVTRlVyOGdUQ0tlcENranFtcTA0Y2pRazlua0hoUQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
