@@ -451,12 +451,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-b8bf92742910",
+    "id": "news-ffc9c7948f3d",
     "date": "December 23, 2026",
-    "publishedISO": "2026-12-23T18:12:10+00:00",
-    "acquirer": "Palo Alto Networks to",
-    "target": "Terra Security to tackle AI security threats",
-    "headline": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "publishedISO": "2026-12-23T19:54:39+00:00",
+    "acquirer": "What cannabis operators can learn from Wyld",
+    "target": "Grön",
+    "headline": "What cannabis operators can learn from Wyld’s acquisition of Grön",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -465,8 +465,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "TechCrunch",
-    "summary": "Palo Alto Networks to acquire Terra Security to tackle AI security threats TechCrunch",
+    "sourceName": "MJBizDaily",
+    "summary": "What cannabis operators can learn from Wyld’s acquisition of Grön MJBizDaily",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -483,7 +483,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTmxDYnQ3YV93SzRvNlRZSksyeGJacVRMSWlfTlFNYXNHSEczNW5NNmI2ZUFNMWJGSWU5UXpfUmhMcnBic0tHOXFGR1NHX3U0Wm9lU29RdVVNTWZmeWNxSzZaVlFYOUdtbXR6X0lJdDdhdEtzR3dnNWRKSnY0eEY3ZFhDTjNKOEloLUctenZxbjMwWXh1SkR1T0p5SGNGdXBCajNsbE0zM1JYanZqa2c?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ1JZbG5IRGNrN2xxa25kSnM2Y20wZzljRjZMUlN6ZWJPY044NUZuNlFHVzhpZFpEaDZ5Tk9qdUc5elhIREJGRDEyWlhqUDJPeExJcjJOeUlGUktGQWJKR2RvLXFKeWdOdTE3Z2UtdkpzTU1BZU5tSlBXb2owaUpWZ2FFSUVzZ2FHdjkzMXBVUlppYmczVVBOUU0tOFV1SElqdkE?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
