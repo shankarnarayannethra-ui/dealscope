@@ -1,6 +1,81 @@
 // Generated automatically. Do not edit by hand.
 window.generatedDeals = [
   {
+    "id": "news-6a9f8fbc9d75",
+    "date": "December 25, 2026",
+    "publishedISO": "2026-12-25T15:13:00+00:00",
+    "acquirer": "Continental",
+    "target": "Fourth Engine Service Business",
+    "headline": "Continental Acquires Fourth Engine Service Business in a Month",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "AVweb",
+    "summary": "Continental Acquires Fourth Engine Service Business in a Month AVweb",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVFFCaVlXWEIydFhtaGx4azgwemUwUDd3WU1JSXdMX2pLQWNXdGZ4bllER3E1cjBXVjZSUnFtRGhOZWtybVFUZmROZEJPWk91VnZOTDNxWVQ2dlAtcWlHaVRVM2V4czJfTG5PaEpfTl84Z0FQdjZfX1hWWFg4X2NhUQ?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 25, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-d69060f1c5a5",
     "date": "December 24, 2026",
     "publishedISO": "2026-12-24T18:10:53+00:00",
@@ -226,81 +301,6 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-25ccad3e6b2c",
-    "date": "December 24, 2026",
-    "publishedISO": "2026-12-24T00:28:00+00:00",
-    "acquirer": "Ray-Ban maker EssilorLuxottica to",
-    "target": "Canada's New Look Vision Group",
-    "headline": "Ray-Ban maker EssilorLuxottica to acquire Canada's New Look Vision Group",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Reuters",
-    "summary": "Ray-Ban maker EssilorLuxottica to acquire Canada's New Look Vision Group Reuters",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONVJEcTNtQ2ptWTBSYXFxTGVYLWFLTDA5dnQ2OEJTNjlQcUFrUWtqaWV6Qm43TExKNUhKY29HRUlVQWo2dEpQSEJ0bXZZaE80bF9vcGNiZHdOUWVjTG40Rlh4RFFTVkNZdUdaa0ZaSk1LclQ0cUFBVjZBTjI0Y1cycjI5bVFUMnV1dDNTbTlVNExpQmZrbFZYZkw0UEkwNzZ0WFZrOXExSkxjUndDVG4tUElhY3pwSjc5dWc?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 24, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-36adb3f93d17",
     "date": "December 23, 2026",
     "publishedISO": "2026-12-23T21:05:18+00:00",
@@ -409,81 +409,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUkV6UUVGZGpIQ2RhZk9UN3VyNXlYWWZqTWw0dV81T296SlVFVEVWaXg4X1hrY2ZLbzZHSVdYdjRYYUw1UGNrMnhXU3ItcHZUeHdyVTY1QW1GcG50T3BKLWZFcUl5b19mVmpha1B6a0dHd3gyeDFIcGdONFhZQURsSTVZS2JmMlpWMGJN?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 23, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-ffc9c7948f3d",
-    "date": "December 23, 2026",
-    "publishedISO": "2026-12-23T19:54:39+00:00",
-    "acquirer": "What cannabis operators can learn from Wyld",
-    "target": "Grön",
-    "headline": "What cannabis operators can learn from Wyld’s acquisition of Grön",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "MJBizDaily",
-    "summary": "What cannabis operators can learn from Wyld’s acquisition of Grön MJBizDaily",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ1JZbG5IRGNrN2xxa25kSnM2Y20wZzljRjZMUlN6ZWJPY044NUZuNlFHVzhpZFpEaDZ5Tk9qdUc5elhIREJGRDEyWlhqUDJPeExJcjJOeUlGUktGQWJKR2RvLXFKeWdOdTE3Z2UtdkpzTU1BZU5tSlBXb2owaUpWZ2FFSUVzZ2FHdjkzMXBVUlppYmczVVBOUU0tOFV1SElqdkE?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -784,6 +709,81 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhjSUctME41eHBMa1hRQnVkZ0pFTXdpMExxdC1nSlRHUlA3Vmx4X2NyUk5pODk4eC03QThMLTRtbURHZ21LVVFiQlVOcXFab2RBT09kSDdrQVd1TGRmRUdNcmQ0cUxIb2JORWE0TjdhUmZEcTZMaU5TTHJZS3RNT3NwZ0UxU24yOEYtRzQyZHdPUjhYdzVjQTYxTmU?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 23, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-e7b4b9bbdd1b",
+    "date": "December 23, 2026",
+    "publishedISO": "2026-12-23T13:34:26+00:00",
+    "acquirer": "GTCR Nears Deal to",
+    "target": "Applied Systems, Sources Say",
+    "headline": "GTCR Nears Deal to Acquire Applied Systems, Sources Say",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Insurance Journal",
+    "summary": "GTCR Nears Deal to Acquire Applied Systems, Sources Say Insurance Journal",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9IRVZLOGlGcUc2ekZCdXRPN0dKOTVzNGpVaWltR1Vod0dBaEtmakJrWEZibU9yUmlPdXBrQVdNVW5TNUVnNUZ4SENEcHVfWEhFUnh0TkxmV3plNkZRY3k2LXBYamZnMUQwdC1XSXp4Wm8tbEQ0TEtn?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1278,7 +1278,7 @@ window.generatedDeals = [
   {
     "id": "news-db7cf1af6ae9",
     "date": "December 22, 2026",
-    "publishedISO": "2026-12-22T14:29:00+00:00",
+    "publishedISO": "2026-12-22T14:31:02+00:00",
     "acquirer": "Access Industries to",
     "target": "Brian Roberts’s Stake in Versant Media",
     "headline": "Access Industries to Buy Brian Roberts’s Stake in Versant Media",
