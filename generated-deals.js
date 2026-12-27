@@ -301,6 +301,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-201920e3a412",
+    "date": "December 24, 2026",
+    "publishedISO": "2026-12-24T01:27:00+00:00",
+    "acquirer": "Palo Alto Networks to",
+    "target": "cybersecurity testing startup Terra",
+    "headline": "Palo Alto Networks to buy cybersecurity testing startup Terra for reported $550M",
+    "valueBillions": 0.55,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "SiliconANGLE",
+    "summary": "Palo Alto Networks to buy cybersecurity testing startup Terra for reported $550M SiliconANGLE",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN3dWSjY5czEwOFBGWFpvbVV4Z2pYUGRNRVgyUEJWSDB5VDRWTWNIbHJYM1hzRUlRNFBVY2JmOFRRaXBLVTY4dElfeTkxa1ZCbmdEeTVQalNOTndMM2N0OF9fY1pHM3RJUU1TNHprMUVNTF90WGQ4SEJnTlpfa2V6MDFwUktmZWp4MU9SQmY3a096Qk1ndlRhck5KOUdPeDJETUtmNzJDZWhaRDJRT3pWUTYxQ2xwcmc?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 24, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-36adb3f93d17",
     "date": "December 23, 2026",
     "publishedISO": "2026-12-23T21:05:18+00:00",
@@ -826,81 +901,6 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-3e58322985f5",
-    "date": "December 23, 2026",
-    "publishedISO": "2026-12-23T01:08:12+00:00",
-    "acquirer": "Private equity firm Advent to",
-    "target": "Definitive Healthcare",
-    "headline": "Private equity firm Advent to acquire Definitive Healthcare",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Modern Healthcare",
-    "summary": "Private equity firm Advent to acquire Definitive Healthcare Modern Healthcare",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcjFqS0o4QkZudXlKeGZ5U2tnVXhwX2lDZVdWYkhJdnNKU3hKTmM0dmxaU0FmN0hhellacmxfMlZJdVIxT1BwY1gxUjBERng0c3UzVG8tQk50UHVuTHVkNjdDSDN5YWdBenBSRnQyU040dmRGdDdPY251Q2twZllwYXFXUUJRX1VrLW8ybXVoR1NqVDBXbHVn?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 23, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-e8803dea20d0",
     "date": "December 22, 2026",
     "publishedISO": "2026-12-22T20:47:00+00:00",
@@ -1278,7 +1278,7 @@ window.generatedDeals = [
   {
     "id": "news-db7cf1af6ae9",
     "date": "December 22, 2026",
-    "publishedISO": "2026-12-22T14:31:02+00:00",
+    "publishedISO": "2026-12-22T14:29:00+00:00",
     "acquirer": "Access Industries to",
     "target": "Brian Roberts’s Stake in Versant Media",
     "headline": "Access Industries to Buy Brian Roberts’s Stake in Versant Media",
