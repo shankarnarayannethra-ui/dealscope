@@ -1,12 +1,12 @@
 // Generated automatically. Do not edit by hand.
 window.generatedDeals = [
   {
-    "id": "news-6a9f8fbc9d75",
-    "date": "December 25, 2026",
-    "publishedISO": "2026-12-25T15:13:00+00:00",
-    "acquirer": "Continental",
-    "target": "Fourth Engine Service Business",
-    "headline": "Continental Acquires Fourth Engine Service Business in a Month",
+    "id": "news-ff3b281a15f7",
+    "date": "December 26, 2026",
+    "publishedISO": "2026-12-26T21:47:15+00:00",
+    "acquirer": "Pepper Spray Is Now Easier to",
+    "target": "in New York",
+    "headline": "Pepper Spray Is Now Easier to Buy in New York",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -15,8 +15,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "AVweb",
-    "summary": "Continental Acquires Fourth Engine Service Business in a Month AVweb",
+    "sourceName": "The New York Times",
+    "summary": "Pepper Spray Is Now Easier to Buy in New York The New York Times",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -33,87 +33,12 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVFFCaVlXWEIydFhtaGx4azgwemUwUDd3WU1JSXdMX2pLQWNXdGZ4bllER3E1cjBXVjZSUnFtRGhOZWtybVFUZmROZEJPWk91VnZOTDNxWVQ2dlAtcWlHaVRVM2V4czJfTG5PaEpfTl84Z0FQdjZfX1hWWFg4X2NhUQ?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWlRveDlQNENyNC0yLXpOczRZRnI2b0lpZ3kzWW1rYkc3bF9UaFluMGxBYm5FLU1hQ0hMNnJEaUR2UWVXNm41bWh6MklLWWYtNDQxOTNGRlFSRGI3aHpqaFZYWi05dDFSMXNwbDMyWnY1OVBQVXdXZzF0QlJNS05LcV9LNm1tbHFQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Dec 25, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-d69060f1c5a5",
-    "date": "December 24, 2026",
-    "publishedISO": "2026-12-24T18:10:53+00:00",
-    "acquirer": "AI coding startup Factory",
-    "target": "browser-agent maker Composite",
-    "headline": "AI coding startup Factory acquires browser-agent maker Composite",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "The Next Web",
-    "summary": "AI coding startup Factory acquires browser-agent maker Composite The Next Web",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZk1Ib09jYUU3YWx1bHQtTEQ4dzIxS2YwOHhqdnpDcEZBYjJKYnllNWR4bFhHanEzNDB3Z2NxRXRzTlVURzlLQldTQVkwU0dxZFlpYXVsUzJucVZydkV6ekRlTnQtQ2VFUFhOWXBYeEZHd2VvaEViejZRV1J5azhsaQ?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 24, 2026"
+        "date": "Dec 26, 2026"
       },
       {
         "stage": "Terms verified",
@@ -376,6 +301,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-e1faa2339745",
+    "date": "December 23, 2026",
+    "publishedISO": "2026-12-23T23:15:00+00:00",
+    "acquirer": "Palo Alto Networks to",
+    "target": "Cybersecurity Startup Terra Security",
+    "headline": "Palo Alto Networks to Buy Cybersecurity Startup Terra Security",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "The Information",
+    "summary": "Palo Alto Networks to Buy Cybersecurity Startup Terra Security The Information",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbkhQM21uTUFvbDJ2dDRhZzVFRmljS1hOSEVfYlNoZDJYSnFLeHlfbno2Q3JNRTVmdXE2ZHc0QWVBSjV6dUgzbkVjV2pCSl95SU1zckF0c0tybDBFeHBXbDJWZ3V6UmNxaHZjOVJKZzE4MWljOXV1V253dFJranl3OVA3ZW5vMkFSTEVQOG5hTWsxMDJ4a0kwQmNZSnVMOVZVMnc?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 23, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-36adb3f93d17",
     "date": "December 23, 2026",
     "publishedISO": "2026-12-23T21:05:18+00:00",
@@ -451,13 +451,13 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-9b7674ff1fe3",
+    "id": "news-b76d525685ee",
     "date": "December 23, 2026",
-    "publishedISO": "2026-12-23T20:20:15+00:00",
-    "acquirer": "Florida",
-    "target": "Clearwater Beach land",
-    "headline": "Florida acquires Clearwater Beach land for $20.5 million",
-    "valueBillions": 0.021,
+    "publishedISO": "2026-12-23T20:32:30+00:00",
+    "acquirer": "SAP To",
+    "target": "Pigment To Deliver Autonomous Enterprise Planning",
+    "headline": "SAP To Acquire Pigment To Deliver Autonomous Enterprise Planning",
+    "valueBillions": null,
     "sector": "M&A news",
     "countries": [
       "To be confirmed"
@@ -465,8 +465,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "St Pete Catalyst",
-    "summary": "Florida acquires Clearwater Beach land for $20.5 million St Pete Catalyst",
+    "sourceName": "Forbes",
+    "summary": "SAP To Acquire Pigment To Deliver Autonomous Enterprise Planning Forbes",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -483,7 +483,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUkV6UUVGZGpIQ2RhZk9UN3VyNXlYWWZqTWw0dV81T296SlVFVEVWaXg4X1hrY2ZLbzZHSVdYdjRYYUw1UGNrMnhXU3ItcHZUeHdyVTY1QW1GcG50T3BKLWZFcUl5b19mVmpha1B6a0dHd3gyeDFIcGdONFhZQURsSTVZS2JmMlpWMGJN?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcTZuQ3c0NzVNNzBBTW5TdGRPVzlMUGFDX2lzVE94amp3aG1UWDB5N2NiVmlSd0xpTzZUQm03Wjd0UU82UXR2amlEWDBSZXlvTWlqT1dERURZRGN1UG1TV0ZyNE53dl8wV19IMU9zQzN4dkxTbVoxcjNoVXdRb1VFdXE4Ukd1bjhiVDM3Q2VESEEySnRHUDhLMUlGdFhrdGxKa3NxY29UZkJJYWpNdV9Ea3RXbU5Nbzgx?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1051,12 +1051,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-8fa186feb85b",
+    "id": "news-c0486afd65ce",
     "date": "December 22, 2026",
-    "publishedISO": "2026-12-22T16:21:32+00:00",
-    "acquirer": "Fortra",
-    "target": "Shinobi Security",
-    "headline": "Fortra Announces Acquisition of Shinobi Security",
+    "publishedISO": "2026-12-22T17:10:10+00:00",
+    "acquirer": "SAP to",
+    "target": "Pigment, eyes AI-first enterprise planning",
+    "headline": "SAP to acquire Pigment, eyes AI-first enterprise planning",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1065,8 +1065,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "Fortra",
-    "summary": "Fortra Announces Acquisition of Shinobi Security Fortra",
+    "sourceName": "Constellation Research",
+    "summary": "SAP to acquire Pigment, eyes AI-first enterprise planning Constellation Research",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1083,7 +1083,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOGxZQy1xLXpKcFRCMlFyTmNiMFB2NFRlbkhid1lpYVVSeE9jZlBNai0ycV9ORTNJUTVDUVI3R2FRUFhQeXliY05QYk5BbHpLanI5M2F6QWkxT1E1ZE03MDBUd0E4RE02Ym5ONmdvR0tBTkVTRlVyOGdUQ0tlcENranFtcTA0Y2pRazlua0hoUQ?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNXg2cktWX3Jxd3dVcXBBTWdKNXcwT2dhYjdfVl94UWFoVUVzUUtzb2tSNEY2c2Ewek5fX2Zsal94MDcwR2xTbE03bjVfLUFaRWctWVl0MEZIWjg4RW1EcDFfTDhEM1RET09IcmtKMjVacTR5cExqdTV6MmY5U25kTWxaSk5QOE9EVklPTHVyejQ2dHVGU3YyUGxTak9yT2c?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1351,12 +1351,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-0c9fdc608daa",
+    "id": "news-6e2b76f712af",
     "date": "December 22, 2026",
-    "publishedISO": "2026-12-22T13:29:17+00:00",
-    "acquirer": "Infleqtion",
-    "target": "Rydberg Technologies to Expand Quantum RF Sensing",
-    "headline": "Infleqtion Agrees to Acquire Rydberg Technologies to Expand Quantum RF Sensing",
+    "publishedISO": "2026-12-22T07:31:27+00:00",
+    "acquirer": "SAP to",
+    "target": "Pigment",
+    "headline": "SAP to Acquire Pigment",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1365,8 +1365,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "The Quantum Insider",
-    "summary": "Infleqtion Agrees to Acquire Rydberg Technologies to Expand Quantum RF Sensing The Quantum Insider",
+    "sourceName": "SAP News Center",
+    "summary": "SAP to Acquire Pigment SAP News Center",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1383,7 +1383,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb2ktVU9QaHl0a2l0TWxNSVBScVNwNkFwYnlMMlB0TjdsX1ZTZXIzeHpWWWpuVF9xcTZPa05taDVwcjRMV2t6NUNlek5udWJ1amRjYjZqS0h0UnJMTnpVeVZwLTQ4OTNnU3lRdEh1Z283RGNDRkxoM1E4RTUteTREUkhpa1NvSTljZGhWTkpGNDJPdw?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS3FWcDYxVGEyMmtnMXhtcXR4WGpzZVl2LWVTZExVS2VOQUYxRnlrdWFrQi00UFduV0J5WXFKYWF5SmREZHBEekQ2UHpBOFRoZVAyLUNGeHlnaXJxSXRFU3NDZVdBMnBac3dEMnEtUjdaUDdFR1FjNF91U2M5VGVLRS15QWN0RlZQT1drdHhZTncwS2oxTlE?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1426,13 +1426,13 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-6e2b76f712af",
-    "date": "December 22, 2026",
-    "publishedISO": "2026-12-22T07:31:27+00:00",
-    "acquirer": "SAP to",
-    "target": "Pigment",
-    "headline": "SAP to Acquire Pigment",
-    "valueBillions": null,
+    "id": "news-826b30ce72e7",
+    "date": "December 21, 2026",
+    "publishedISO": "2026-12-21T23:42:00+00:00",
+    "acquirer": "Micro1",
+    "target": "AI agent startup OpenHands",
+    "headline": "Micro1 acquires AI agent startup OpenHands for $100M+",
+    "valueBillions": 0.1,
     "sector": "M&A news",
     "countries": [
       "To be confirmed"
@@ -1440,8 +1440,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "SAP News Center",
-    "summary": "SAP to Acquire Pigment SAP News Center",
+    "sourceName": "SiliconANGLE",
+    "summary": "Micro1 acquires AI agent startup OpenHands for $100M+ SiliconANGLE",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1458,12 +1458,12 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS3FWcDYxVGEyMmtnMXhtcXR4WGpzZVl2LWVTZExVS2VOQUYxRnlrdWFrQi00UFduV0J5WXFKYWF5SmREZHBEekQ2UHpBOFRoZVAyLUNGeHlnaXJxSXRFU3NDZVdBMnBac3dEMnEtUjdaUDdFR1FjNF91U2M5VGVLRS15QWN0RlZQT1drdHhZTncwS2oxTlE?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeGdfM01tdGZoVGVpLVhxQmdoeTJLZHpCRXNwb3RtS210bTFYVlNMcVdqOW5lWFdGNHVGQzk0eWhMSzNxWG5KNTlqZ3FVNjZwUjBDb2VETWpiYVpTMlBUdW9WeDUyMEVYOWxfalJrWFgyd3hvU29SdVc0ZnE5eVVKOWtYZEFCNU1FQ0R1TnppZ25LZw?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
         "status": "complete",
-        "date": "Dec 22, 2026"
+        "date": "Dec 21, 2026"
       },
       {
         "stage": "Terms verified",
