@@ -901,6 +901,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-3e58322985f5",
+    "date": "December 23, 2026",
+    "publishedISO": "2026-12-23T01:08:12+00:00",
+    "acquirer": "Private equity firm Advent to",
+    "target": "Definitive Healthcare",
+    "headline": "Private equity firm Advent to acquire Definitive Healthcare",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Modern Healthcare",
+    "summary": "Private equity firm Advent to acquire Definitive Healthcare Modern Healthcare",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcjFqS0o4QkZudXlKeGZ5U2tnVXhwX2lDZVdWYkhJdnNKU3hKTmM0dmxaU0FmN0hhellacmxfMlZJdVIxT1BwY1gxUjBERng0c3UzVG8tQk50UHVuTHVkNjdDSDN5YWdBenBSRnQyU040dmRGdDdPY251Q2twZllwYXFXUUJRX1VrLW8ybXVoR1NqVDBXbHVn?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 23, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-e8803dea20d0",
     "date": "December 22, 2026",
     "publishedISO": "2026-12-22T20:47:00+00:00",
@@ -1009,81 +1084,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSmdHb21uV3BsQjFQX0NfZ29tbWtKRlY3WjhfNnk2MU94a09abDdVRDBrTTdPNEMtZzZRTWdJNTVSODJYXzMxOUtVRkphbVFJdVVPR2NkM0c5cklKbEpXbnBQbF9QMURCV09KN0hkTnNHQmE0SkoyNm5KVWxOeTIwWmRNVVNrbDRMc0h4R1RrM3pHWmtjR0cwYklZWUgzTURQM0tSVmZWeG5TWk9DVkNFaS1GUkFKOEhPQ3ZiYkZ1bE9HSmc?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 22, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-c0486afd65ce",
-    "date": "December 22, 2026",
-    "publishedISO": "2026-12-22T17:10:10+00:00",
-    "acquirer": "SAP to",
-    "target": "Pigment, eyes AI-first enterprise planning",
-    "headline": "SAP to acquire Pigment, eyes AI-first enterprise planning",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Constellation Research",
-    "summary": "SAP to acquire Pigment, eyes AI-first enterprise planning Constellation Research",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNXg2cktWX3Jxd3dVcXBBTWdKNXcwT2dhYjdfVl94UWFoVUVzUUtzb2tSNEY2c2Ewek5fX2Zsal94MDcwR2xTbE03bjVfLUFaRWctWVl0MEZIWjg4RW1EcDFfTDhEM1RET09IcmtKMjVacTR5cExqdTV6MmY5U25kTWxaSk5QOE9EVklPTHVyejQ2dHVGU3YyUGxTak9yT2c?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1278,7 +1278,7 @@ window.generatedDeals = [
   {
     "id": "news-db7cf1af6ae9",
     "date": "December 22, 2026",
-    "publishedISO": "2026-12-22T14:29:00+00:00",
+    "publishedISO": "2026-12-22T14:31:02+00:00",
     "acquirer": "Access Industries to",
     "target": "Brian Roberts’s Stake in Versant Media",
     "headline": "Access Industries to Buy Brian Roberts’s Stake in Versant Media",
@@ -1309,81 +1309,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUUtib2Y2bG5CclRhSE1fRmdwZGtGbTdhazZ6bDNkOU1XUTgtT3kwS3IwUXRWNTMxMUNhVWdGSk1UMVNUN1JaYXpRZ2d0N0dpS2NBRG10RHJLSTNYSUxXY3d1TWlkNVZrMlZ0UW9vb1VQSEpOenZBYWw1cTZyTGk0dnNXY0FVczV3ZTFJbEN4QnZES1REY0JLbTYyLWdrVnk4RVRwcU5XVWxEQQ?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 22, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-2bf5a4645e80",
-    "date": "December 22, 2026",
-    "publishedISO": "2026-12-22T07:57:56+00:00",
-    "acquirer": "Capital One to",
-    "target": "Vehicle-Shopping Site Cars.com",
-    "headline": "Capital One to Acquire Vehicle-Shopping Site Cars.com",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "WSJ",
-    "summary": "Capital One to Acquire Vehicle-Shopping Site Cars.com WSJ",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTUNpVnZpc2t5cU56Vnk5a0lMc2xSQ1ZITlJrb3VIOTJYUkNLRzFxUk1KVVhqMV84LVEtUDZvUm5qUVRaMXIyQ2hWaExMT0V6N2dscHlWQW53blFjYmRwejl0VS1xVV9fM3pjRnhaRWFfa0NDbmdKOS1LdkUyZ05qY29VQ2V2aW5rN18xbVdRQzNQYVg5V0M2NHZzMXJ5cnhfRmV3?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1909,6 +1834,81 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xbjNoQXhSNF9TT3d6bUFxQlNuZ1hEN1ZFOUM0REE5M2tIQUt6Q1R3Z2FUVENQdDV0SFd1Q1NabTJrdnVnR0dJOEY1RUl5R2ZwNEN0SGxzaWNIc2hFRW5lSjJTZS01cXRaUC1uVE1GWHkySEd4eVZpMlpHUm1uQdIBgwFBVV95cUxOdjRvZzh1dlNBaFAxVkszSlBPdGVTSlVxYk9SRC02UTc1R3BUOFp2NS1rZktQcGYzTVFoVmtZWHU3XzQ3cnRzZFVyTWFxTjFjM0I2c3haZGRXcE85VWR1d3k2VGw1T1BWcl8wSTVMcGNrTHRlQnFqV3hmU0lQSUl1ZElMUQ?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 21, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-2bf5a4645e80",
+    "date": "December 21, 2026",
+    "publishedISO": "2026-12-21T13:30:00+00:00",
+    "acquirer": "Capital One to",
+    "target": "Vehicle-Shopping Site Cars.com",
+    "headline": "Capital One to Acquire Vehicle-Shopping Site Cars.com",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "WSJ",
+    "summary": "Capital One to Acquire Vehicle-Shopping Site Cars.com WSJ",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTUNpVnZpc2t5cU56Vnk5a0lMc2xSQ1ZITlJrb3VIOTJYUkNLRzFxUk1KVVhqMV84LVEtUDZvUm5qUVRaMXIyQ2hWaExMT0V6N2dscHlWQW53blFjYmRwejl0VS1xVV9fM3pjRnhaRWFfa0NDbmdKOS1LdkUyZ05qY29VQ2V2aW5rN18xbVdRQzNQYVg5V0M2NHZzMXJ5cnhfRmV3?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
