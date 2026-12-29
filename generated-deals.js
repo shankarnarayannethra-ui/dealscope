@@ -2,8 +2,8 @@
 window.generatedDeals = [
   {
     "id": "news-47f2ee25211c",
-    "date": "December 28, 2026",
-    "publishedISO": "2026-12-28T20:40:22+00:00",
+    "date": "December 29, 2026",
+    "publishedISO": "2026-12-29T01:01:57+00:00",
     "acquirer": "Longview Capital Corporation",
     "target": "Two Illinois Branches from Midland States Bank",
     "headline": "Longview Capital Corporation Agrees to Acquire Two Illinois Branches from Midland States Bank",
@@ -34,6 +34,81 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZUpRR2s1RnF2dko1Nm1KVDF5Rjk2U0ppMzhBTy1QZmF1V0R1RW4tdXYxcjJmVVRRZ0RpQzBBcGF0RElKbGc0WjJERG92UFptZzd6Si1US1J6Sl9rZVNncDVDcnlfck02TExVV29QMm96TjY5emxFVXJOSnZjU29yMldNVHBZUDlIUkYyd0l1NkI5eUZ2TGpqS0ZselBjbHJPQ0xYNkx0TUMzWW9IQWFhS2k3ekNhTWxVdXFLUVd1U3JnbS1nSUs2NFFyb0dZck9HWm8xdTlNVk8yb0ltTUtZ?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 29, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-ad341ecbf149",
+    "date": "December 28, 2026",
+    "publishedISO": "2026-12-28T21:36:49+00:00",
+    "acquirer": "Could 2027 be a better year to",
+    "target": "a home in Tampa Bay? Realtors explain what buyers should know",
+    "headline": "Could 2027 be a better year to buy a home in Tampa Bay? Realtors explain what buyers should know",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Tampa Bay 28",
+    "summary": "Could 2027 be a better year to buy a home in Tampa Bay? Realtors explain what buyers should know Tampa Bay 28",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQOUxjWWtMTWgtT3dmSm9OV21zSzdXbGhHdlI5dUFWNnJKODBsXzNqTUYtWTZMRE9oSWNzWFAwQXVtdGplXzc4aXc1X2lmazNRT0RBRmdrcm5CdlVTS3F3UFBEak5WbzNpb3l4a3gxbTZqeDB4QnJDQS1xdFZvMnFPOVN3ZDBKd0tvLWFVQnVpVGsyTlZYTDhieTZSRWpxYXNuTzAtOEdnMGRIdTE4cjhHT2JpME40ZWpvWGYzNEhRdXZxMmVUUzZVcmwwY01lUXI0UDZjemhCSktvTmR4cHJwaWthbE53Rk5JaFF2WUJ1cjFXbEMxQjRudkZJN2dIVlFtR1FFal9n?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -109,6 +184,81 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRm1MUnV0Q3J4S2MxQWZrTUlyOTMzNEM4emJtTllvWDNPVDR0R1hiNGtWLUQtMUE3aVpmcU52YkwxaDhFWWNmSHc2Tm9tdS1QRGIyT1ZXTzBVa19aUWNpajFCQUpNdDVWanFMby12S2hMM3BoSGVFMUFFb2JLcFVXNkZZdW5qMlFINGJQaWhzMGdPUC1Bb01TZXNhZ0dtMFd2dG9hWkZTMlM0QQ?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 28, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-fb4fd4ac529b",
+    "date": "December 28, 2026",
+    "publishedISO": "2026-12-28T13:00:47+00:00",
+    "acquirer": "Deep Roots Capital",
+    "target": "Command Automation",
+    "headline": "Deep Roots Capital acquires Command Automation",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Grand Forks Herald",
+    "summary": "Deep Roots Capital acquires Command Automation Grand Forks Herald",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdU5uc2hRcm5KVWdwUTdfYWVJSkhFUEdtYnpuMDhybDQ2d2JFQ2VHYUhvOHVTNXZkY2R2TXNzV0ZOWko5clhfZzRzTnduMkdNc21mYVo4VUZPZnRXLUNqWV80bzl4R0VpNWNra1JoV0xPSS1OYWpTZlRaTWJrN2lnY1VxTVY4bkUtemlOVG1GbHpXcG9vVUp0SnRBWWk?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -264,81 +414,6 @@ window.generatedDeals = [
         "stage": "News detected",
         "status": "complete",
         "date": "Dec 25, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-d69060f1c5a5",
-    "date": "December 24, 2026",
-    "publishedISO": "2026-12-24T18:10:53+00:00",
-    "acquirer": "AI coding startup Factory",
-    "target": "browser-agent maker Composite",
-    "headline": "AI coding startup Factory acquires browser-agent maker Composite",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "The Next Web",
-    "summary": "AI coding startup Factory acquires browser-agent maker Composite The Next Web",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZk1Ib09jYUU3YWx1bHQtTEQ4dzIxS2YwOHhqdnpDcEZBYjJKYnllNWR4bFhHanEzNDB3Z2NxRXRzTlVURzlLQldTQVkwU0dxZFlpYXVsUzJucVZydkV6ekRlTnQtQ2VFUFhOWXBYeEZHd2VvaEViejZRV1J5azhsaQ?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 24, 2026"
       },
       {
         "stage": "Terms verified",
@@ -826,6 +901,81 @@ window.generatedDeals = [
     ]
   },
   {
+    "id": "news-1153cc650b5d",
+    "date": "December 23, 2026",
+    "publishedISO": "2026-12-23T21:00:55+00:00",
+    "acquirer": "Atlanta-based Firm",
+    "target": "Huntsville’s Watercress Shops",
+    "headline": "Atlanta-based Firm Acquires Huntsville’s Watercress Shops",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Huntsville Business Journal",
+    "summary": "Atlanta-based Firm Acquires Huntsville’s Watercress Shops Huntsville Business Journal",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdGdqX0lXUEUzYjJCWUpQWnJrNGhRZUhIaVkxRFRlcHNYRkNXdGJXQXFHMWlmU1cxdFBJa1o0SkxaOUpyeGpia2R0akh3LWZoaFBGMlcxU2M1S3cxOE5Nc1FKWHNfcU5ya1lrcWdNSUE1Zk9qRGZkRVBVbmdFemZFNTItMXBOdGdFSC1qdHllZ244T0FMMVRHczFzZ0UyaGtQU082WDI2eDZXWDVPcE9OOA?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 23, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-b76d525685ee",
     "date": "December 23, 2026",
     "publishedISO": "2026-12-23T20:32:30+00:00",
@@ -1084,6 +1234,81 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMkRtNEtCT3FnQmxQUEU2WWlHY2JmaVhteXlYMkpZUW0wY0F0cVN4cVZhQmxmVHZwRzlBZjZ5NVdKMUNYWjZpc2NsamZoNktJTENHZ0pDNVlRNnBLMVM1NlBzWmIzTHdhVmUzZ0JxdlVWdEpFMENfbDN3R3RyV2F4Rk9PRlhxOER1elBBa2JTYzBzM2s?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 23, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-ebf99ea98642",
+    "date": "December 23, 2026",
+    "publishedISO": "2026-12-23T15:50:00+00:00",
+    "acquirer": "Masco",
+    "target": "3 companies",
+    "headline": "Masco acquires 3 companies for $725M, sells longtime plumbing unit",
+    "valueBillions": 0.725,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Crain's Detroit Business",
+    "summary": "Masco acquires 3 companies for $725M, sells longtime plumbing unit Crain's Detroit Business",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTElEQi1SS201OFZ5Z1lzSWQtY05YU2o2TVZFRVRNcHljRmNkc2NzaFVMT05RSk5ORmxteFNnVzJNNFE3ZFEzRTBBa0xUbkY0NFJGTnVlMEZvSVE4Ym9uT0pKeERkNFBmVVBndUdKV2hNMUI0UWpSSWo2a1lQRDNqbi1JbGJ1WUtZQ18xVkpWUUxtV0s4Ync?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1501,81 +1726,6 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-3e58322985f5",
-    "date": "December 23, 2026",
-    "publishedISO": "2026-12-23T01:08:12+00:00",
-    "acquirer": "Private equity firm Advent to",
-    "target": "Definitive Healthcare",
-    "headline": "Private equity firm Advent to acquire Definitive Healthcare",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Modern Healthcare",
-    "summary": "Private equity firm Advent to acquire Definitive Healthcare Modern Healthcare",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcjFqS0o4QkZudXlKeGZ5U2tnVXhwX2lDZVdWYkhJdnNKU3hKTmM0dmxaU0FmN0hhellacmxfMlZJdVIxT1BwY1gxUjBERng0c3UzVG8tQk50UHVuTHVkNjdDSDN5YWdBenBSRnQyU040dmRGdDdPY251Q2twZllwYXFXUUJRX1VrLW8ybXVoR1NqVDBXbHVn?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 23, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-e8803dea20d0",
     "date": "December 22, 2026",
     "publishedISO": "2026-12-22T20:47:00+00:00",
@@ -1759,81 +1909,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSFU4ZmFfRWpOWS02X3FIaGFVSWZmT3prNzlhUEsybnJTOXVQeWNSVlYydldsMy10QVRQd2hMb0xTNjNFdHBPcUdfX1NBcF9LRUpSUGdrRzE5M1B3d2N2aklEU0RPV0hzZzRSZDBja0ktQmhpTHhtYWNxd3VHaDhPUWhiMWVEUHdmTjNEcWxnaUNWYUJMN0lxRVpqM3A?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 22, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-49ea99975981",
-    "date": "December 22, 2026",
-    "publishedISO": "2026-12-22T16:08:35+00:00",
-    "acquirer": "Is Now The Time To",
-    "target": "Rivian Stock?",
-    "headline": "Is Now The Time To Buy Rivian Stock?",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "CleanTechnica",
-    "summary": "Is Now The Time To Buy Rivian Stock? CleanTechnica",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtSzVpSlhrMV9peXBpdWFoUTRaTm5oek13VlVpMTIzUGthRDNMY0RPTTFWN3VmUFAycjlNWFZBZHpNZEpQdE9XeW8wSG1lci1qbU9kSUEzREY4dk9RZXRDSm5MRGNtX0NvSmg0YkZnOWhLRkpHaFRZWnNaTVhIUQ?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -2139,81 +2214,6 @@ window.generatedDeals = [
         "stage": "News detected",
         "status": "complete",
         "date": "Dec 22, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-826b30ce72e7",
-    "date": "December 21, 2026",
-    "publishedISO": "2026-12-21T23:42:00+00:00",
-    "acquirer": "Micro1",
-    "target": "AI agent startup OpenHands",
-    "headline": "Micro1 acquires AI agent startup OpenHands for $100M+",
-    "valueBillions": 0.1,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "SiliconANGLE",
-    "summary": "Micro1 acquires AI agent startup OpenHands for $100M+ SiliconANGLE",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeGdfM01tdGZoVGVpLVhxQmdoeTJLZHpCRXNwb3RtS210bTFYVlNMcVdqOW5lWFdGNHVGQzk0eWhMSzNxWG5KNTlqZ3FVNjZwUjBDb2VETWpiYVpTMlBUdW9WeDUyMEVYOWxfalJrWFgyd3hvU29SdVc0ZnE5eVVKOWtYZEFCNU1FQ0R1TnppZ25LZw?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 21, 2026"
       },
       {
         "stage": "Terms verified",
