@@ -1,6 +1,306 @@
 // Generated automatically. Do not edit by hand.
 window.generatedDeals = [
   {
+    "id": "news-681725422764",
+    "date": "January 1, 2027",
+    "publishedISO": "2027-01-01T04:49:25+00:00",
+    "acquirer": "Delaware Court of Chancery Dismisses Stockholder Challenge to Walmart",
+    "target": "VIZIO Under Delaware’s Section 144 Safe Harbor",
+    "headline": "Delaware Court of Chancery Dismisses Stockholder Challenge to Walmart’s Acquisition of VIZIO Under Delaware’s Section 144 Safe Harbor",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Wilson Sonsini",
+    "summary": "Delaware Court of Chancery Dismisses Stockholder Challenge to Walmart’s Acquisition of VIZIO Under Delaware’s Section 144 Safe Harbor Wilson Sonsini",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQQkt5cTREYmNVU0FmckFWMGhMOE5CUWdhbnJXaUtEWHVaTW1WMmFQd0hfSmJTSXA3WWtUMEpZOEJobllFVEhMYjdWN0MzeHRBQUE2VlJqUEdMSkJheFZMXzVhZ1lLbjFQc082SDVEaXIzRVhWNTd5MDV0TGRjYjdhRTRnVExnemQ3NHg5WktTZXV1ZWRyVHJjSVJsQ3V0SFM3V2p5NTI3blYtZjJVZ2NXNWlWVGtDQkJaVk1TeURrb0xnWWxhRHpYdzdKSmFrX294ck5KOEpldHVzT3dBZTdCUFZqU1V5VGpLV3JxV0xhZnl1dFdqX25WaGJtMkxIQQ?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Jan 1, 2027"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-c8709dfa4c5c",
+    "date": "January 1, 2027",
+    "publishedISO": "2027-01-01T02:04:00+00:00",
+    "acquirer": "FAA secures option to",
+    "target": "potential 10% stake in AI startup Air Space Intelligence",
+    "headline": "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "SiliconANGLE",
+    "summary": "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence SiliconANGLE",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeExvTW55U243QjlvNlhoZ25IclV3RFNKb01SbExtQmpPZDQ5Ri1hN2x1R01XVzAxWEJUWVBJMy1fdGpHWG55VkxmSGpLeHRPTS1LdjJmVVotbUpkc0dZN2dubk5QZW9EWTBsZ3dXMHItS1BZODlqbC0yUm5lZlMtUVZEYVlHRVNpUk5xemNKSmgyUWpIRXh3OEttS25BX2RzUi1HVFd6UEpUc2RfNlVUV0FwR2dDSUR5SUp5SFc1RXJPWk5V?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Jan 1, 2027"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-099e98d88a01",
+    "date": "December 31, 2026",
+    "publishedISO": "2026-12-31T23:40:26+00:00",
+    "acquirer": "Wizards To",
+    "target": "Out Porzingis; Green Away From Team",
+    "headline": "Wizards To Buy Out Porzingis; Green Away From Team",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Hoops Rumors",
+    "summary": "Wizards To Buy Out Porzingis; Green Away From Team Hoops Rumors",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLWMzb0lGcVpjTG95a3ExMXZtT0o0OEhjZl9VbURLWHhlUmpBNUN0aUZXbEU5U3UtM255ZU9yaWxSUTFEVnlJVnFDVWhPa2tJdjBmRW1mQzVwOXlQdnFBdERsZUxNMU9zVmlFTUJWdng1bHg1N0dHc2syaF9zUDZfcVBBN3l2WTRJNExtUjdzR0t4YlVC?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 31, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-f120a0a54b99",
+    "date": "December 31, 2026",
+    "publishedISO": "2026-12-31T19:34:18+00:00",
+    "acquirer": "Kushner, Iger Sign",
+    "target": "Agreement To Buy Lakers",
+    "headline": "Kushner, Iger Sign Purchase Agreement To Buy Lakers",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Hoops Rumors",
+    "summary": "Kushner, Iger Sign Purchase Agreement To Buy Lakers Hoops Rumors",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOazlqcVgzMTlTUFEzUllVRTI2NEVCa1BnZThrMjM4alBtUGc3akRITjIxbVJTdGRCOGloZnZjc0dfRkZhZUliY3BzRFk1M2tzZlNISElPVWxzUFBLTGRrYVl4V3hZcktoXy02aUE2SFlraUt0WkVTdHZnLUM2djZkR19IRW41cXpnNEx6V0dOdHpycE54cGc?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 31, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
     "id": "news-df89000fc7ee",
     "date": "December 31, 2026",
     "publishedISO": "2026-12-31T16:39:34+00:00",
@@ -34,6 +334,231 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wdURrZ1lKVkFOemdrMjRVZlhBXzZUdDRZX3lWTmJyRDRsekowWGdBaUFHUVZjMDJKMnlWd2RIc0Myb0U4V0s5QTJoX3UwbjAzWHl5QWEyODQ2YWctd19ab0hWUkdkRVZydm9DTmZ3YXJiT19nTXo0czVn?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 31, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-aa650c80c494",
+    "date": "December 31, 2026",
+    "publishedISO": "2026-12-31T14:10:38+00:00",
+    "acquirer": "Cullman Regional",
+    "target": "Parkland Drive medical property",
+    "headline": "Cullman Regional acquires Parkland Drive medical property for $2.2M",
+    "valueBillions": 0.002,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "The Cullman Tribune",
+    "summary": "Cullman Regional acquires Parkland Drive medical property for $2.2M The Cullman Tribune",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcXg2bjB6WDNPZUNZMEZSMkpDWmpfLVhrTENkSWdmaTZZR3pzOGFwNVRQSlhnTE1TSXZQMDRMWEpVSndTTTNKSTVXV1N3NjlnUnVoUkVJQXhyX2JYLURKS3dQZDJ2VW5qUzhzRktlbEhPY2t2d3UwYlo3ZTJzOXAzLXRxeFB5dGVNZUhFbXpBMWduYXUtRlBxR25ZU1NrSzY4QkRlUDl4UFJKSGxZUHc?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 31, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-db32369162d4",
+    "date": "December 31, 2026",
+    "publishedISO": "2026-12-31T14:03:40+00:00",
+    "acquirer": "Brella Beverage Inc.",
+    "target": "Zest",
+    "headline": "Brella Beverage Inc. Announces Acquisition of Zest",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "Brewbound",
+    "summary": "Brella Beverage Inc. Announces Acquisition of Zest Brewbound",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ2pyQkdpcWd6aGpJS2pxeHRkenY1VWVXNHEwREVXWGxtbk5aRzZjeV81d2IwdWJ2VUtiWnloc1UwdXhrSVJpMWNpSjN4SW94Uk5VRHN2MGc5YnVqQTc2OTBkcDV5M3JVT0tWb2ZlamV4bHp1aU9EZ2NDeFJ0YkxRMWtRY2diVGdwVDBGVldRM0JQUDg?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 31, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-871018fe437d",
+    "date": "December 31, 2026",
+    "publishedISO": "2026-12-31T02:30:00+00:00",
+    "acquirer": "How much you need to earn to",
+    "target": "a home in Texas, Oklahoma in 2027",
+    "headline": "How much you need to earn to buy a home in Texas, Oklahoma in 2027",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "KXII",
+    "summary": "How much you need to earn to buy a home in Texas, Oklahoma in 2027 KXII",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZWk5QTY3cHdORHFEdkp6QTA1TF90MDgyc3k4bVAxVGlqVUN3YW11UnN5dFhZQXRRemtzZjNfampyZlhOXzlmaFo0S0dVTk54dDdFZ252RllIRDlidVZESzV4SkJ0SUlvWW1lNW5yN2tCYWZ2NV8xSEdzWFgxUERQMzlzVS1qVHM2UzRjcdIBoAFBVV95cUxNRTdkX2JSWl9zQlh3OFNJSlA1WjNsdmptMEhUNXUya2ZTYVVMSWswM3d3TVBKZzFYRmRtUml2cWMwdFA5eEduZ2duTkt4UEFTTTJEVlJVelNvTl9NNVpXbnY0TU5rUEx1WDJhUUFERU1iZjloVS1JUXFDU25wOVBLdklfd1VvYmJuYnRpaE1NMlJ3dVIwdTdSbjE4RU1kRzVz?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -226,81 +751,6 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-7bec34b1753f",
-    "date": "December 30, 2026",
-    "publishedISO": "2026-12-30T20:07:54+00:00",
-    "acquirer": "Kansas City Current",
-    "target": "$75,000 in Allocation Money from Portland Thorns FC",
-    "headline": "Kansas City Current Acquires $75,000 in Allocation Money from Portland Thorns FC",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "Kansas City Current",
-    "summary": "Kansas City Current Acquires $75,000 in Allocation Money from Portland Thorns FC Kansas City Current",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHU3UVJMVzQtWVFtajFKYnZnWVYxQ3ZDNVMtQkJFU2NDQTAzbjBpcnp2Q2VWNnNRUllQN0t1bUU2ZVAyWTBfSWg4QjlHOVBfMWcySGxUV0FaMUxOZEwtdVl4dTM0QU5hRmhRS1lHZEpWRHlvdjNuVEJOVFN3dDFkV2hENjJYNWRvLXdNMWdONnNtSl9nRndnN1RJVnRITURr?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 30, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-575389028b64",
     "date": "December 30, 2026",
     "publishedISO": "2026-12-30T19:47:12+00:00",
@@ -334,81 +784,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONnNoeV9weGxqcFNiX1ZyVjRMYmM5OWsxdEE1RUt5SWhONWt3cXZOaVVXc2RVZnNEb2JJd1cxUmVjMy1UemJZLWltRXFrUFNPQkxDVGJmTDNXWmQzcmpVaXd5UFR6U0ZRRkdwOFRmNDNJWHFxYVFPSUZIY1I4RzVib2Roc040T296WWhlaG9QM1NBbEEwNzYxaWY3aUJtUVI5RGNqa3FvLWZWR0ph?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 30, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-fddfe5d3372b",
-    "date": "December 30, 2026",
-    "publishedISO": "2026-12-30T18:16:16+00:00",
-    "acquirer": "San Diego Wave FC",
-    "target": "Defender Brooklyn Courtnall from Bay FC",
-    "headline": "San Diego Wave FC Acquires Defender Brooklyn Courtnall from Bay FC",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "San Diego Wave Fútbol Club",
-    "summary": "San Diego Wave FC Acquires Defender Brooklyn Courtnall from Bay FC San Diego Wave Fútbol Club",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lRUV4M245Tno2OUtXSEh3R2pKWU9VLXZ2WENqLTREWmRxTjVhWTRnWmp2Y1hOMVhCcy1LMGJLVkdFbWVJdHc3cE1xVjRMdThQWjRDd2VGT3lNRV8xOEk3UG5PR0llSFYyb2c?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -526,81 +901,6 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-3056eec732fb",
-    "date": "December 30, 2026",
-    "publishedISO": "2026-12-30T17:30:01+00:00",
-    "acquirer": "45 Years of History Shows: It's Almost Never 'Too Late' to",
-    "target": "SPY -- if You Can Do This One Thing",
-    "headline": "45 Years of History Shows: It's Almost Never 'Too Late' to Buy SPY -- if You Can Do This One Thing",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "The Motley Fool",
-    "summary": "45 Years of History Shows: It's Almost Never 'Too Late' to Buy SPY -- if You Can Do This One Thing The Motley Fool",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZ2hUd1hPUnNTaEpLaXlsdlM1NTY1V2JfNExULW4wckt0ZTF6R09meFZtVWtQMU1LeGJRRndUSlVMOTRQZTZaZ3hTV2E1XzJfRGtyaGRxZEp2MlZabHVJNWZuOUxRSU9FVUNvNVhocDhBTm5hZHpqVnl6NmozeXlCV2VzUXJrcGtZTTJ3SHFObUNOTlNBQUU2N1dYdWxWLVRuMnFQc2V0Vm1RT2Fac3FDLUpfMFY4Uy1XeXhUQk8wYVlLUk1RandsODRIdUVlSUVy?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 30, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
     "id": "news-afedafb007c7",
     "date": "December 30, 2026",
     "publishedISO": "2026-12-30T16:19:54+00:00",
@@ -634,81 +934,6 @@ window.generatedDeals = [
       "valuation": 5
     },
     "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZVVpZDB3NTczV3pERF9mZjlva2JWWHVDQWhGRGJqdWs0Wk5LWDJZdG0waEZMS1ktbmdMZWtSNUtqRUh0dWRVeEx5SFROMUhvVHJDRUhxR0s2LU9ZSTJZZkxoTUhWbkZuMGZKT1JRVWNTTXpJX2VONWRiMmszSzZHR21idERRY3hkUXIyU2tjQ3g1RElncWFSQWtYTEhyQmxJclYxWkU3b0NkWnRtc0JHbHZBLTRsNzh2eHFUa1JrX1FFMWt6ZHVScWtKUjRjZjh4N2cwZ2prMDNvOW9y?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 30, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-5477aa481504",
-    "date": "December 30, 2026",
-    "publishedISO": "2026-12-30T14:25:00+00:00",
-    "acquirer": "Entrust",
-    "target": "PlainID to build enterprise trust layer",
-    "headline": "Entrust acquires PlainID to build enterprise trust layer for AI agents",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "SiliconANGLE",
-    "summary": "Entrust acquires PlainID to build enterprise trust layer for AI agents SiliconANGLE",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1hUbnViTEZRQW1wMGkzMi1BcGhmZWt5aTd6UFp0bGVzcXBIRDlVdEh6ZWR2WkNUR1VGZk53N2FBMzlaTTh6QkV4Z2trbkFoWnNiQlZOVGtfdXZ2Z0M3WDNnRnR2V1daQVVvcUhCaWdNRW1NR3dSd3dnRTRwUEE1c0h4cGVqanl2aHlsTjVzZnZ2U1FuMXlYTGxZMmxtaDlMbDk3MkpOTWUtZVE?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -789,156 +1014,6 @@ window.generatedDeals = [
         "stage": "News detected",
         "status": "complete",
         "date": "Dec 30, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-de1a8752c7eb",
-    "date": "December 29, 2026",
-    "publishedISO": "2026-12-29T21:46:02+00:00",
-    "acquirer": "Index Funds Have to",
-    "target": "IonQ Stock by Jan. 4. Here's What I Expect After That.",
-    "headline": "Index Funds Have to Buy IonQ Stock by Jan. 4. Here's What I Expect After That.",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "The Motley Fool",
-    "summary": "Index Funds Have to Buy IonQ Stock by Jan. 4. Here's What I Expect After That. The Motley Fool",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV1pfZXczYXpFZm1OMGN1ZDdhRFlVb19GVEFZMXdKZm93TTdpNjJDZkVxMWFLUVdMNzVTTFlkMWp0RnJYTmVzTkdnNXlpclg3NnBKY0ZDaGpkUS1JM1JZRXM4WjNHNTZLX0E1UE52azhnUFBhOHlQSjBiSk10QVVWSXRmbmdsUGZvcHlqTFU2ZV8xdTAwN2YtQXZhZjhUYzI3eWlTSk5KcWNsRDJ6Njg3SHBBVWxkMV9VLWc?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 29, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-55f48ab1ac31",
-    "date": "December 29, 2026",
-    "publishedISO": "2026-12-29T19:00:00+00:00",
-    "acquirer": "Fox 8",
-    "target": "Telemundo New Orleans, plans to expand regional Spanish-language coverage",
-    "headline": "Fox 8 acquires Telemundo New Orleans, plans to expand regional Spanish-language coverage",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "FOX 8 Local First",
-    "summary": "Fox 8 acquires Telemundo New Orleans, plans to expand regional Spanish-language coverage FOX 8 Local First",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRXhZUm9LZS03Q0F0X29URUM2R2RXN1FTUVZiN1BUb1Y4RDhwRElieU43Q3JaMUxpUFhTM2hMREprWmdnN0NEc1V5RWN6VDg4Z3lpXy02Y2pNVXoxMXFKelBPa3NvZ2tnelQzZ0RNbzUxaGhVb3BycnNyWkw0eE9TRGM3YUlTSE92MlVKNXBIV1BJMUVTVU9xeGJsLWtGOFQ1bDdpbFlLd2FBRWcwVExaamdwUjdqMVVWdWVLajRB0gHSAUFVX3lxTE5xRFNjVXRrVHc3THFvUzAyd1o5d182dzg1M09Mak1LRV9DTE15YjZFTkNqeFVmcHpES0dZSDJ1OHVYZElRc09EVXc5NFN4YUxpN0kzcVRXN1RqSzFodG5QbDRLa3JLZHhNV2pTSl9kUVBDTzhhS0xNV1lOa2xtbnZqVXpvMkxkaUZ3N0pvTXdhcWpvd1pqSk1RZjZmVFF4WmxFV1YwVFk2U1lTRlB1YXNodFlRczB5RDZBNXhJYzNaU1ptWTU0Y1RDN1c5eXI3NW4tZw?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 29, 2026"
       },
       {
         "stage": "Terms verified",
@@ -1126,12 +1201,12 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-6928bf45d38f",
+    "id": "news-741dda9a17de",
     "date": "December 29, 2026",
-    "publishedISO": "2026-12-29T15:45:01+00:00",
-    "acquirer": "Looking for a High-Quality Stock to",
-    "target": "for 2027 and Beyond? Here’s One",
-    "headline": "Looking for a High-Quality Stock to Buy for 2027 and Beyond? Here’s One",
+    "publishedISO": "2026-12-29T14:30:24+00:00",
+    "acquirer": "Robinson",
+    "target": "Konner Helicopters In Expansion Drive",
+    "headline": "Robinson Acquires Konner Helicopters In Expansion Drive",
     "valueBillions": null,
     "sector": "M&A news",
     "countries": [
@@ -1140,8 +1215,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "The Motley Fool",
-    "summary": "Looking for a High-Quality Stock to Buy for 2027 and Beyond? Here’s One The Motley Fool",
+    "sourceName": "Aviation Week",
+    "summary": "Robinson Acquires Konner Helicopters In Expansion Drive Aviation Week",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1158,7 +1233,7 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZW4ydnppREZEZ3N6cVdYUGo4T2RBQ1E2d0tFNFQ5elloeUVqVkt6azA1czg3bHBHckxiWnpfSERJc1B2YXZveC1vdm5CYkwyU1JSNFhmX1kxR2swSXBzVlpvdDZIdjZlVjZOb1JpWElZb25LdkpsdHJYYnYtNXJTZ0MyWUY2QVV3dk95WmlwWE1idVlKbXQ3TFlsTUk5eDFfQ0V4dUxCcVhoM1pHZ1BsUURUbw?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeHBTQzhuRFdldTVXb2dURVlTaFJPVkNGalgxOUVhaG5ST3VVT21PVUtqeVdFaGhldVlOczFRNEtDajNzaVZYQi1lYVA2TWl0OXVYbmFJdmJ4OUxJY0wwQm82Sy1Cek91UHo0QTFHVng5YUgtV29HNXhyOF9yZzhwMnA2ZjBqTHJDam9WMENHM3pBTDNYdGM4UTUxYlhST1JsRVRvZWFiTkE?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1353,7 +1428,7 @@ window.generatedDeals = [
   {
     "id": "news-ad341ecbf149",
     "date": "December 28, 2026",
-    "publishedISO": "2026-12-28T20:53:10+00:00",
+    "publishedISO": "2026-12-28T21:36:49+00:00",
     "acquirer": "Could 2027 be a better year to",
     "target": "a home in Tampa Bay? Realtors explain what buyers should know",
     "headline": "Could 2027 be a better year to buy a home in Tampa Bay? Realtors explain what buyers should know",
@@ -1501,13 +1576,13 @@ window.generatedDeals = [
     ]
   },
   {
-    "id": "news-81464689848b",
+    "id": "news-c52136bf06f2",
     "date": "December 28, 2026",
-    "publishedISO": "2026-12-28T17:13:00+00:00",
-    "acquirer": "New Mexico Makes",
-    "target": "One of Ted Turner's Centerpiece Ranches",
-    "headline": "New Mexico Makes Plans to Acquire One of Ted Turner's Centerpiece Ranches",
-    "valueBillions": null,
+    "publishedISO": "2026-12-28T16:43:28+00:00",
+    "acquirer": "Prysmian to",
+    "target": "TKH Group's optical fibre business",
+    "headline": "Prysmian to acquire TKH Group's optical fibre business for $240 million",
+    "valueBillions": 0.24,
     "sector": "M&A news",
     "countries": [
       "To be confirmed"
@@ -1515,8 +1590,8 @@ window.generatedDeals = [
     "status": "News detected",
     "crossBorder": false,
     "automated": true,
-    "sourceName": "DTN Progressive Farmer",
-    "summary": "New Mexico Makes Plans to Acquire One of Ted Turner's Centerpiece Ranches DTN Progressive Farmer",
+    "sourceName": "Reuters",
+    "summary": "Prysmian to acquire TKH Group's optical fibre business for $240 million Reuters",
     "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
     "longTermGoals": [
       "Confirm transaction terms",
@@ -1533,7 +1608,82 @@ window.generatedDeals = [
       "geographic": 5,
       "valuation": 5
     },
-    "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZzJ4ZGhTVG5XRHNuS3dSa2tlTlhoVnZWYzJkelgxQ2dWSmhmbVQ4T0J1aVZIQ29XcU5HRkg4RU1rczhhUmVtaHNSVk4ycndFeHRzdVNYX0hlSjB5ck51dDB4dFo3UnlCazNJNk9XSmd4cU1WakJmNkpCS29MTm9oWmRWMzFCb3lZdlF0T0c1d2FkNDVSSUIwV20yWEFfSHhfVVhMaGRadlZqd19NMHRNYU84eEE4UQ?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNDBtcFI5OUE0YWR3V0xWaHh0VGlObXlMSHNQUS1wWURjanI4ZEh4UGNhaEZYM084LWlTMkg0eEpPSFNfME1hMDg3YnZuNk1FT2thQkxpX1QteFByUjNndVh4THVPd19McEN1MU9jajVpU3dBNTl4WnpWZTJCVGJnM3N1OVQxaFVYNzlMSkdfbXlyODR6U0d2dlRLYkVuMTZJY09mY2U1ZUwwdm1rMGc?oc=5",
+    "regulatoryTimeline": [
+      {
+        "stage": "News detected",
+        "status": "complete",
+        "date": "Dec 28, 2026"
+      },
+      {
+        "stage": "Terms verified",
+        "status": "current",
+        "date": "Manual review needed"
+      },
+      {
+        "stage": "Regulatory review",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      },
+      {
+        "stage": "Closing",
+        "status": "upcoming",
+        "date": "To be confirmed"
+      }
+    ],
+    "integrationTimeline": [
+      {
+        "stage": "Integration planning",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Leadership alignment",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Systems and operations",
+        "status": "upcoming"
+      },
+      {
+        "stage": "Synergy tracking",
+        "status": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "news-5f5103c0a26a",
+    "date": "December 28, 2026",
+    "publishedISO": "2026-12-28T16:39:00+00:00",
+    "acquirer": "Innodata vs. Nebius: Choosing Which Artificial Intelligence Stock to",
+    "target": "for 2027",
+    "headline": "Innodata vs. Nebius: Choosing Which Artificial Intelligence Stock to Buy for 2027",
+    "valueBillions": null,
+    "sector": "M&A news",
+    "countries": [
+      "To be confirmed"
+    ],
+    "status": "News detected",
+    "crossBorder": false,
+    "automated": true,
+    "sourceName": "The Motley Fool",
+    "summary": "Innodata vs. Nebius: Choosing Which Artificial Intelligence Stock to Buy for 2027 The Motley Fool",
+    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
+    "longTermGoals": [
+      "Confirm transaction terms",
+      "Review management rationale",
+      "Track approvals and closing conditions"
+    ],
+    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
+    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
+    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
+    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
+    "scores": {
+      "strategic": 5,
+      "cultural": 5,
+      "geographic": 5,
+      "valuation": 5
+    },
+    "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUzVXSjhPdHZMejVzOWhzaUV5VEJBZWcwM25iazV1U2tTaVVRM0pneFMzVllaWlRCX2FUUE9sVjFpUTExQmhRLVI3ZHhpTWFzV09ENnhmaHk2X05lNXJfN3E4ZkVmWkRrYWkySmVLSEhiak5Mdk9aYlhUaHhma28xMzFWNkd5eGlUdE9CMUxqZVRjcE9nWnhGUkNwN2NCeDMzdEo2X0U5amdOR0cxM0dwanVlZjFBVzZqNTFadVJlSDMxMzA4c2haZTNINnE?oc=5",
     "regulatoryTimeline": [
       {
         "stage": "News detected",
@@ -1914,156 +2064,6 @@ window.generatedDeals = [
         "stage": "News detected",
         "status": "complete",
         "date": "Dec 27, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-0ec9309a9a3e",
-    "date": "December 26, 2026",
-    "publishedISO": "2026-12-26T17:22:35+00:00",
-    "acquirer": "EssilorLuxottica",
-    "target": "Canadian Retailer New Look Vision",
-    "headline": "EssilorLuxottica Agrees to Buy Canadian Retailer New Look Vision",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "The Business of Fashion",
-    "summary": "EssilorLuxottica Agrees to Buy Canadian Retailer New Look Vision The Business of Fashion",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVmF0VTlVQnIwcXYwSmwtbnZMeVdMdUY4OHlaOE9jQ3NwRVpOMzNDWmFZdHVJWC1XZkFidnlBRUZ0ajhpTEJ0X3piUVZyaGlaMU5DSl9nZG1VUnBaMWlLNDEtNlFwYml2QkwyZ0VOOTk3UFRZSGZfMzRpVFF1Y2dDbFo5UDB1U1V0OTNTS0FDb0N3N0hmZHluYjlkZFNCdHJSeTdYSnFZUXQxdmVSRF9xTw?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 26, 2026"
-      },
-      {
-        "stage": "Terms verified",
-        "status": "current",
-        "date": "Manual review needed"
-      },
-      {
-        "stage": "Regulatory review",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      },
-      {
-        "stage": "Closing",
-        "status": "upcoming",
-        "date": "To be confirmed"
-      }
-    ],
-    "integrationTimeline": [
-      {
-        "stage": "Integration planning",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Leadership alignment",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Systems and operations",
-        "status": "upcoming"
-      },
-      {
-        "stage": "Synergy tracking",
-        "status": "upcoming"
-      }
-    ]
-  },
-  {
-    "id": "news-70285eb43e07",
-    "date": "December 26, 2026",
-    "publishedISO": "2026-12-26T13:00:02+00:00",
-    "acquirer": "Waiting for a Recession in 2027 to",
-    "target": "Stocks? That’s Riskier Than It Sounds.",
-    "headline": "Waiting for a Recession in 2027 to Buy Stocks? That’s Riskier Than It Sounds.",
-    "valueBillions": null,
-    "sector": "M&A news",
-    "countries": [
-      "To be confirmed"
-    ],
-    "status": "News detected",
-    "crossBorder": false,
-    "automated": true,
-    "sourceName": "The Motley Fool",
-    "summary": "Waiting for a Recession in 2027 to Buy Stocks? That’s Riskier Than It Sounds. The Motley Fool",
-    "intent": "Automatically detected from a transaction-shaped headline. Verify the original reporting before relying on the terms or rationale.",
-    "longTermGoals": [
-      "Confirm transaction terms",
-      "Review management rationale",
-      "Track approvals and closing conditions"
-    ],
-    "culture": "Not yet researched. Compare leadership, operating models, incentives, and employee practices.",
-    "geography": "Not yet researched. Confirm headquarters, operating regions, and regulatory jurisdictions.",
-    "valuation": "Deal value is shown only when a clear U.S.-dollar amount appears in the headline or feed summary.",
-    "shareholderValue": "Review offer premium, financing, dilution, debt, and the market reaction in the original reporting.",
-    "scores": {
-      "strategic": 5,
-      "cultural": 5,
-      "geographic": 5,
-      "valuation": 5
-    },
-    "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT3FsNzZGQzFLMklrMEpQTXRfamQxMHBzck5FZ19wUGZPTEkyeXBkcTcyeE16WWdOLVpaZHppVGF0N244dlNZWlBLblZ0M2VNa1JSdWFBd1JjRzNPUnJMVFVNQmZBb0RjRVE3MDVqYkFkQ1J5eHZrQ09TWkE3VHJoUE9iRjQ1eWpOUTRRUUpQS2t3UXR5am5WS1lPS1V1bmNGUjd6NFg1XzREZ3NoSFZUYWNLT3U5SXZLUFE?oc=5",
-    "regulatoryTimeline": [
-      {
-        "stage": "News detected",
-        "status": "complete",
-        "date": "Dec 26, 2026"
       },
       {
         "stage": "Terms verified",
